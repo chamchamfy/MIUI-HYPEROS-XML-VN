@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hộp thoại ứng dụng SIM</string>
+    <string name="call_notification_answer_action">Trả lời</string>
+    <string name="call_notification_answer_video_action">Cuộc gọi video</string>
+    <string name="call_notification_decline_action">Từ chối</string>
+    <string name="call_notification_hang_up_action">Cúp máy</string>
+    <string name="call_notification_incoming_text">Cuộc gọi đến</string>
+    <string name="call_notification_ongoing_text">Cuộc gọi đi</string>
+    <string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
+    <string name="install_carrier_app_defer_action">Không bây giờ</string>
+    <string name="install_carrier_app_description">"Để SIM mới của bạn hoạt động đúng cách, bạn cần cài đặt ứng dụng %1$s"</string>
+    <string name="install_carrier_app_description_default">"Để SIM mới của bạn hoạt động đúng cách, bạn cần cài đặt ứng dụng nhà mạng"</string>
+    <string name="install_carrier_app_download_action">Tải xuống ứng dụng</string>
+    <string name="install_carrier_app_image_content_description" />
+    <string name="install_carrier_app_title">Kích hoạt dịch vụ di động</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="suw_back_button_label">Quay lại</string>
+    <string name="suw_more_button_label">Thêm</string>
+    <string name="suw_next_button_label">Tiếp theo</string>
+</resources>
