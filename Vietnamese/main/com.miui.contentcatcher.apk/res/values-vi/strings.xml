@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Dịch vụ mở rộng ứng dụng</string>
+	<string name="password_manager">Trình quản lý mật khẩu</string>
+	<string name="password_manager_summary">Lưu mật khẩu và mật mã của bạn vào đám mây và sử dụng chúng trên tất cả các thiết bị của bạn</string>
+</resources>

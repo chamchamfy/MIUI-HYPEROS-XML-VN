@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_repeat_type">
+        <item>Một lần</item>
+        <item>Hàng ngày</item>
+        <item>Ngày làm việc hợp lệ</item>
+        <item>Ngày trong tuần</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="alarm_repeat_type_no_workdays">
+        <item>Một lần</item>
+        <item>Hàng ngày</item>
+        <item>Ngày trong tuần</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="app_behavior_type_menu">
+        <item>Tất cả bản ghi</item>
+        <item>Tự động khởi động</item>
+        <item>Khởi động chuỗi</item>
+        <item>Sử dụng quyền</item>
+        <item>Hành động nhạy cảm</item>
+    </string-array>
+    <string-array name="applock_password_types">
+        <item>Mẫu</item>
+        <item>Mã PIN</item>
+        <item>Mật khẩu</item>
+    </string-array>
+    <string-array name="auto_task_text_layout_size_level">
+        <item>Rất nhỏ</item>
+        <item>Nhỏ</item>
+        <item>Trung bình</item>
+        <item>Lớn</item>
+        <item>Rất lớn</item>
+        <item>XXL</item>
+    </string-array>
+    <string-array name="biometric_face_retry">
+        <item>Thử lại bằng dữ liệu khuôn mặt</item>
+        <item>Sử dụng vân tay hoặc mật khẩu</item>
+    </string-array>
+    <string-array name="cache_sort_type">
+        <item>Kích thước</item>
+        <item>Tên</item>
+    </string-array>
+    <string-array name="cellular_package_type">
+        <item>Gói hàng tháng</item>
+        <item>Không giới hạn</item>
+        <item>Gói hàng ngày</item>
+    </string-array>
+    <string-array name="clipboard_paste_list">
+        <item>Dán</item>
+        <item>Dán và nhận dạng</item>
+    </string-array>
+    <string-array name="daily_brand">
+        <item>Tùy chỉnh</item>
+        <item>Thẻ Fan Xiaomi</item>
+        <item>Thẻ Xiao Tiansheng</item>
+        <item>Thẻ Tencent King</item>
+    </string-array>
+    <string-array name="daily_rent_card_brands">
+        <item>Tùy chỉnh</item>
+        <item>Mi Mobile</item>
+        <item>Thẻ Fan Xiaomi</item>
+        <item>Thẻ Tianshen</item>
+        <item>Thẻ Tencent</item>
+    </string-array>
+    <string-array name="date_of_app_all">
+        <item>"Hôm qua (dữ liệu di động) "</item>
+        <item>"Hôm nay (dữ liệu di động) "</item>
+        <item>"Tháng trước (dữ liệu di động) "</item>
+        <item>"Tháng này (dữ liệu di động) "</item>
+        <item>"Hôm qua (Wi-Fi) "</item>
+        <item>"Hôm nay (Wi-Fi) "</item>
+        <item>"Tháng trước (Wi-Fi) "</item>
+        <item>"Tháng này (Wi-Fi) "</item>
+    </string-array>
+    <string-array name="date_of_traffic">
+        <item>"Hôm qua "</item>
+        <item>Hôm nay</item>
+        <item>Tháng trước</item>
+        <item>Tháng này</item>
+    </string-array>
+    <string-array name="date_of_traffic_cmcc">
+        <item>Tuần này</item>
+        <item>Hôm nay</item>
+        <item>Tháng này</item>
+    </string-array>
+    <string-array name="date_of_traffic_prefix">
+        <item>Hôm qua:</item>
+        <item>Hôm nay:</item>
+        <item>Tháng trước:</item>
+        <item>Tháng này:</item>
+    </string-array>
+    <string-array name="date_of_traffic_prefix_cmcc">
+        <item>Tuần này:</item>
+        <item>Hôm nay:</item>
+        <item>Tháng này:</item>
+    </string-array>
+    <string-array name="debug_open_intercept">
+        <item>Bạn sẽ có thể truy cập và chỉnh sửa các tệp trên thiết bị của mình bằng máy tính.</item>
+        <item>Việc cài đặt ứng dụng trên thiết bị của bạn mà không có sự cho phép rõ ràng của bạn sẽ được phép.</item>
+        <item>Bạn sẽ có thể theo dõi và ghi lại nội dung màn hình từ xa.</item>
+        <item>Bạn sẽ có thể truy cập thông tin chi tiết về thiết bị của mình.</item>
+    </string-array>
+    <string-array name="ew_alert_feel_title_list">
+        <item>Chấn động mạnh</item>
+        <item>Chấn động rõ rệt</item>
+        <item>Chấn động nhẹ</item>
+        <item>Không có chấn động</item>
+    </string-array>
+    <string-array name="ew_alert_help_safe_title_list">
+        <item>Tìm nơi ẩn nấp!</item>
+        <item>Giữ cảnh giác!</item>
+        <item>Giữ an toàn!</item>
+        <item>Đừng hoảng loạn!</item>
+    </string-array>
+    <string-array name="ew_alert_intensity_list">
+        <item>Rung nhẹ</item>
+        <item>Rung rõ rệt</item>
+        <item>Rung mạnh</item>
+        <item>Rung mạnh</item>
+    </string-array>
+    <string-array name="ew_emergency_blood_type_new_arrays">
+        <item>Chưa đặt</item>
+        <item>A</item>
+        <item>B</item>
+        <item>AB</item>
+        <item>O</item>
+    </string-array>
+    <string-array name="ew_emergency_gender_arrays">
+        <item>Chưa đặt</item>
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="ew_emergency_organ_donation_arrays">
+        <item>Có</item>
+        <item>Không</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Bình thường</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="gb_adv_touch_custom_level">
+        <item>Thấp nhất</item>
+        <item>Thấp</item>
+        <item>Thường</item>
+        <item>Cao</item>
+        <item>Cao nhất</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_cut_texture">
+        <item>Cân bằng</item>
+        <item>Chất lượng cao</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_cut_texture_value">
+        <item>Cân bằng</item>
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_texture">
+        <item>Tốc độ cao</item>
+        <item>Cân bằng</item>
+        <item>Chất lượng cao</item>
+    </string-array>
+    <string-array name="gb_gpu_custom_texture_value">
+        <item>Nhanh nhất</item>
+        <item>Cân bằng</item>
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="lock_mode">
+        <item>Khi thiết bị bị khóa</item>
+        <item>Khi thiết bị bị khóa hoặc sau khi thoát ứng dụng</item>
+        <item>Khi thiết bị bị khóa hoặc sau 1 phút kể từ khi thoát ứng dụng</item>
+    </string-array>
+    <string-array name="luckymoney_sound">
+        <item>Tắt tiếng</item>
+        <item>Xu</item>
+        <item>May mắn</item>
+    </string-array>
+    <string-array name="mi_service_traffic_type">
+        <item>"Dùng dữ liệu di động "</item>
+        <item>"Dùng Wi-Fi "</item>
+    </string-array>
+    <string-array name="mition_sickness_remind_time_items_text">
+        <item>Khi đang di chuyển</item>
+        <item>Luôn luôn</item>
+    </string-array>
+    <string-array name="miui_optimization_close_intercept">
+        <item>Quan trọng: Nhiều ứng dụng hệ thống có thể ngừng hoạt động bình thường.</item>
+        <item>Bố cục văn bản, tài khoản và nội dung có thể không hiển thị đúng.</item>
+    </string-array>
+    <string-array name="over_limit_traffic_waring_style">
+        <item>Hiển thị cảnh báo</item>
+        <item>Cảnh báo và tắt dữ liệu di động</item>
+    </string-array>
+    <string-array name="pb_manufacturer_names">
+        <item>Công ty TNHH Công nghệ Amperex Ningde</item>
+        <item>Công ty TNHH Công nghệ Amperex Đông Quan</item>
+        <item>Công ty TNHH Pin BAK Trịnh Châu</item>
+        <item>Công ty TNHH BYD Thượng Hải</item>
+        <item>Công ty Cổ phần Pin Lishen Thiên Tân</item>
+        <item>Công ty TNHH Công nghệ Năng lượng Mới Lishen Juyuan Thiên Tân</item>
+        <item>Công ty TNHH Pin Lishen (Thù Châu)</item>
+        <item>Công ty TNHH Pin Samsung SDI (Thiên Tân)</item>
+        <item>Công ty TNHH Năng lượng EVE</item>
+        <item>Công ty TNHH Năng lượng Đổi mới EVE</item>
+        <item>Công ty TNHH Năng lượng EVE Thành Đô</item>
+        <item>Công ty TNHH Pin Liti Hyperpower EVE Ninh Ba</item>
+        <item>Công ty TNHH Công nghệ Năng lượng Liwinon Đông Quan</item>
+        <item>Công ty TNHH Công nghệ Năng lượng Mới Liwinon Huệ Châu</item>
+        <item>Công ty TNHH Công nghệ Năng lượng Liwinon Chiết Giang</item>
+        <item>Công ty TNHH Công nghệ Ampace Hạ Môn</item>
+        <item>Công ty TNHH Năng lượng Great Power Hà Nam</item>
+        <item>Công ty TNHH Năng lượng &amp; Công nghệ Great Power Quảng Châu</item>
+        <item>Công ty TNHH Công nghệ Năng lượng Mới Highpower Quảng Đông</item>
+        <item>Công ty TNHH Công nghệ Highpower Thâm Quyến</item>
+        <item>Công ty TNHH Công nghệ Highpower Huệ Châu</item>
+        <item>Công ty TNHH Pin CosMX Chu Hải</item>
+        <item>Công ty TNHH Chi nhánh Jinwan Power CosMX Chu Hải</item>
+        <item>Công ty TNHH Pin CosMX Trùng Khánh</item>
+        <item>Công ty TNHH Pin Veken Đông Quan</item>
+        <item>Công ty TNHH Công nghệ Pin LiEnergy HuiZhou GanFeng</item>
+        <item>Công ty TNHH Điện tử XinYu GanFeng</item>
+    </string-array>
+    <string-array name="pc_settings_thermal_entries">
+        <item>Mặc định</item>
+        <item>Ưu tiên hiệu năng</item>
+    </string-array>
+    <string-array name="pc_settings_thermal_summaries">
+        <item>Đang sử dụng chế độ kiểm soát nhiệt độ mặc định</item>
+        <item>Đang ưu tiên hiệu năng</item>
+    </string-array>
+    <string-array name="perm_intercept_notification">
+        <item>Đọc tất cả thông báo của bạn, bao gồm nội dung tin nhắn văn bản và các mục khác có thể chứa thông tin cá nhân</item>
+        <item>Hạn chế quyền thông báo cho một số ứng dụng</item>
+        <item>Mô phỏng thao tác chạm vào thông báo và mở ứng dụng</item>
+        <item>Bật và tắt chế độ Không làm phiền</item>
+    </string-array>
+    <string-array name="perm_intercept_statitics">
+        <item>Thu thập dữ liệu về sở thích và hành vi của bạn bằng cách học các ứng dụng bạn sử dụng và tần suất sử dụng</item>
+        <item>Truy cập cài đặt liên quan đến nhà mạng và ngôn ngữ của bạn, cũng như các chi tiết khác</item>
+    </string-array>
+    <string-array name="perm_intercept_unknown_source">
+        <item>"Các ứng dụng bên thứ ba chưa được xác minh có thể gây ra nhiều vấn đề và làm giảm độ ổn định của hệ thống."</item>
+        <item>Một số ứng dụng bên thứ ba có thể chứa phần mềm độc hại gây nguy hiểm cho dữ liệu cá nhân của bạn.</item>
+    </string-array>
+    <string-array name="power_dialog_auto_clean_memory_items">
+        <item>Sau 1 phút</item>
+        <item>Sau 5 phút</item>
+        <item>Sau 10 phút</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="power_dialog_cpu_state_items">
+        <item>Hiệu suất cao</item>
+        <item>Cân bằng</item>
+    </string-array>
+    <string-array name="power_dialog_sleep_items">
+        <item>15 giây</item>
+        <item>30 giây</item>
+        <item>1 phút</item>
+        <item>2 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="power_dialog_vibration_items">
+        <item>Không rung</item>
+        <item>Rung khi im lặng</item>
+        <item>Luôn rung</item>
+    </string-array>
+    <string-array name="power_dialog_wifi_internet_state_items">
+        <item>Tắt</item>
+        <item>Bật</item>
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="pp_lab_compact_blur_location_entry">
+        <item>Mặc định</item>
+        <item>Tất cả</item>
+    </string-array>
+    <string-array name="priority_storage_entries">
+        <item>Bộ nhớ trong</item>
+        <item>Bộ nhớ ngoài</item>
+    </string-array>
+    <string-array name="roaming_network_type">
+        <item>Luôn luôn</item>
+        <item>Chỉ cho ngoại lệ</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="sms_report_type">
+        <item>Sử dụng dữ liệu</item>
+        <item>Số dư điện thoại</item>
+    </string-array>
+    <string-array name="sort_title">
+        <item>Sắp xếp theo trạng thái</item>
+        <item>Sắp xếp theo tên ứng dụng</item>
+        <item>Sắp xếp theo tần suất sử dụng</item>
+        <item>Sắp xếp theo lưu trữ đã dùng</item>
+        <item>Sắp xếp theo thời gian cài đặt</item>
+    </string-array>
+    <string-array name="sort_title_new">
+        <item>Sắp xếp theo tên ứng dụng</item>
+        <item>Sắp xếp theo thời gian sử dụng gần đây nhất</item>
+        <item>Sắp xếp theo dung lượng lưu trữ đã dùng</item>
+        <item>Sắp xếp theo thời gian cài đặt</item>
+    </string-array>
+    <string-array name="sort_type">
+        <item>Trạng thái</item>
+        <item>Tên ứng dụng</item>
+        <item>Tần suất sử dụng</item>
+        <item>Lưu trữ đã dùng</item>
+        <item>Thời gian cài đặt</item>
+    </string-array>
+    <string-array name="sort_type_new">
+        <item>Tên ứng dụng</item>
+        <item>Đã dùng gần đây</item>
+        <item>Dung lượng lưu trữ đã dùng</item>
+        <item>Thời gian cài đặt</item>
+    </string-array>
+    <string-array name="spinner_password_type">
+        <item>Mật khẩu bảo vệ quyền riêng tư</item>
+        <item>Khóa màn hình</item>
+    </string-array>
+    <string-array name="tether_limit_warn_type">
+        <item>Tắt và thông báo</item>
+        <item>Chỉ thông báo</item>
+    </string-array>
+    <string-array name="title_app_info">
+        <item>Nguồn cài đặt</item>
+        <item>Thời gian cài đặt</item>
+        <item>Nguồn cập nhật gần nhất</item>
+        <item>Thời gian cập nhật gần nhất</item>
+    </string-array>
+    <string-array name="traffic_package_type">
+        <item>Gói dữ liệu hàng tháng</item>
+        <item>Gói dữ liệu hàng ngày</item>
+        <item>Gói dữ liệu không giới hạn</item>
+    </string-array>
+    <string-array name="traffic_type">
+        <item>"Dữ liệu di động đã dùng "</item>
+        <item>"Dữ liệu Wi-Fi đã dùng "</item>
+    </string-array>
+</resources>

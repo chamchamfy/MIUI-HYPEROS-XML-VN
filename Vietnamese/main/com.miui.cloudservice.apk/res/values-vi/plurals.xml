@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="cloud_space_full_gallery_notification_content_title">
+        <item quantity="other">"Không thể đồng bộ %s mục"</item>
+    </plurals>
+    <plurals name="cloud_storage_full_upgrade_text">
+        <item quantity="one">"Bộ nhớ không đủ. Không thể đồng bộ %d ảnh."</item>
+        <item quantity="other">"Bộ nhớ không đủ. Không thể đồng bộ %d ảnh."</item>
+    </plurals>
+    <plurals name="dirty_blocklist_count">
+        <item quantity="one">%d mục danh sách chặn</item>
+        <item quantity="other">%d mục danh sách chặn</item>
+    </plurals>
+    <plurals name="dirty_browser_count">
+        <item quantity="one">%d mục trình duyệt</item>
+        <item quantity="other">%d mục trình duyệt</item>
+    </plurals>
+    <plurals name="dirty_calendar_count">
+        <item quantity="one">%d mục lịch</item>
+        <item quantity="other">%d mục lịch</item>
+    </plurals>
+    <plurals name="dirty_callog_count">
+        <item quantity="one">%d bản ghi lịch sử cuộc gọi</item>
+        <item quantity="other">%d bản ghi lịch sử cuộc gọi</item>
+    </plurals>
+    <plurals name="dirty_contacts_count">
+        <item quantity="one">%d liên hệ</item>
+        <item quantity="other">%d liên hệ</item>
+    </plurals>
+    <plurals name="dirty_image_count">
+        <item quantity="one">%d ảnh</item>
+        <item quantity="other">%d ảnh</item>
+    </plurals>
+    <plurals name="dirty_mms_count">
+        <item quantity="one">%d tin nhắn</item>
+        <item quantity="other">%d tin nhắn</item>
+    </plurals>
+    <plurals name="dirty_music_count">
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="dirty_note_count">
+        <item quantity="one">%d ghi chú</item>
+        <item quantity="other">%d ghi chú</item>
+    </plurals>
+    <plurals name="dirty_note_count_v2">
+        <item quantity="one">%d ghi chú</item>
+        <item quantity="other">%d ghi chú</item>
+    </plurals>
+    <plurals name="dirty_personalAssistant_count">
+        <item quantity="one">%d mục Kho ứng dụng</item>
+        <item quantity="other">%d mục Kho ứng dụng</item>
+    </plurals>
+    <plurals name="dirty_phrase_count">
+        <item quantity="one">%d cụm từ thường dùng</item>
+        <item quantity="other">%d cụm từ thường dùng</item>
+    </plurals>
+    <plurals name="dirty_recorder_count">
+        <item quantity="one">%d bản ghi</item>
+        <item quantity="other">%d bản ghi</item>
+    </plurals>
+    <plurals name="dirty_secretphoto_count">
+        <item quantity="other">%d ảnh ẩn chưa được đồng bộ. Đăng xuất sau khi tất cả các mục đã được đồng bộ để lưu trữ, nếu không các mục này sẽ bị xóa.</item>
+    </plurals>
+    <plurals name="dirty_wlan_count">
+        <item quantity="one">%d mạng Wi-Fi</item>
+        <item quantity="other">%d mạng Wi-Fi</item>
+    </plurals>
+    <plurals name="dirty_wlan_count_china">
+        <item quantity="one">%d mạng WLAN</item>
+        <item quantity="other">%d mạng WLAN</item>
+    </plurals>
+    <plurals name="display_number_of_devices">
+        <item quantity="one">Chỉ hiển thị %s thiết bị không đáng tin cậy đầu tiên.</item>
+        <item quantity="other">Chỉ hiển thị %s thiết bị không đáng tin cậy đầu tiên.</item>
+    </plurals>
+    <plurals name="e2ee_device_verification_num">
+        <item quantity="one">%s thiết bị chưa xác minh</item>
+        <item quantity="other">%s thiết bị chưa xác minh</item>
+    </plurals>
+    <plurals name="error_retry_hour">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="error_retry_minute">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="error_retry_second">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%s giây</item>
+    </plurals>
+    <plurals name="error_screen_pwd_next_retry_time">
+        <item quantity="one">Thử lại sau %d giây</item>
+        <item quantity="other">Thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="gallery_auto_sync_fail_noti_title">
+        <item quantity="one">"Không thể đồng bộ %s mục"</item>
+        <item quantity="other">"Không thể đồng bộ %s mục"</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="items_unsynced">
+        <item quantity="one">Mục đang chờ đồng bộ: %d</item>
+        <item quantity="other">Các mục đang chờ đồng bộ: %d</item>
+    </plurals>
+    <plurals name="items_waiting_to_sync">
+        <item quantity="other">%d mục đang chờ đồng bộ</item>
+    </plurals>
+    <plurals name="last_sync_time_hours_ago">
+        <item quantity="one">%s giờ trước</item>
+        <item quantity="other">%s giờ trước</item>
+    </plurals>
+    <plurals name="last_sync_time_mins_ago">
+        <item quantity="one">%s phút trước</item>
+        <item quantity="other">%s phút trước</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="local_lockscreen_error_hint_retry">
+        <item quantity="one">Quá nhiều lần thử. Thử lại sau %s giây.</item>
+        <item quantity="other">Quá nhiều lần thử. Thử lại sau %s giây.</item>
+    </plurals>
+    <plurals name="micloud_cloud_default_benefit_family_member_limit">
+        <item quantity="one">Chia sẻ với tối đa %d thành viên gia đình</item>
+        <item quantity="other">Chia sẻ với tối đa %d thành viên gia đình</item>
+    </plurals>
+    <plurals name="micloud_cloud_default_benefit_recover_days">
+        <item quantity="one">Khôi phục các mục đã xóa trong vòng %d ngày</item>
+        <item quantity="other">Khôi phục các mục đã xóa trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_main_resume_sync_hour">
+        <item quantity="other">Tiếp tục đồng bộ sau %d giờ</item>
+    </plurals>
+    <plurals name="micloud_main_resume_sync_min">
+        <item quantity="other">Tiếp tục đồng bộ sau %d phút</item>
+    </plurals>
+    <plurals name="micloud_manual_pause_and_resume">
+        <item quantity="one">Tiếp tục đồng bộ sau %d phút</item>
+        <item quantity="other">Tiếp tục đồng bộ sau %d phút</item>
+    </plurals>
+    <plurals name="micloud_preference_family_detail">
+        <item quantity="one">Đã chia sẻ với %1$d người. Thành viên gia đình đã sử dụng %2$s.</item>
+        <item quantity="other">Đã chia sẻ với %1$d người. Các thành viên gia đình đã sử dụng %2$s.</item>
+    </plurals>
+    <plurals name="micloud_preference_items_count">
+        <item quantity="one">%s mục</item>
+        <item quantity="other">%s mục</item>
+    </plurals>
+    <plurals name="micloud_preference_photo_detail">
+        <item quantity="one">%1$s ảnh</item>
+        <item quantity="other">%1$s ảnh</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted">
+        <item quantity="one">Thành viên Premium có thể khôi phục các mục trong vòng %d ngày kể từ khi xóa</item>
+        <item quantity="other">Thành viên Premium có thể khôi phục các mục trong vòng %d ngày kể từ khi xóa</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_1">
+        <item quantity="one">Người dùng không có gói thành viên có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+        <item quantity="other">Người dùng không có gói thành viên có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_2">
+        <item quantity="one">Thành viên Mega có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+        <item quantity="other">Thành viên Mega có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_premium_restore_deleted_3">
+        <item quantity="one">Thành viên Ultra có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+        <item quantity="other">Thành viên Ultra có thể khôi phục các mục đã xóa trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_record_detail">
+        <item quantity="one">%s mục</item>
+        <item quantity="other">%s mục</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary">
+        <item quantity="one">Người dùng không có gói thành viên có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+        <item quantity="other">Người dùng không có gói thành viên có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_1">
+        <item quantity="one">Thành viên Premium có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+        <item quantity="other">Thành viên Premium có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_2">
+        <item quantity="one">Thành viên Mega có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+        <item quantity="other">Thành viên Mega có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_recover_summary_3">
+        <item quantity="one">Thành viên Ultra có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+        <item quantity="other">Thành viên Ultra có thể khôi phục danh bạ về bất kỳ phiên bản nào được lưu trong vòng %d ngày</item>
+    </plurals>
+    <plurals name="micloud_preference_video_detail">
+        <item quantity="one">%1$s video</item>
+        <item quantity="other">%1$s video</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="not_authenticated_devices">
+        <item quantity="one">Bạn có tổng cộng %s thiết bị không đáng tin cậy.</item>
+        <item quantity="other">Bạn có tổng cộng %s thiết bị không đáng tin cậy.</item>
+    </plurals>
+    <plurals name="noti_quota_full_title_with_icon_text">
+        <item quantity="one">"Bộ nhớ đầy. Không thể đồng bộ hóa &lt;font color=#F22424&gt;%d ứng dụng&lt;/font&gt;."</item>
+        <item quantity="other">"Bộ nhớ đầy. Không thể đồng bộ hóa &lt;font color=#F22424&gt;%d ứng dụng&lt;/font&gt;."</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="other_lockscreen_error_hint_retry">
+        <item quantity="one">Quá nhiều lần thử. Hãy thử lại sau %d ngày.</item>
+        <item quantity="other">Quá nhiều lần thử. Hãy thử lại sau %d ngày.</item>
+    </plurals>
+    <plurals name="provision_sync_items_status_off_title">
+        <item quantity="one">"Chức năng đồng bộ hóa chưa được bật cho %s mục"</item>
+        <item quantity="other">"Chức năng đồng bộ hóa chưa được bật cho %s mục"</item>
+    </plurals>
+    <plurals name="provision_sync_items_status_title">
+        <item quantity="one">Dịch vụ %s sẽ được đồng bộ hóa với Xiaomi Cloud</item>
+        <item quantity="other">Các dịch vụ %s sẽ được đồng bộ hóa với Xiaomi Cloud</item>
+    </plurals>
+    <plurals name="select_no_more_than">
+        <item quantity="one">"Không thể chọn nhiều hơn %d mục"</item>
+        <item quantity="other">"Không thể chọn nhiều hơn %d mục"</item>
+    </plurals>
+    <plurals name="share_sdk_invitation_some_people_accepted">
+        <item quantity="one">Lời mời đã được chấp nhận bởi %d người</item>
+        <item quantity="other">Lời mời đã được chấp nhận bởi %d người</item>
+    </plurals>
+    <plurals name="sync_items_close">
+        <item quantity="other">%d tắt</item>
+    </plurals>
+    <plurals name="time_format_day">
+        <item quantity="one">%1$s ngày</item>
+        <item quantity="other">%1$s ngày</item>
+    </plurals>
+    <plurals name="time_format_hour">
+        <item quantity="one">%1$s giờ</item>
+        <item quantity="other">%1$s giờ</item>
+    </plurals>
+    <plurals name="time_format_min">
+        <item quantity="one">%1$s phút</item>
+        <item quantity="other">%1$s phút</item>
+    </plurals>
+    <plurals name="verify_open_SMS_dialog_positive_btn_timer">
+        <item quantity="one">Gửi mã mới (%ss)</item>
+        <item quantity="other">Gửi mã mới (%ss)</item>
+    </plurals>
+</resources>

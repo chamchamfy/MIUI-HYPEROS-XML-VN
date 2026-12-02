@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dịch vụ Wfd</string>
+    <string name="channel_name">Dịch vụ WFD</string>
+    <string name="notif_text">Đang bật phản chiếu màn hình</string>
+    <string name="notif_title">Màn hình không dây</string>
+    <string name="perm_desc">Truy cập API ngăn xếp hiển thị WLAN của Qualcomm</string>
+    <string name="perm_label">Ngăn xếp hiển thị WLAN QC</string>
+</resources>

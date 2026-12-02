@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="close_app">Đóng</string>
+	<string name="hint_battery_reset_usage_date_failed">Không thể thiết lập lại ngày sử dụng pin đầu tiên</string>
+	<string name="hint_battery_reset_usage_date_success">Đặt lại pin ngày sử dụng đầu tiên thành công</string>
+	<string name="hint_close_app">Chạm nhanh 2 lần để đóng</string>
+	<string name="hint_shipmode_on">Vào Shipmode. Thiết bị sẽ tắt sau 10 giây</string>
+	<string name="in_progress">Đang tiến hành</string>
+	<string name="indeterminate">Đã kiểm tra một phần</string>
+	<string name="not_selected">Không được chọn</string>
+	<string name="selected">Đã chọn</string>
+	<string name="shipmode_on">Vào chế độ Shipmode</string>
+	<string name="template_percent">%1$d phần trăm.</string>
+</resources>

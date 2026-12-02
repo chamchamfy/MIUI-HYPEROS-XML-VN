@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="NPlaylist_delete_confirm">
+        <item quantity="one">Xóa %d danh sách phát?</item>
+        <item quantity="other">Xóa %d danh sách phát?</item>
+    </plurals>
+    <plurals name="NTrackstoDownload">
+        <item quantity="other">%d bài hát sẽ được tải xuống</item>
+    </plurals>
+    <plurals name="Nadd_to_playlist_successful">
+        <item quantity="one">Đã thêm %d bài hát thành công</item>
+        <item quantity="other">Đã thêm %d bài hát thành công</item>
+    </plurals>
+    <plurals name="Nalbum_total_songs">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="Nalert_msg_vip_songs_for_download_limited">
+        <item quantity="other">Bạn chỉ có thể tải xuống %d Bài hát Thu phí tháng này. Tiếp tục tải xuống bài hát đã chọn?</item>
+    </plurals>
+    <plurals name="Nalert_msg_vip_songs_for_download_upgrade">
+        <item quantity="other">Bạn chỉ có thể tải xuống %d Bài hát Thu phí tháng này. Nâng cấp Gói Bài hát Thu phí để tải thêm.</item>
+    </plurals>
+    <plurals name="Nartists_count">
+        <item quantity="one">%d nghệ sĩ</item>
+        <item quantity="other">%d nghệ sĩ</item>
+    </plurals>
+    <plurals name="Nassociate_songs">
+        <item quantity="one">Đang tìm ảnh bìa album và lời bài hát (%1$d/%2$d)</item>
+        <item quantity="other">Đang tìm ảnh bìa album và lời bài hát (%1$d/%2$d)</item>
+    </plurals>
+    <plurals name="Nbackup_songs">
+        <item quantity="one">Đang sao lưu bài hát, còn %1$d bài (%2$.1fMB)</item>
+        <item quantity="other">Đang sao lưu bài hát, còn %1$d bài (%2$.1fMB)</item>
+    </plurals>
+    <plurals name="Ndialog_renew_content">
+        <item quantity="other">"Đăng ký của bạn sẽ hết hạn trong %d ngày.
+Bạn có muốn gia hạn?"</item>
+    </plurals>
+    <plurals name="Ndownload_fee_alert_message">
+        <item quantity="one">"Theo yêu cầu của chủ sở hữu bản quyền, %d bài hát đã chọn không thể tải về miễn phí. Bài hát này đã được thêm vào tải xuống."</item>
+        <item quantity="other">"Theo yêu cầu của chủ sở hữu bản quyền, %d bài hát đã chọn không thể tải về miễn phí. Các bài hát này đã được thêm vào tải xuống."</item>
+    </plurals>
+    <plurals name="Ndownload_fee_alert_message_1">
+        <item quantity="one">"Không thể tải %s bài hát do hạn chế bản quyền."</item>
+        <item quantity="other">"Không thể tải %s bài hát do hạn chế bản quyền."</item>
+    </plurals>
+    <plurals name="Ndownload_fee_alert_message_2">
+        <item quantity="one">Tuy nhiên, có %s bài hát mà bạn có thể trả phí để tải. Bài hát này đã được thêm vào tải xuống của bạn.</item>
+        <item quantity="other">Tuy nhiên, có %s bài hát mà bạn có thể trả phí để tải. Các bài hát này đã được thêm vào tải xuống của bạn.</item>
+    </plurals>
+    <plurals name="Ndownload_song_button">
+        <item quantity="one">Tải %1$d bài hát (%2$.1fMB)</item>
+        <item quantity="other">Tải %1$d bài hát (%2$.1fMB)</item>
+    </plurals>
+    <plurals name="Ndownload_songs">
+        <item quantity="one">Đang tải bài hát, %1$d bài (%2$.1fM)</item>
+        <item quantity="other">Đang tải bài hát, %1$d bài (%2$.1fM)</item>
+    </plurals>
+    <plurals name="Nexpired_remind">
+        <item quantity="one">Còn %d ngày</item>
+        <item quantity="other">Còn %d ngày</item>
+    </plurals>
+    <plurals name="Ngroups_count">
+        <item quantity="one">%d ban nhạc</item>
+        <item quantity="other">%d ban nhạc</item>
+    </plurals>
+    <plurals name="Nhungama_free_download_summary">
+        <item quantity="other">Bạn có thể tải xuống %1$d bài hát miễn phí. Tải xuống %2$s ngay?</item>
+    </plurals>
+    <plurals name="Nnew_local_audios">
+        <item quantity="other">%d bài hát đã được thêm</item>
+    </plurals>
+    <plurals name="Nnew_tracks_count">
+        <item quantity="other">%d mới</item>
+    </plurals>
+    <plurals name="Nnowplaying_songs">
+        <item quantity="other">(%d bài hát)</item>
+    </plurals>
+    <plurals name="Nquit_warning">
+        <item quantity="one">Trình phát sẽ dừng lại trong %d phút</item>
+        <item quantity="other">Trình phát sẽ dừng lại trong %d phút</item>
+    </plurals>
+    <plurals name="Nrecognize_switch_off_alert_message">
+        <item quantity="one">Bạn đã chọn không tự động tìm ảnh bìa album và lời bài hát cho các bài hát nội bộ. Xóa thông tin cho %d bài hát?</item>
+        <item quantity="other">Bạn đã chọn không tự động tìm ảnh bìa album và lời bài hát cho các bài hát nội bộ. Xóa thông tin cho %d bài hát?</item>
+    </plurals>
+    <plurals name="Nsleep_quit_warning">
+        <item quantity="one">%d phút còn lại</item>
+        <item quantity="other">%d phút còn lại</item>
+    </plurals>
+    <plurals name="Nsleep_quit_warning_custom">
+        <item quantity="one">Tùy chỉnh:%d phút còn lại</item>
+        <item quantity="other">Tùy chỉnh:%d phút còn lại</item>
+    </plurals>
+    <plurals name="Nsleep_quit_warning_custom_second">
+        <item quantity="one">Tùy chỉnh:%d giây</item>
+        <item quantity="other">Tùy chỉnh:%d giây</item>
+    </plurals>
+    <plurals name="Nsleep_quit_warning_second">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="Nsong_group_detail_subtitle">
+        <item quantity="zero">Tạo vào %1$s | tổng %2$d bài</item>
+        <item quantity="one">Tạo vào %1$s | tổng %2$d bài</item>
+        <item quantity="other">Tạo vào %1$s | tổng %2$d bài</item>
+    </plurals>
+    <plurals name="Nstop_backup_songs_message">
+        <item quantity="one">"%d bài hát chưa được sao lưu lên Xiaomi Cloud. Dừng ngay bây giờ?"</item>
+        <item quantity="other">"%d bài hát chưa được sao lưu lên Xiaomi Cloud. Dừng ngay bây giờ?"</item>
+    </plurals>
+    <plurals name="Ntracks_add_to_playlist">
+        <item quantity="one">%d bài hát đã được thêm vào danh sách phát</item>
+        <item quantity="other">%d bài hát đã được thêm vào danh sách phát</item>
+    </plurals>
+    <plurals name="Ntracks_count">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="Ntracks_remove_from_playlist">
+        <item quantity="one">%d bài hát đã được xóa khỏi danh sách phát</item>
+        <item quantity="other">%d bài hát đã được xóa khỏi danh sách phát</item>
+    </plurals>
+    <plurals name="Ntracks_search_result">
+        <item quantity="one">%d bài hát được tìm thấy</item>
+        <item quantity="other">%d bài hát được tìm thấy</item>
+    </plurals>
+    <plurals name="Ntracks_similar_count">
+        <item quantity="one">%d bài hát tương tự</item>
+        <item quantity="other">%d bài hát tương tự</item>
+    </plurals>
+    <plurals name="Nunbackup_audios">
+        <item quantity="one">"%1$d bài hát chưa được sao lưu (%2$.1fMB)"</item>
+        <item quantity="other">"%1$d bài hát chưa được sao lưu (%2$.1fMB)"</item>
+    </plurals>
+    <plurals name="Nupload_song_button">
+        <item quantity="one">Sao lưu %1$d bài hát (%2$.1fMB)</item>
+        <item quantity="other">Sao lưu %1$d bài hát (%2$.1fMB)</item>
+    </plurals>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Trong %d phút</item>
+        <item quantity="other">Trong %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa rồi</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="artist_list_fragment_item_count_format">
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="available">
+        <item quantity="one">" (%1d bài hát có sẵn)"</item>
+        <item quantity="other">" (%1d bài hát có sẵn)"</item>
+    </plurals>
+    <plurals name="check_in_day_label">
+        <item quantity="one">%1$d ngày</item>
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="cloud_hint_upload_with_count">
+        <item quantity="one">Bạn có %d bài hát để tải lên.</item>
+        <item quantity="other">Bạn có %d bài hát để tải lên.</item>
+    </plurals>
+    <plurals name="cloud_new_user_guide_download_title">
+        <item quantity="one">Bạn có %d bài hát để tải xuống</item>
+        <item quantity="other">Bạn có %d bài hát để tải xuống</item>
+    </plurals>
+    <plurals name="cloud_new_user_guide_upload_title">
+        <item quantity="one">Bạn có %d bài hát để tải lên</item>
+        <item quantity="other">Bạn có %d bài hát để tải lên</item>
+    </plurals>
+    <plurals name="cloud_state_view_hint_download_pause">
+        <item quantity="other">Tải xuống đã tạm dừng,%d bài hát còn lại.</item>
+    </plurals>
+    <plurals name="cloud_state_vip_overdue">
+        <item quantity="one">"Đăng ký đã hết hạn. Không thể phát %d bài hát."</item>
+        <item quantity="other">"Đăng ký đã hết hạn. Không thể phát %d bài hát."</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="one">%d bình luận</item>
+        <item quantity="other">%d bình luận</item>
+    </plurals>
+    <plurals name="comment_input_length_invalid">
+        <item quantity="one">Bạn có thể nhập tối đa %1$d ký tự.</item>
+        <item quantity="other">Bạn có thể nhập tối đa %1$d ký tự.</item>
+    </plurals>
+    <plurals name="common_tips_free_play">
+        <item quantity="one">Hàng đợi của bạn chứa %d bài hát VIP. Bạn có thể nghe một số lượng giới hạn miễn phí.</item>
+        <item quantity="other">Hàng đợi của bạn chứa %d bài hát VIP. Bạn có thể nghe một số lượng giới hạn miễn phí.</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="dialog_confirm_delete_downloads_message">
+        <item quantity="one">Xóa %d mục?</item>
+        <item quantity="other">Xóa %d mục?</item>
+    </plurals>
+    <plurals name="dialog_confirm_delete_downloads_message_with_file">
+        <item quantity="other">"Xóa %d mục?
+Lưu ý: Các tập tin cũng sẽ bị xóa khỏi thiết bị này."</item>
+    </plurals>
+    <plurals name="dialog_delete_descript">
+        <item quantity="one">Xóa %d bài hát?</item>
+        <item quantity="other">Xóa %d bài hát?</item>
+    </plurals>
+    <plurals name="dialog_remove_descript">
+        <item quantity="one">Gỡ bỏ %d bài hát?</item>
+        <item quantity="other">Gỡ bỏ %d bài hát?</item>
+    </plurals>
+    <plurals name="dialog_remove_from_cloud_descript">
+        <item quantity="one">Xóa %d bài hát khỏi Xiaomi Cloud? Nó cũng sẽ bị xóa khỏi danh sách phát cục bộ.</item>
+        <item quantity="other">Xóa %d bài hát khỏi Xiaomi Cloud? Chúng cũng sẽ bị xóa khỏi danh sách phát cục bộ.</item>
+    </plurals>
+    <plurals name="download_finished">
+        <item quantity="one">&lt;font color==\"red\"&gt;%d bài hát&lt;/font&gt; đã tải xuống</item>
+        <item quantity="other">&lt;font color=\"red\"&gt;%d bài hát&lt;/font&gt; đã tải xuống</item>
+    </plurals>
+    <plurals name="download_info_count_deleted_tasks">
+        <item quantity="one">%d tải xuống đã bị xóa</item>
+        <item quantity="other">%d tải xuống đã bị xóa</item>
+    </plurals>
+    <plurals name="download_running">
+        <item quantity="one">&lt;font color==\"red\"&gt;%d bài hát&lt;/font&gt; đang tải xuống</item>
+        <item quantity="other">&lt;font color=\"red\"&gt;%d bài hát&lt;/font&gt; đang tải xuống</item>
+    </plurals>
+    <plurals name="folder_songs_count">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="free_downloads_num_hint">
+        <item quantity="other">Còn %d lượt tải miễn phí</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">trong %d phút</item>
+    </plurals>
+    <plurals name="interest_select">
+        <item quantity="one">Đã chọn %1$d danh mục</item>
+        <item quantity="other">Đã chọn %1$d danh mục</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa rồi</item>
+    </plurals>
+    <plurals name="list_header_fans_count">
+        <item quantity="other">%d người theo dõi</item>
+    </plurals>
+    <plurals name="list_header_follow_count">
+        <item quantity="other">Đang theo dõi %d người</item>
+    </plurals>
+    <plurals name="local_song_empty_hint_button_sub_text">
+        <item quantity="one">Bạn có %1$d bài hát để tải xuống, tổng cộng %2$.1fM.</item>
+        <item quantity="other">Bạn có %1$d bài hát để tải xuống, tổng cộng %2$.1fM.</item>
+    </plurals>
+    <plurals name="local_song_number">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d mục đã chọn</item>
+        <item quantity="other">%d mục đã chọn</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="multichoice_song_title">
+        <item quantity="one">Đã chọn %d bài hát</item>
+        <item quantity="other">Đã chọn %d bài hát</item>
+    </plurals>
+    <plurals name="multichoice_title">
+        <item quantity="one">%d mục đã chọn</item>
+        <item quantity="other">%d mục đã chọn</item>
+    </plurals>
+    <plurals name="notif_title_multiple_downloading">
+        <item quantity="one">Đang tải %1$d bài hát</item>
+        <item quantity="other">Đang tải %1$d bài hát</item>
+    </plurals>
+    <plurals name="notification_download_failed_more">
+        <item quantity="one">"Không thể tải %1$d bài hát"</item>
+        <item quantity="other">"Không thể tải %1$d bài hát"</item>
+    </plurals>
+    <plurals name="notification_download_success_more">
+        <item quantity="one">%1$d bài hát</item>
+        <item quantity="other">%1$d bài hát</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="profile_folder_song_num_title">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="qq_music_album_count">
+        <item quantity="one">%d album</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="qq_music_all_songs_count">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="qq_music_digital_album_count">
+        <item quantity="one">%d album</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="qq_music_folder_count">
+        <item quantity="one">%d danh sách phát</item>
+        <item quantity="other">%d danh sách phát</item>
+    </plurals>
+    <plurals name="qq_music_list_select_count">
+        <item quantity="one">Đã chọn %d bài hát</item>
+        <item quantity="other">Đã chọn %d bài hát</item>
+    </plurals>
+    <plurals name="qq_music_mv_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <plurals name="qq_music_radio_album_item_subtitle">
+        <item quantity="other">%1$s tập từ %2$s</item>
+    </plurals>
+    <plurals name="qq_music_song_item_subtitle">
+        <item quantity="one">%1$s bài hát từ %2$s</item>
+        <item quantity="other">%1$s bài hát từ %2$s</item>
+    </plurals>
+    <plurals name="qqmusic_download_radio_paused">
+        <item quantity="other">Đã tạm dừng tải %1$d chương trình</item>
+    </plurals>
+    <plurals name="qqmusic_download_songs_paused">
+        <item quantity="one">Đã tạm dừng tải %d bài hát</item>
+        <item quantity="other">Đã tạm dừng tải %d bài hát</item>
+    </plurals>
+    <plurals name="qqmusic_downloading_radio_count">
+        <item quantity="other">Đang tải %1$d chương trình</item>
+    </plurals>
+    <plurals name="qqmusic_downloading_songs_count">
+        <item quantity="one">Đang tải %d bài hát…</item>
+        <item quantity="other">Đang tải %d bài hát…</item>
+    </plurals>
+    <plurals name="reader_count">
+        <item quantity="one">%d người theo dõi</item>
+        <item quantity="other">%d người theo dõi</item>
+    </plurals>
+    <plurals name="send_songs_toast">
+        <item quantity="one">%d bài hát sẽ được gửi</item>
+        <item quantity="other">%d bài hát sẽ được gửi</item>
+    </plurals>
+    <plurals name="skipped_online_songs_tips">
+        <item quantity="one">Đã bỏ qua %d bài hát. Bật dịch vụ trực tuyến trong cài đặt để nghe nó.</item>
+        <item quantity="other">Đã bỏ qua %d bài hát. Bật dịch vụ trực tuyến trong cài đặt để nghe chúng.</item>
+    </plurals>
+    <plurals name="song_already_favorite">
+        <item quantity="one">Bài hát đã được yêu thích.</item>
+        <item quantity="other">Các bài hát đã được yêu thích.</item>
+    </plurals>
+    <plurals name="songs_count">
+        <item quantity="one">%d bài hát</item>
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="sound_effect_detail_use_num">
+        <item quantity="one">%s người dùng</item>
+        <item quantity="other">%s người dùng</item>
+    </plurals>
+    <plurals name="sound_effect_total_num">
+        <item quantity="one">%s hiệu ứng</item>
+        <item quantity="other">%s hiệu ứng</item>
+    </plurals>
+    <plurals name="sound_fade_duration_in_seconds">
+        <item quantity="other">Chuyển giữa các bài: %d giây</item>
+    </plurals>
+    <plurals name="swipe_to_load_head_complete_success">
+        <item quantity="one">Đây là %1$d bản cập nhật cho bạn:</item>
+        <item quantity="other">Đây là %1$d bản cập nhật cho bạn:</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">Video</item>
+    </plurals>
+    <plurals name="video_play_count">
+        <item quantity="other">%1$s lượt xem</item>
+    </plurals>
+    <plurals name="vip_remain_days_hint">
+        <item quantity="other">Còn lại %d ngày</item>
+    </plurals>
+</resources>

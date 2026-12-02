@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screenrecorder_settings_orientation">
+        <item>Tự động</item>
+        <item>Dọc</item>
+        <item>Ngang</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_sound">
+        <item>Tắt tiếng</item>
+        <item>Micro</item>
+        <item>Âm thanh hệ thống</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_sound_native">
+        <item>Không có</item>
+        <item>Micro</item>
+        <item>Hệ thống</item>
+        <item>Cả hai</item>
+    </string-array>
+    <string-array name="screenrecorder_settings_storage_location">
+        <item>Bộ nhớ trong</item>
+        <item>Bộ nhớ ngoài</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MConnService</string>
+    <string name="assist_center_title">Đang sử dụng</string>
+    <string name="assist_center_traffic_title">Còn lại</string>
+    <string name="assist_key1_title">Đã dùng hôm nay</string>
+    <string name="assist_key2_title">Gói dữ liệu</string>
+    <string name="gb">GB</string>
+    <string name="kb">KB</string>
+    <string name="mb">MB</string>
+    <string name="noti_key1_today_used">Hôm nay: %1$s</string>
+    <string name="noti_key2_remain">Còn lại: %1$s</string>
+    <string name="noti_key2_used">Đã dùng: %1$s</string>
+    <string name="noti_key3">Chi tiết &gt;</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

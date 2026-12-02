@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_mobile_hotspot_provision_app_no_ui" />
+    <string name="config_mobile_hotspot_provision_response" />
+    <string name="disable_tether_notification_message">Liên hệ quản trị viên để biết chi tiết</string>
+    <string name="disable_tether_notification_title">Chia sẻ kết nối đã bị tắt</string>
+    <string name="no_upstream_notification_disable_button" />
+    <string name="no_upstream_notification_message" />
+    <string name="no_upstream_notification_title" />
+    <string name="notification_channel_tethering_status">Trạng điểm truy cập &amp; chia sẻ kết nối</string>
+    <string name="tethered_notification_message">Chạm để thiết lập.</string>
+    <string name="tethered_notification_title">Chia sẻ kết nối hoặc điểm truy cập đang hoạt động</string>
+    <string name="upstream_roaming_notification_message" />
+    <string name="upstream_roaming_notification_title" />
+</resources>

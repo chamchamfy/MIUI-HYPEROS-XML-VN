@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mật khẩu</string>
+    <string name="uninstall_dialog_des">\"Mật khẩu\" là một ứng dụng hệ thống dùng để giúp người dùng lưu trữ, quản lý mật khẩu và điền nhanh mật khẩu tài khoản trong các tình huống đăng nhập. Sau khi gỡ cài đặt, nó sẽ ảnh hưởng đến việc sử dụng dịch vụ tự động điền mật khẩu thông thường.</string>
+    <string name="uninstall_dialog_title">Gỡ cài đặt \"Mật khẩu\"?</string>
+</resources>

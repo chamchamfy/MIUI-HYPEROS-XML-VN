@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="adblock_notification">
+        <item quantity="other">Đã chặn %d quảng cáo</item>
+    </plurals>
+    <plurals name="adblock_rules_number_text">
+        <item quantity="other">%d mục đã chặn</item>
+    </plurals>
+    <plurals name="articles_updated_amount">
+        <item quantity="other">Xem %1$d bài viết mới</item>
+    </plurals>
+    <plurals name="auto_play_next_tips">
+        <item quantity="other">Phát video tiếp theo sau %d giây</item>
+    </plurals>
+    <plurals name="bookmark_import_repeat">
+        <item quantity="one">Nhập dấu trang thành công, %d dấu trang trùng lặp đã bị xóa</item>
+        <item quantity="other">Nhập dấu trang thành công, %d dấu trang trùng lặp đã bị xóa</item>
+    </plurals>
+    <plurals name="choosed_files">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="choosen_history">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="comment_detail_title">
+        <item quantity="one">%d phản hồi</item>
+        <item quantity="other">%d phản hồi</item>
+    </plurals>
+    <plurals name="comment_hour_ago">
+        <item quantity="one">%d giờ trước</item>
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="comment_look_all">
+        <item quantity="one">Xem %d bình luận</item>
+        <item quantity="other">Xem %d bình luận</item>
+    </plurals>
+    <plurals name="comment_minute_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="comment_selected">
+        <item quantity="one">Đã chọn %d lý do</item>
+        <item quantity="other">Đã chọn %d lý do</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%d ngày trước</item>
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="dialog_confirm_delete_downloads_message">
+        <item quantity="other">Xóa %d tác vụ?</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="extension_popup_pin_max_toast">
+        <item quantity="one">Bạn có thể ghim tối đa %d tiện ích mở rộng</item>
+        <item quantity="other">Bạn có thể ghim tối đa %d tiện ích mở rộng</item>
+    </plurals>
+    <plurals name="find_on_page_matches">
+        <item quantity="other">%d kết quả phù hợp</item>
+    </plurals>
+    <plurals name="gallery_selected_count">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="hot_word_hot_count">
+        <item quantity="one">%d lượt xem</item>
+        <item quantity="other">%d lượt xem</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="incentive_coin_unit">
+        <item quantity="one">%s đồng</item>
+        <item quantity="other">%scoin</item>
+    </plurals>
+    <plurals name="incentive_money_unit">
+        <item quantity="one">%s NDT</item>
+        <item quantity="other">%s NDT</item>
+    </plurals>
+    <plurals name="info_flow_tips">
+        <item quantity="one">Đã tìm thấy %d mục mới cho bạn</item>
+        <item quantity="other">Đã tìm thấy %d mục mới cho bạn</item>
+    </plurals>
+    <plurals name="intercept_panel_img_text">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="intercept_panel_protection_total">
+        <item quantity="one">Đã bảo vệ %d lần</item>
+        <item quantity="other">Đã bảo vệ %d lần</item>
+    </plurals>
+    <plurals name="last_num_days">
+        <item quantity="other">%d ngày qua</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="matches_found">
+        <item quantity="one">1 kết quả</item>
+        <item quantity="other">%d trên %d</item>
+    </plurals>
+    <plurals name="message_panel_num_title">
+        <item quantity="other">%d bình luận</item>
+    </plurals>
+    <plurals name="mini_series_episode_total">
+        <item quantity="one">%d tập</item>
+        <item quantity="other">%d tập</item>
+    </plurals>
+    <plurals name="mini_series_episode_watched">
+        <item quantity="one">Đã xem tập %d</item>
+        <item quantity="other">Đã xem tập %d</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="mw_last_num_days">
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="mw_matches_found">
+        <item quantity="other">%1$d trong tổng số%2$d</item>
+    </plurals>
+    <plurals name="nav_screen_incognito_time">
+        <item quantity="other">Sau %d giây sẽ tự động tạo một trang mới</item>
+    </plurals>
+    <plurals name="novel_tream_num">
+        <item quantity="one">Đã được đọc bởi %s người</item>
+        <item quantity="other">Đã được đọc bởi %s người</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="person_files_num">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="pref_adblock_counts">
+        <item quantity="other">Đã chặn %d</item>
+    </plurals>
+    <plurals name="pref_privacy_clear_video_history">
+        <item quantity="one">Xóa %d bản ghi lịch sử phát ngay bây giờ?</item>
+        <item quantity="other">Xóa %d bản ghi lịch sử phát ngay bây giờ?</item>
+    </plurals>
+    <plurals name="protection_dialog_ad_mark_title">
+        <item quantity="other">Đã gắn thẻ thủ công %d quảng cáo</item>
+    </plurals>
+    <plurals name="push_back_dialog_textV2">
+        <item quantity="one">Nhận tối đa %d xu</item>
+        <item quantity="other">Nhận tối đa %d xu</item>
+    </plurals>
+    <plurals name="rec_cache_banner_vo_text">
+        <item quantity="one">%d mục mới</item>
+        <item quantity="other">%d mục mới</item>
+    </plurals>
+    <plurals name="search_record_edit_mode_title">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="short_story_tream_num">
+        <item quantity="one">Được đọc bởi %s người</item>
+        <item quantity="other">Được đọc bởi %s người</item>
+    </plurals>
+    <plurals name="short_video_ad_bottom_guide_mid_ad_skit_second_later">
+        <item quantity="one">Vuốt lên để tiếp tục xem (%d)</item>
+        <item quantity="other">Vuốt lên để tiếp tục xem (%d)</item>
+    </plurals>
+    <plurals name="speed_changed_toast">
+        <item quantity="one">Đã chuyển sang tốc độ %.1fX</item>
+        <item quantity="other">Đã chuyển sang tốc độ %.1fX</item>
+    </plurals>
+    <plurals name="string_comment">
+        <item quantity="other">%s bình luận</item>
+    </plurals>
+    <plurals name="string_source_comment">
+        <item quantity="other">%1$s %2$s bình luận</item>
+    </plurals>
+    <plurals name="suggest_access_item_album_songs">
+        <item quantity="other">%d bài hát</item>
+    </plurals>
+    <plurals name="suggest_access_item_singer_albums">
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="suggest_access_item_singer_pop">
+        <item quantity="other">%d bài hát phổ biến</item>
+    </plurals>
+    <plurals name="tab_group_unnamed_display">
+        <item quantity="one">%d tab</item>
+        <item quantity="other">%d tab</item>
+    </plurals>
+    <plurals name="tabs_num">
+        <item quantity="one">%d tab</item>
+        <item quantity="other">%d tab</item>
+    </plurals>
+    <plurals name="task_center_announcement_subtitle_v2">
+        <item quantity="one">Nhận tối đa ￥%s trong tháng này</item>
+        <item quantity="other">Nhận tối đa ￥%s trong tháng này</item>
+    </plurals>
+    <plurals name="transfer_prompt">
+        <item quantity="one">Phát video sau %1$d giây</item>
+        <item quantity="other">Phát video sau %1$d giây</item>
+    </plurals>
+    <plurals name="v5_edit_mode_title">
+        <item quantity="one">Đã chọn %1$d</item>
+        <item quantity="other">Đã chọn %1$d</item>
+    </plurals>
+    <plurals name="video_download_clear_info">
+        <item quantity="one">Đã xóa %1$d video thành công.</item>
+        <item quantity="other">Đã xóa %1$d video thành công.</item>
+    </plurals>
+    <plurals name="video_download_clear_prompt">
+        <item quantity="one">Xóa %1$d video?</item>
+        <item quantity="other">Xóa %1$d video?</item>
+    </plurals>
+    <plurals name="video_history_clear_info">
+        <item quantity="one">Đã xóa %1$d mục khỏi lịch sử.</item>
+        <item quantity="other">Đã xóa %1$d mục khỏi lịch sử.</item>
+    </plurals>
+    <plurals name="video_history_clear_prompt">
+        <item quantity="one">Xóa %1$d mục khỏi lịch sử?</item>
+        <item quantity="other">Xóa %1$d mục khỏi lịch sử?</item>
+    </plurals>
+    <plurals name="video_playback_error">
+        <item quantity="one">Không thể tải video.\nSẽ phát video tiếp theo sau %d giây…</item>
+        <item quantity="other">Không thể tải video.\nSẽ phát video tiếp theo sau %d giây…</item>
+    </plurals>
+    <plurals name="video_push_multi_message">
+        <item quantity="other">%1$d cập nhật khả dụng.</item>
+    </plurals>
+    <plurals name="video_subtitle_last_message">
+        <item quantity="one">Còn lại %d phút</item>
+        <item quantity="other">Còn lại %d phút</item>
+    </plurals>
+    <plurals name="videos_updated_amount">
+        <item quantity="other">Xem %1$d video mới</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="other">%1$d lượt xem</item>
+    </plurals>
+    <plurals name="view_realtime_clear">
+        <item quantity="other">Quang</item>
+    </plurals>
+    <plurals name="vo_comment">
+        <item quantity="one">%s bình luận</item>
+        <item quantity="other">%s bình luận</item>
+    </plurals>
+    <plurals name="vo_image_mark">
+        <item quantity="one">%d hình ảnh</item>
+        <item quantity="other">%d hình ảnh</item>
+    </plurals>
+    <plurals name="vo_short_video_play_count">
+        <item quantity="one">%s</item>
+        <item quantity="other">%s</item>
+    </plurals>
+    <plurals name="vo_source_comment">
+        <item quantity="one">%1$s | %2$s bình luận</item>
+        <item quantity="other">%1$s | %2$s bình luận</item>
+    </plurals>
+    <plurals name="vo_video_count">
+        <item quantity="one">%s lượt xem</item>
+        <item quantity="other">%s lượt xem</item>
+    </plurals>
+    <plurals name="vo_vote_num">
+        <item quantity="one">%d người đã bỏ phiếu</item>
+        <item quantity="other">%d người đã bỏ phiếu</item>
+    </plurals>
+    <plurals name="vo_wei_bo_publish_time_hour">
+        <item quantity="one">· %s giờ trước</item>
+        <item quantity="other">· %s giờ trước</item>
+    </plurals>
+    <plurals name="vo_wei_bo_publish_time_minute">
+        <item quantity="one">· %s phút trước</item>
+        <item quantity="other">· %s phút trước</item>
+    </plurals>
+    <plurals name="vo_zhi_hu_answer">
+        <item quantity="one">%d câu trả lời trên Zhihu</item>
+        <item quantity="other">%d câu trả lời trên Zhihu</item>
+    </plurals>
+    <plurals name="voice_close_after_minutes">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="voice_close_toast_hint_with_time">
+        <item quantity="one">Tắt sau %d phút</item>
+        <item quantity="other">Tắt sau %d phút</item>
+    </plurals>
+    <plurals name="vote_all_people">
+        <item quantity="other">%d người đã bình chọn</item>
+    </plurals>
+    <plurals name="web_intercept_record_behavior_hint_ad">
+        <item quantity="one">Đã chặn %d quảng cáo</item>
+        <item quantity="other">Đã chặn %d quảng cáo</item>
+    </plurals>
+    <plurals name="web_intercept_record_behavior_hint_allow_times">
+        <item quantity="one">Đã cho phép %d lần</item>
+        <item quantity="other">Đã cho phép %d lần</item>
+    </plurals>
+    <plurals name="web_intercept_record_behavior_hint_disallow_times">
+        <item quantity="one">Đã hạn chế %d lần</item>
+        <item quantity="other">Đã hạn chế %d lần</item>
+    </plurals>
+    <plurals name="web_intercept_record_behavior_hint_privacy">
+        <item quantity="one">Đã dừng %d lần</item>
+        <item quantity="other">Đã dừng %d lần</item>
+    </plurals>
+    <plurals name="web_number_of_safety_protections">
+        <item quantity="one">Đã bảo vệ %s lần</item>
+        <item quantity="other">Đã bảo vệ %s lần</item>
+    </plurals>
+    <plurals name="web_permission_ad_subtitle">
+        <item quantity="one">Đã chặn %s quảng cáo</item>
+        <item quantity="other">Đã chặn %s quảng cáo</item>
+    </plurals>
+    <plurals name="web_permission_allow_default_subtitle">
+        <item quantity="one">Đã cho phép %s lần</item>
+        <item quantity="other">Đã cho phép %s lần</item>
+    </plurals>
+    <plurals name="web_permission_deny_default_subtitle">
+        <item quantity="one">Đã hạn chế %s lần</item>
+        <item quantity="other">Đã hạn chế %s lần</item>
+    </plurals>
+    <plurals name="web_permission_privacy_subtitle">
+        <item quantity="one">Đã dừng %s lần</item>
+        <item quantity="other">Đã dừng %s lần</item>
+    </plurals>
+    <plurals name="web_permission_protect_manage_ad_record_num">
+        <item quantity="other">Đã gắn thẻ %d quảng cáo</item>
+    </plurals>
+    <plurals name="web_permission_protect_subtitle_day">
+        <item quantity="one">%s ngày</item>
+        <item quantity="other">%s ngày</item>
+    </plurals>
+    <plurals name="web_permission_protect_subtitle_time">
+        <item quantity="one">%s lần</item>
+        <item quantity="other">%s lần</item>
+    </plurals>
+    <plurals name="web_video_double_tap_backward">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="web_video_double_tap_forward">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="xl_edit_selected_title">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+</resources>

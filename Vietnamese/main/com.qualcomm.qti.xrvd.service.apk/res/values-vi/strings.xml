@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">XRVD</string>
+    <string name="first_fragment_label">Fragment đầu tiên</string>
+    <string name="hello_first_fragment">Xin chào fragment đầu tiên</string>
+    <string name="hello_second_fragment">Xin chào fragment thứ hai. Đối số: %1$s</string>
+    <string name="next">Tiếp theo</string>
+    <string name="previous">Trước đó</string>
+    <string name="second_fragment_label">Fragment thứ hai</string>
+    <string name="title_activity_x_r_v_d_test">Kiểm thử XRVD</string>
+</resources>

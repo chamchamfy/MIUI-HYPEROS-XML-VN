@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="AiSettingDefaultDoubleTask">
+        <item>Mở máy ảnh</item>
+        <item>Kiểm tra thời tiết hôm nay</item>
+        <item>Chụp màn hình</item>
+        <item>Mở mã thanh toán Alipay</item>
+        <item>Mở tìm kiếm thịnh hành Weibo</item>
+        <item>Mở WeChat</item>
+        <item>Mở đèn pin</item>
+    </string-array>
+    <string-array name="AiSettingDefaultSingleTask">
+        <item>Chụp màn hình</item>
+        <item>Mở quét mã Alipay</item>
+        <item>Mở máy ảnh</item>
+        <item>Mở quét mã WeChat</item>
+        <item>Thời tiết hôm nay thế nào</item>
+        <item>Đèn pin</item>
+    </string-array>
+    <string-array name="AiSettingDefaultTask">
+        <item>Đánh thức XiaoAi</item>
+        <item>Kiểm tra thời tiết hôm nay</item>
+        <item>Phát một bài hát</item>
+        <item>QQ Music phát bài hát cục bộ</item>
+        <item>Chế độ bảo vệ mắt</item>
+        <item>Tắt tiếng</item>
+        <item>Vương Nguyên Vương Nguyên</item>
+    </string-array>
+    <string-array name="AiSettingEditDeletePreview">
+        <item>Chỉnh sửa</item>
+        <item>Xem trước</item>
+        <item>Xóa</item>
+    </string-array>
+    <string-array name="AiSettingEditPreview">
+        <item>Chỉnh sửa</item>
+        <item>Xem trước</item>
+    </string-array>
+    <string-array name="AiSettingLongPress">
+        <item>Đánh thức XiaoAi</item>
+        <item>Tạm thời không thiết lập lệnh</item>
+    </string-array>
+    <string-array name="AiSettingOfflineTasks">
+        <item>Mở máy ảnh</item>
+        <item>Chụp màn hình</item>
+        <item>Quét mã Alipay</item>
+        <item>Mở kênh chương trình giải trí iQIYI</item>
+        <item>Mở tìm kiếm thịnh hành trên Weibo</item>
+        <item>Mở WeChat</item>
+        <item>Mở mã thanh toán Alipay</item>
+        <item>Mở quét mã WeChat</item>
+        <item>Mở mã thanh toán WeChat</item>
+        <item>Tạo ghi chú mới</item>
+        <item>Dọn dẹp rác</item>
+        <item>Tìm kiếm</item>
+        <item>Mở máy tính</item>
+        <item>Mở tin tức hôm nay</item>
+        <item>Tăng tốc trò chơi</item>
+    </string-array>
+    <string-array name="DoubleClickGestureLineWakeUpSettingsValue">
+        <item>Dịch vụ giọng nói</item>
+        <item>không có</item>
+    </string-array>
+    <string-array name="LongPressGestureLineWakeUpSettingsValue">
+        <item>Nhận diện màn hình</item>
+        <item>không có</item>
+    </string-array>
+    <string-array name="alphabet_table">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="alphabet_table_with_starred">
+        <item>!</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="aqi_title">
+        <item>Tốt</item>
+        <item>Đạt yêu cầu</item>
+        <item>Ô nhiễm trung bình</item>
+        <item>Kém</item>
+        <item>Rất kém</item>
+        <item>Nguy hại</item>
+    </string-array>
+    <string-array name="aqi_title_append">
+        <item>%1$s</item>
+        <item>%1$s</item>
+        <item>Không khí %1$s</item>
+        <item>Chất lượng không khí %1$s</item>
+        <item>Chất lượng không khí %1$s</item>
+        <item>Chất lượng không khí %1$s</item>
+    </string-array>
+    <string-array name="aqi_title_prefix">
+        <item>Chỉ số AQI %1$s</item>
+        <item>Chỉ số AQI %1$s</item>
+        <item>%1$s</item>
+        <item>%1$s</item>
+        <item>%1$s</item>
+        <item>%1$s</item>
+    </string-array>
+    <string-array name="aqi_title_short">
+        <item>Tốt</item>
+        <item>Đạt yêu cầu</item>
+        <item>Ô nhiễm trung bình</item>
+        <item>Kém</item>
+        <item>Rất kém</item>
+        <item>Nguy hại</item>
+    </string-array>
+    <integer-array name="default_card_stroke_gradient_colors_dark">
+        <item>0x1fffffff</item>
+        <item>0x14ffffff</item>
+    </integer-array>
+    <integer-array name="default_card_stroke_gradient_colors_light">
+        <item>0x4dffffff</item>
+        <item>0x36ffffff</item>
+    </integer-array>
+    <string-array name="im_window_tips_array">
+        <item>Thời tiết ngày mai</item>
+        <item>Thời tiết Bắc Kinh</item>
+        <item>Chất lượng không khí</item>
+        <item>Ngày mai mặc gì</item>
+        <item>Bắc Kinh hạn chế số đuôi hôm nay</item>
+        <item>Số đuôi dòng hạn chế</item>
+        <item>Tỷ giá hối đoái của đô la Mỹ</item>
+        <item>10 USD là bao nhiêu RMB</item>
+        <item>Súp gà độc</item>
+        <item>Hãy làm một trò đùa</item>
+        <item>Kể một câu chuyện cười</item>
+        <item>Hãy đùa</item>
+        <item>Chúc mừng năm mới bằng tiếng Anh/tiếng Nhật/tiếng Hàn</item>
+        <item>Chúc mừng năm mới cách nói bằng tiếng Anh</item>
+        <item>Vị trí của tôi</item>
+        <item>Giá cổ phiếu Xiaomi</item>
+        <item>Thượng Hải</item>
+        <item>Thứ Hai tiếp theo là gì?</item>
+        <item>Số lượng của Quốc khánh là bao nhiêu?</item>
+        <item>2 lũy thừa của 32 là gì</item>
+        <item>$ 300 được giảm giá 20%</item>
+        <item>Em gái của bà được gọi là gì</item>
+    </string-array>
+    <string-array name="permission_management_bluetooth_text">
+        <item>Nhận hướng dẫn về quyền và quyền riêng tư cho các thiết bị ở gần kết nối</item>
+        <item>Chúng tôi có quyền truy cập vào các thiết bị gần kết nối, được sử dụng cho các chức năng như tìm thiết bị Bluetooth, cho phép các thiết bị khác phát hiện, giao tiếp với các thiết bị Bluetooth được ghép nối, v.v. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng trên.</item>
+    </string-array>
+    <string-array name="permission_management_call_phone_text">
+        <item>Nhận quyền thực hiện cuộc gọi và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi sử dụng quyền Thực hiện cuộc gọi điện thoại để thực hiện cuộc gọi bằng giọng nói của bạn và nếu bạn tắt tính năng này, bạn sẽ không thể sử dụng tính năng cuộc gọi thoại.</item>
+    </string-array>
+    <string-array name="permission_management_camera_text">
+        <item>Nhận quyền máy ảnh và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi truy cập máy ảnh để chụp ảnh, phát hiện kết cấu da và các chức năng khác. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng trên.</item>
+    </string-array>
+    <string-array name="permission_management_external_storage_pad_text">
+        <item>Đọc/ghi quyền lưu trữ máy tính bảng và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng ta cần sử dụng phương pháp đọc và ghi bộ nhớ máy tính bảng để lưu dữ liệu của bạn, lưu hoặc đọc trạng thái chạy của ứng dụng, lưu thông tin phân phối đám mây, v.v. Nếu quyền này bị vô hiệu hóa, chúng tôi sẽ không thể thực hiện các thao tác trên, điều này sẽ ảnh hưởng đến việc sử dụng bình thường một số chức năng.</item>
+    </string-array>
+    <string-array name="permission_management_external_storage_text">
+        <item>Đọc và ghi quyền lưu trữ điện thoại di động và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng ta cần đọc và ghi bộ nhớ điện thoại di động, được sử dụng để lưu dữ liệu của bạn, lưu hoặc đọc trạng thái chạy của ứng dụng, lưu thông tin phân phối đám mây, v.v. Nếu quyền này bị vô hiệu hóa, chúng tôi sẽ không thể thực hiện các thao tác trên, điều này sẽ ảnh hưởng đến việc sử dụng bình thường một số chức năng.</item>
+    </string-array>
+    <string-array name="permission_management_location_text">
+        <item>Nhận quyền truy cập vị trí và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi lấy thông tin vị trí của bạn cho chức năng thời tiết để có được thông tin thời tiết chính xác, chức năng điều hướng để truy vấn vị trí và bắt đầu điều hướng, truy vấn chức năng thông tin hạn chế giao thông để xác định thành phố hiện tại, thời gian truy vấn để xác định múi giờ, chức năng radio để lấy vị trí hiện tại của trạm, vị trí thành phố hiện tại khi đặt vé giao thông và truy vấn vé vận chuyển, truy vấn thức ăn gần đó để lấy vị trí hiện tại, truy vấn phim để lấy vị trí hiện tại để truy vấn bộ phim được chiếu trong rạp chiếu gần đó, Chức năng tính thuế thu nhập cá nhân xác định thành phố mà nó thuộc về để cung cấp chính xác cách tính thuế thu nhập cá nhân,... Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng này.</item>
+    </string-array>
+    <string-array name="permission_management_process_outgoing_calls_text">
+        <item>Nhận quyền điện thoại và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi xin quyền điện thoại của bạn, theo dõi trạng thái cuộc gọi, cung cấp sự gián đoạn ghi âm Xiaoai và tổng hợp giọng nói sau khi cuộc gọi được quay số, đồng thời cung cấp chức năng trả lời và ngắt cuộc gọi. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng này.</item>
+    </string-array>
+    <string-array name="permission_management_read_calendar_text">
+        <item>Xin quyền truy cập lịch và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi truy cập lịch để tạo, truy vấn, sửa đổi và xóa lời nhắc sự kiện trong lịch. Nếu tắt quyền này, bạn sẽ không thể sử dụng lời nhắc lịch.</item>
+    </string-array>
+    <string-array name="permission_management_read_call_log_text">
+        <item>Xin quyền đọc nhật ký cuộc gọi và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi đọc thông tin nhật ký cuộc gọi để kết hợp bạn chính xác hơn với một liên hệ hoặc để giúp bạn gọi lại cuộc gọi trước đó. Nếu quyền này bị tắt, chức năng cuộc gọi thoại có thể thực hiện cuộc gọi sai khi có liên lạc cùng tên hoặc tên liên hệ có cùng tên trong sổ địa chỉ của bạn; Gọi lại cũng không thể.</item>
+    </string-array>
+    <string-array name="permission_management_read_contacts_text">
+        <item>Xin quyền đọc danh bạ và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi đọc thông tin liên hệ và sử dụng nó để hoàn thành chức năng liên hệ và cuộc gọi truy vấn bằng giọng nói cho bạn. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng này.</item>
+    </string-array>
+    <string-array name="permission_management_read_multimedia_message_text">
+        <item>Nhận quyền đọc tin nhắn MMS và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi xin phép bạn đọc tin nhắn MMS, được sử dụng để cung cấp chức năng của Bluetooth để phát tin nhắn văn bản. Nếu tắt quyền này, bạn sẽ không thể sử dụng tính năng Thông báo SMS.</item>
+    </string-array>
+    <string-array name="permission_management_read_sms_and_multimedia_message_text">
+        <item>Nhận quyền đọc tin nhắn SMS và MMS cũng như hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi xin phép bạn đọc tin nhắn SMS và MMS, được sử dụng để cung cấp chức năng Bluetooth để thông báo SMS. Nếu tắt quyền này, bạn sẽ không thể sử dụng tính năng Thông báo SMS.</item>
+    </string-array>
+    <string-array name="permission_management_read_sms_text">
+        <item>Xin quyền đọc tin nhắn SMS và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi xin phép bạn đọc tin nhắn văn bản, được sử dụng để cung cấp chức năng Bluetooth để thông báo tin nhắn văn bản. Nếu tắt quyền này, bạn sẽ không thể sử dụng tính năng Thông báo SMS.</item>
+    </string-array>
+    <string-array name="permission_management_record_audio_text">
+        <item>Nhận quyền ghi âm và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi sử dụng quyền ghi âm để nhận ra các chức năng đánh thức bằng giọng nói, nhập giọng nói và nhận dạng giọng nói, bằng cách cấp quyền này, bạn cũng có thể ghi lại âm thanh trong chức năng dịch Xiaoai để dịch và ghi lại âm thanh trong chức năng kế hoạch đào tạo để phát nó như một câu trả lời. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng trên.</item>
+    </string-array>
+    <string-array name="permission_management_send_sms_text">
+        <item>Xin quyền gửi tin nhắn SMS và hướng dẫn bảo vệ quyền riêng tư</item>
+        <item>Chúng tôi xin phép bạn gửi tin nhắn SMS với mục đích sử dụng chức năng gửi SMS bằng giọng nói. Nếu tắt quyền này, bạn sẽ không thể sử dụng các tính năng này.</item>
+    </string-array>
+    <string-array name="permission_management_write_contacts_text">
+        <item>Nhận hướng dẫn sửa đổi quyền liên hệ và bảo vệ quyền riêng tư</item>
+        <item>Chúng ta cần sửa đổi quyền liên hệ để thêm biệt danh của người mà bạn đang thực hiện cuộc gọi khi thực hiện cuộc gọi, để bạn có thể sử dụng chức năng cuộc gọi tốt hơn. Nếu tắt quyền này, bạn sẽ không thể sử dụng tính năng này.</item>
+    </string-array>
+    <string-array name="report_method_entries">
+        <item>Chỉ khi kết nối tai nghe</item>
+        <item>Luôn luôn</item>
+        <item>Tắt</item>
+    </string-array>
+    <string-array name="report_method_entry_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <integer-array name="screen_recognition_blur_color">
+        <item>0x6b424242</item>
+        <item>0x4d787878</item>
+    </integer-array>
+    <integer-array name="screen_recognition_blur_mode">
+        <item>19</item>
+        <item>3</item>
+    </integer-array>
+    <string-array name="task_summary_action_unsupported">
+        <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Bật Bluetooth sau mười phút".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Bật chế độ tối lúc mười giờ tối".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Tắt dữ liệu di động lúc hai mươi hai giờ hàng ngày".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Bật chế độ tiết kiệm pin lúc tám giờ từ thứ Hai đến thứ Sáu hàng tuần".</item>
+    </string-array>
+    <string-array name="task_summary_time_illegal">
+        <item>Xin lỗi, hiện chưa hỗ trợ thiết lập tác vụ hẹn giờ vào thời gian này. Hãy thử nói với tôi "Bật Bluetooth sau mười phút".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ thiết lập tác vụ hẹn giờ vào thời gian này. Hãy thử nói với tôi "Bật chế độ tối lúc mười giờ tối".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ thiết lập tác vụ hẹn giờ vào thời gian này. Hãy thử nói với tôi "Bật chế độ im lặng lúc hai mươi hai giờ hàng ngày".</item>
+        <item>Xin lỗi, hiện chưa hỗ trợ thiết lập tác vụ hẹn giờ vào thời gian này. Hãy thử nói với tôi "Bật chế độ tiết kiệm pin lúc tám giờ từ thứ Hai đến thứ Sáu hàng tuần".</item>
+    </string-array>
+    <string-array name="travel_mode_entries">
+        <item>Phương tiện công cộng</item>
+        <item>Ô tô</item>
+        <item>Xe đạp</item>
+        <item>Đi bộ</item>
+    </string-array>
+    <string-array name="travel_mode_entry_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="weather_type">
+        <item>Nắng</item>
+        <item>Nhiều mây</item>
+        <item>Âm u</item>
+        <item>Sương mù</item>
+        <item>Mưa cực lớn</item>
+        <item>Mưa rất to</item>
+        <item>Mưa to</item>
+        <item>Mưa rào kèm sấm sét</item>
+        <item>Mưa rào</item>
+        <item>Mưa lớn</item>
+        <item>Mưa vừa</item>
+        <item>Mưa nhỏ</item>
+        <item>Mưa tuyết</item>
+        <item>Bão tuyết</item>
+        <item>Tuyết rơi</item>
+        <item>Tuyết lớn</item>
+        <item>Tuyết vừa</item>
+        <item>Tuyết nhỏ</item>
+        <item>Bão cát dữ dội</item>
+        <item>Bão cát</item>
+        <item>Cát bụi</item>
+        <item>Bụi bay</item>
+        <item>Mưa đá</item>
+        <item>Bụi lơ lửng</item>
+        <item>Sương mù</item>
+        <item>Mưa băng</item>
+        <item></item>
+    </string-array>
+    <string-array name="weather_wind_breeze">
+        <item>Cấp 1</item>
+        <item>&lt;6,0 km/h</item>
+        <item>&lt;1,7 m/s</item>
+        <item>&lt;3,7 mph</item>
+        <item>&lt;3,2 kn</item>
+    </string-array>
+    <string-array name="weather_wind_direction">
+        <item>Gió Bắc</item>
+        <item>Gió Đông Bắc</item>
+        <item>Gió Đông</item>
+        <item>Gió Đông Nam</item>
+        <item>Gió nam</item>
+        <item>Gió tây nam</item>
+        <item>Gió tây</item>
+        <item>Gió tây bắc</item>
+    </string-array>
+    <string-array name="weather_wind_direction_simple">
+        <item>B</item>
+        <item>ĐB</item>
+        <item>Đ</item>
+        <item>ĐN</item>
+        <item>N</item>
+        <item>TN</item>
+        <item>T</item>
+        <item>TB</item>
+    </string-array>
+    <string-array name="weather_wind_power">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="weather_wind_unit_replace">
+        <item>Cấp %1$s</item>
+        <item>%1$skm/giờ</item>
+        <item>%1$sm/giây</item>
+        <item>%1$sdặm/giờ</item>
+        <item>%1$shải lý/giờ</item>
+    </string-array>
+    <string-array name="widget_picture_select_style">
+        <item>Chụp ảnh</item>
+        <item>Chọn ảnh</item>
+    </string-array>
+    <string-array name="xm_device_manager_tab_text">
+        <item>Thiết bị Bluetooth</item>
+        <item>Nhà thông minh</item>
+    </string-array>
+    <string-array name="xm_device_voltage_alias">
+        <item>Tai trái</item>
+        <item>Tai phải</item>
+        <item>Hộp sạc</item>
+        <item>Pin thiết bị</item>
+    </string-array>
+    <string-array name="xm_device_voltage_alias2">
+        <item>Trái</item>
+        <item>Phải</item>
+        <item>Hộp</item>
+        <item>Pin còn lại</item>
+    </string-array>
+</resources>

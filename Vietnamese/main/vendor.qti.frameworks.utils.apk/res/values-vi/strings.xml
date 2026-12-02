@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="permdesc_dcf_custom_request_event">Cho phép ứng dụng gửi/nhận các yêu cầu và sự kiện DCF tùy chỉnh giữa HLOS và SLPI.</string>
+    <string name="permdesc_mpam_access_custom_permission">Cho phép ứng dụng truy cập các API MPAM.</string>
+    <string name="permdesc_receiveQSM">Cho phép ứng dụng nhận tin nhắn vệ tinh. Ứng dụng độc hại có thể theo dõi hoặc xóa các tin nhắn vệ tinh được gửi đến thiết bị của bạn.</string>
+    <string name="permdesc_sec_dnd">Cấp quyền cho ứng dụng bật tính năng Không làm phiền bằng cách tắt cuộc gọi trên thẻ SIM phụ.</string>
+    <string name="permdesc_sendQSM">Cho phép ứng dụng gửi tin nhắn vệ tinh. Ứng dụng độc hại có thể gửi tin nhắn vệ tinh thay mặt bạn hoặc gây ra các khoản phí không mong muốn.</string>
+    <string name="permgroupdesc_qsm">Gửi và nhận tin nhắn vệ tinh</string>
+    <string name="permgroupdesc_sec_dnd">Bật tính năng Không làm phiền cho SIM phụ</string>
+    <string name="permgrouplab_qsm">Tin nhắn vệ tinh</string>
+    <string name="permgrouplab_sec_dnd">Không làm phiền SIM phụ</string>
+    <string name="permlab_dcf_custom_request_event">Gửi/nhận yêu cầu/sự kiện DCF tùy chỉnh</string>
+    <string name="permlab_mpam_access_custom_permission">Quyền truy cập MPAM</string>
+    <string name="permlab_receiveQSM">Nhận tin nhắn vệ tinh</string>
+    <string name="permlab_sec_dnd">Bật tính năng Không làm phiền cho SIM phụ</string>
+    <string name="permlab_sendQSM">Gửi tin nhắn vệ tinh</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="app_fix">
+        <item>miui,mở,tải xuống</item>
+        <item>tải xuống,phần mềm,mở,ở đâu,nằm ở đâu,chỗ nào,cách,làm sao,ứng dụng,tải ứng dụng,tải về và cài đặt,phần mềm ứng dụng,tải miễn phí</item>
+    </string-array>
+    <string-array name="contact_query_keywords">
+        <item>Danh bạ</item>
+        <item>Điện thoại</item>
+        <item>Sổ danh bạ</item>
+    </string-array>
+    <string-array name="func_fix">
+        <item>miui,mở,tải xuống</item>
+        <item>tải xuống,phần mềm,mở,ở đâu,nằm ở đâu,chỗ nào,cách,làm sao,cài đặt,cách cài đặt</item>
+    </string-array>
+    <string-array name="setting_fix">
+        <item>điện thoại xiaomi,điện thoại redmi,hệ thống,miui,cách,làm sao,cài đặt,mở,hủy,tắt</item>
+        <item>tải xuống,mở,phần mềm,ở đâu,nằm ở đâu,chỗ nào,cách,làm sao,cài đặt,hủy,cách khắc phục,điện thoại,tắt,cách cài đặt</item>
+    </string-array>
+</resources>

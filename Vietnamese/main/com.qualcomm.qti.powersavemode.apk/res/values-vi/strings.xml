@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Chế độ nguồn khả dụng</string>
+    <string name="help_resource">Nó sẽ cung cấp các chế độ nguồn có hiệu năng tốt hơn, giúp kéo dài thời lượng pin và mang lại trải nghiệm tiêu thụ điện năng tốt hơn.</string>
+    <string name="power_save_mode_option_deep">Chế độ sâu</string>
+    <string name="power_save_mode_option_light">Chế độ nhẹ</string>
+    <string name="power_save_mode_option_medium">Chế độ trung bình</string>
+    <string name="power_save_mode_option_none">Không</string>
+</resources>

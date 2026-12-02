@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="callNoAnswerTimeFormat">
+        <item quantity="other">Đổ chuông %d lần</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Tức thì</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">Trong %d phút</item>
+    </plurals>
+    <plurals name="mark_number_dialog_subtitle_second">
+        <item quantity="other">Được báo cáo bởi %d người dùng</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="other">%1$d đã chọn</item>
+    </plurals>
+    <plurals name="more_coupons_count">
+        <item quantity="other">%d phiếu giảm giá</item>
+        <item quantity="one">1 phiếu giảm giá</item>
+    </plurals>
+    <plurals name="review_count">
+        <item quantity="other">Xem tất cả %d bình luận</item>
+        <item quantity="one">Xem 1 bình luận</item>
+    </plurals>
+</resources>

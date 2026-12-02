@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cập nhật Hệ thống Động</string>
+    <string name="keyguard_description">Vui lòng nhập mật khẩu và tiếp tục Cập nhật Hệ thống Động</string>
+    <string name="keyguard_title">Cập nhật Hệ thống Động</string>
+    <string name="notification_action_cancel">Hủy</string>
+    <string name="notification_action_discard">Bỏ</string>
+    <string name="notification_action_reboot_to_dynsystem">Khởi động lại</string>
+    <string name="notification_action_reboot_to_origin">Khởi động lại</string>
+    <string name="notification_channel_name">Cập nhật Hệ thống Động</string>
+    <string name="notification_dynsystem_in_use">Hiện đang chạy hệ thống động. Khởi động lại để sử dụng phiên bản Android gốc.</string>
+    <string name="notification_image_validation_failed">Xác thực hình ảnh thất bại. Hủy cài đặt.</string>
+    <string name="notification_install_completed">Hệ thống động đã sẵn sàng. Để bắt đầu sử dụng, khởi động lại thiết bị.</string>
+    <string name="notification_install_failed">Cài đặt thất bại</string>
+    <string name="notification_install_inprogress">Đang cài đặt</string>
+    <string name="toast_dynsystem_discarded">Hệ thống động đã bị loại bỏ</string>
+    <string name="toast_failed_to_disable_dynsystem">Không thể tắt hệ thống động</string>
+    <string name="toast_failed_to_reboot_to_dynsystem">Không thể khởi động lại hoặc tải hệ thống động</string>
+</resources>

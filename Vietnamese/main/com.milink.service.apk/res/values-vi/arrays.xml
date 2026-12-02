@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="debug_mode_protocol_entries">
+        <item>Mặc định</item>
+        <item>MiPlay</item>
+        <item>Miracast</item>
+        <item>AirKan</item>
+        <item>LeLink</item>
+        <item>DLNA</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="settings_search_connection_home">
+        <item>Kết nối liên thông</item>
+        <item>Kết nối liên thông/Kết nối liên thông</item>
+        <item>Kết nối liên thông thiết bị, Dịch vụ kết nối liên thông thiết bị, Xiaomi, Xiaomi AIoT, AIoT, Kết hợp màn hình, kết nối thông minh, Xiaomi Smart Hub, Kết nối liên thông, Duo, điện thoại Xiaomi, máy tính xách tay Xiaomi, Đa màn hình, Duet, truyền phát, kết hợp ứng dụng, chuyển tiếp, Chuyển tiếp ứng dụng, Phản chiếu, Hệ sinh thái Xiaomi, kết nối thiết bị</item>
+    </string-array>
+    <string-array name="settings_search_connection_privacy">
+        <item>Quyền riêng tư</item>
+        <item>Kết nối liên thông/Quyền riêng tư</item>
+        <item>Quyền riêng tư và kết nối liên thông, Quyền riêng tư</item>
+    </string-array>
+    <string-array name="settings_search_connection_service">
+        <item>Kết nối liên thông</item>
+        <item>Kết nối liên thông/Kết nối liên thông</item>
+        <item>Dịch vụ kết nối liên thông, Kết nối liên thông</item>
+    </string-array>
+    <string-array name="settings_search_mi_share">
+        <item>Chia sẻ Xiaomi</item>
+        <item>Kết nối liên thông/Xiaomi Share</item>
+        <item>Chia sẻ Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_relay_app">
+        <item>Chuyển tiếp ứng dụng</item>
+        <item>Kết nối liên thông/Ứng dụng</item>
+        <item><item>App handoff</item></item>
+    </string-array>
+    <string-array name="settings_search_relay_call">
+        <item>Đồng bộ cuộc gọi</item>
+        <item>Kết nối liên thông/Đồng bộ cuộc gọi</item>
+        <item>Đồng bộ cuộc gọi</item>
+    </string-array>
+    <string-array name="settings_search_relay_network">
+        <item>Hỗ trợ mạng</item>
+        <item>Kết nối liên thông/Hỗ trợ mạng</item>
+        <item>Hỗ trợ mạng</item>
+    </string-array>
+    <string-array name="settings_search_relay_network_2">
+        <item>Kết nối chia sẻ</item>
+        <item>Kết nối liên thông/Kết nối chia sẻ</item>
+        <item>Kết nối chia sẻ</item>
+    </string-array>
+    <string-array name="settings_search_relay_network_global">
+        <item>Đồng bộ mạng</item>
+        <item>Kết nối liên thông/Đồng bộ mạng</item>
+        <item>Đồng bộ mạng</item>
+    </string-array>
+    <string-array name="settings_search_screen_cast">
+        <item>Truyền màn hình</item>
+        <item>Kết nối liên thông/Truyền màn hình</item>
+        <item>Truyền màn hình, Thu nhỏ cửa sổ, Truyền màn hình khi tắt màn hình</item>
+    </string-array>
+    <string-array name="settings_search_screen_cast_help">
+        <item>Trợ giúp</item>
+        <item>Kết nối liên thông/Truyền màn hình/Trợ giúp</item>
+        <item>Trợ giúp</item>
+    </string-array>
+    <string-array name="settings_search_share_Launcher">
+        <item>Màn hình chính+</item>
+        <item>Kết nối liên thông/Màn hình chính+</item>
+        <item>Màn hình chính+</item>
+    </string-array>
+    <string-array name="settings_search_share_camera">
+        <item>Camera liên thiết bị</item>
+        <item>Kết nối liên thông/Camera liên thiết bị</item>
+        <item>Camera liên thiết bị</item>
+    </string-array>
+    <string-array name="settings_search_share_clipboard">
+        <item>Khay nhớ tạm</item>
+        <item>Kết nối liên thông/Khay nhớ tạm</item>
+        <item>Khay nhớ tạm</item>
+    </string-array>
+    <string-array name="settings_search_share_file">
+        <item>Tệp tin liên thiết bị</item>
+        <item>Kết nối liên thông/Tệp tin đa thiết bị</item>
+        <item>Tệp tin đa thiết bị</item>
+    </string-array>
+    <string-array name="settings_search_share_notify">
+        <item>Thông báo đa thiết bị</item>
+        <item>Kết nối liên thông/Thông báo</item>
+        <item>Thông báo đa thiết bị</item>
+    </string-array>
+    <string-array name="settings_search_upay">
+        <item>Thanh toán đa thiết bị</item>
+        <item>Kết nối liên thông/Thanh toán đa thiết bị</item>
+        <item>Thanh toán đa thiết bị;thanh toán trên các thiết bị</item>
+    </string-array>
+</resources>

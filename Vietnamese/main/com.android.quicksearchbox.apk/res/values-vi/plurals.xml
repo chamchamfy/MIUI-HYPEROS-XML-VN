@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Trong %d phút</item>
+        <item quantity="other">Trong %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="favor_delete_message">
+        <item quantity="one">Xóa %d mục đã chọn?</item>
+        <item quantity="other">Xóa %d mục đã chọn?</item>
+    </plurals>
+    <plurals name="favor_delete_succeed">
+        <item quantity="one">Đã xóa %d mục</item>
+        <item quantity="other">Đã xóa %d mục</item>
+    </plurals>
+    <plurals name="favor_select_num">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">trong %d phút</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="switch_prompt_content">
+        <item quantity="one">"Bạn chưa cho phép tìm kiếm cho %d mục"</item>
+        <item quantity="other">"Bạn chưa cho phép tìm kiếm cho %d mục"</item>
+    </plurals>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="altgr_keyboard_layout_list">
+        <item>Bàn phím Tây Ban Nha</item>
+        <item>Bàn phím Pháp</item>
+        <item>Bàn phím Đức</item>
+    </string-array>
+    <string-array name="choose_ask_type">
+        <item>Luôn hỏi</item>
+        <item>Ứng dụng mặc định</item>
+        <item>Ứng dụng kép</item>
+    </string-array>
+    <string-array name="dock_location_entries">
+        <item>Trái</item>
+        <item>Phải</item>
+    </string-array>
+    <string-array name="key_and_gesture_shortcut_action">
+        <item>Nhấn giữ phím Màn hình chính</item>
+        <item>Nhấn giữ phím Menu</item>
+        <item>Nhấn giữ phím Quay lại</item>
+        <item>Tổ hợp phím Nguồn + Màn hình chính</item>
+        <item>Tổ hợp phím Nguồn + Menu</item>
+        <item>Tổ hợp phím Nguồn + Quay lại</item>
+        <item>Không có phím</item>
+    </string-array>
+    <string-array name="screen_key_position_action">
+        <item>Nút Menu ở bên trái, nút Quay lại ở bên phải</item>
+        <item>Nút Quay lại ở bên trái, nút Menu ở bên phải</item>
+    </string-array>
+    <string-array name="screen_key_press_action">
+        <item>Hiển thị khay ứng dụng gần đây</item>
+        <item>Hiển thị menu</item>
+    </string-array>
+    <string-array name="screen_key_press_action_value">
+        <item>Bảng điều khiển gần đây</item>
+        <item>Hiển thị menu</item>
+    </string-array>
+    <string-array name="strg_keyboard_layout_list">
+        <item>Bố cục bàn phím tiếng Đức</item>
+    </string-array>
+    <string-array name="switch_apps_entries">
+        <item>Đã sử dụng trong Không gian thứ nhất</item>
+        <item>Đã sử dụng trong không gian hiện tại</item>
+        <item>Đã sử dụng ở cả hai không gian</item>
+    </string-array>
+    <string-array name="switch_apps_msg_confirms">
+        <item>Dữ liệu ứng dụng sẽ bị mất sau khi chuyển ứng dụng sang Không gian thứ nhất.</item>
+        <item>Dữ liệu ứng dụng sẽ bị mất sau khi chuyển ứng dụng sang không gian hiện tại.</item>
+        <item>Các ứng dụng được sử dụng ở cả hai không gian.</item>
+    </string-array>
+    <string-array name="switch_apps_title_confirms">
+        <item>Dữ liệu ứng dụng sẽ bị mất</item>
+        <item>Dữ liệu ứng dụng sẽ bị mất</item>
+        <item>Chú ý</item>
+    </string-array>
+</resources>

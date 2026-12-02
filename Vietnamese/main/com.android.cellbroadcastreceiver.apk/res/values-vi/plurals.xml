@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<resources>
+	<plurals name="wifi_tether_connected_summary">
+		<item quantity="one">%1$d thiết bị đã kết nối</item>
+		<item quantity="other">%1$d thiết bị đã kết nối</item>
+	</plurals>
+</resources>

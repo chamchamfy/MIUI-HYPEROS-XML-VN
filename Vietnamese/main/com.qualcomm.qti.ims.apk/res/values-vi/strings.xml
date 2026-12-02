@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+	<string name="call_notification_answer_action">Trả lời</string>
+	<string name="call_notification_answer_video_action">Cuộc gọi video</string>
+	<string name="call_notification_decline_action">Từ chối</string>
+	<string name="call_notification_hang_up_action">Cúp máy</string>
+	<string name="call_notification_incoming_text">Cuộc gọi đến</string>
+	<string name="call_notification_ongoing_text">Cuộc gọi đi</string>
+	<string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
+	<string name="ims_settings">Cài đặt IMS</string>
+	<string name="ims_to_cs_retry_summary">Tự động thử lại liên lạc bằng giọng nói thông thường (được khuyến nghị)</string>
+	<string name="ims_to_cs_retry_title">CS thử lại</string>
+	<string name="ims_vt_call_quality_high">Cao</string>
+	<string name="ims_vt_call_quality_low">Thấp</string>
+	<string name="ims_vt_call_quality_set_failed">Không thể đặt chất lượng video</string>
+	<string name="ims_vt_call_quality_title">Chất lượng cuộc gọi VT</string>
+	<string name="ims_vt_call_quality_unknown">Không rõ</string>
+	<string name="qti_ims_call_deflect_title">Số chuyển tiếp cuộc gọi</string>
+	<string name="qti_ims_number_not_set">Chưa được đặt</string>
+	<string name="status_bar_notification_info_overflow">999+</string>
+</resources>

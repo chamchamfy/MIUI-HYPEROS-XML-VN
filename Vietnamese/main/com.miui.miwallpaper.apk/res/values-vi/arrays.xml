@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="settings_search_earth">
+        <item>Trang chủ</item>
+        <item>Hình nền/Hình nền siêu đẹp/Trang chủ</item>
+        <item>Trái Đất;Hình nền siêu đẹp;Phiên bản Trái Đất;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_geometry">
+        <item>Hình học</item>
+        <item>Hình nền/Hình nền siêu đẹp/Hình học</item>
+        <item>Hình học;Trừu tượng;Hình nền siêu đẹp;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_mars">
+        <item>Hành tinh đỏ</item>
+        <item>Hình nền/Hình nền siêu đẹp/Hành tinh đỏ</item>
+        <item>Sao Hỏa;Phiên bản Sao Hỏa;Hình nền siêu đẹp;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_moon">
+        <item>Mặt Trăng</item>
+        <item>Hình nền/Hình nền siêu đẹp/Mặt Trăng</item>
+        <item>Không gian;Mặt Trăng;Hình nền siêu đẹp;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_saturn">
+        <item>Vòng Saturn</item>
+        <item>Hình nền/Hình nền siêu đẹp/Vòng Saturn</item>
+        <item>Sao Thổ;Vòng Saturn;Hình nền siêu đẹp;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_snowmountain">
+        <item>Đỉnh núi tuyết</item>
+        <item>Hình nền/Hình nền siêu đẹp/Đỉnh núi tuyết</item>
+        <item>Đỉnh núi tuyết;Núi;Hình nền siêu đẹp;Hình nền</item>
+    </string-array>
+    <string-array name="settings_search_superwp">
+        <item>Hình nền siêu đẹp</item>
+        <item>Hình nền/Hình nền siêu đẹp</item>
+        <item>Hình nền siêu đẹp;Hình nền;Hình nền động;Hình nền 3D</item>
+    </string-array>
+    <string-array name="settings_search_weather">
+        <item>Thời tiết</item>
+        <item>Hình nền/Siêu hình nền/Thời tiết</item>
+        <item>Thời tiết; Thông tin thời tiết; Siêu hình nền; Hình nền</item>
+    </string-array>
+</resources>

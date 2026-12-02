@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MusicFX</string>
+    <string name="bass_boost_strength">Tăng bass</string>
+    <string name="call_notification_answer_action">Trả lời</string>
+    <string name="call_notification_answer_video_action">Cuộc gọi video</string>
+    <string name="call_notification_decline_action">Từ chối</string>
+    <string name="call_notification_hang_up_action">Cúp máy</string>
+    <string name="call_notification_incoming_text">Cuộc gọi đến</string>
+    <string name="call_notification_ongoing_text">Cuộc gọi đi</string>
+    <string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
+    <string name="ci_extreme">Bộ khuếch đại hiệu ứng</string>
+    <string name="classical">Cổ điển</string>
+    <string name="combo_device">Hiệu ứng chỉ hỗ trợ khi phát qua tai nghe.</string>
+    <string name="dance">Nhảy</string>
+    <string name="eq_custom">Để tùy chỉnh, chọn Tùy chỉnh</string>
+    <string name="eq_dialog_title">Bộ cân bằng</string>
+    <string name="flat">Bình thường</string>
+    <string name="folk">Dân gian</string>
+    <string name="headset_plug">Hãy cắm tai nghe để sử dụng các hiệu ứng này.</string>
+    <string name="heavy_metal">Heavy Metal</string>
+    <string name="hip_hop">Hip Hop</string>
+    <string name="jazz">Jazz</string>
+    <string name="main_toggle_effects_title">Hiệu ứng âm thanh</string>
+    <string name="no_effects">Không có hiệu ứng khả dụng.</string>
+    <string name="none">Không</string>
+    <string name="normal">Bình thường</string>
+    <string name="picker_title">Bảng điều khiển hiệu ứng âm nhạc</string>
+    <string name="pop">Pop</string>
+    <string name="power_on_prompt">Nhấn nút nguồn ở góc trên bên phải.</string>
+    <string name="pr_dialog_title">Giá trị âm vang đặt trước</string>
+    <string name="pr_summary">Hiệu ứng âm vang trong phòng bổ sung</string>
+    <string name="pr_title">Âm vang:</string>
+    <string name="rock">Rock</string>
+    <string name="setup">Cài đặt</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="toggle_button_off">Tắt</string>
+    <string name="toggle_button_on">Bật</string>
+    <string name="user">Người dùng</string>
+    <string name="virtualizer_strength">Âm thanh vòm</string>
+</resources>

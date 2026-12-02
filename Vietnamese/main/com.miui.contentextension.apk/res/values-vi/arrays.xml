@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="multi_floating_package_allow_list">
+        <item>Trung tâm bảo mật</item>
+        <item>Thời tiết</item>
+        <item>Ghi chú</item>
+        <item>Thư viện</item>
+        <item>Dịch vụ đám mây</item>
+    </string-array>
+    <string-array name="setting_image_recognize_category_text">
+        <item>Động vật</item>
+        <item>Thực vật</item>
+        <item>Danh nhân</item>
+        <item>Phim</item>
+        <item>Sách</item>
+        <item>Bức tranh nổi tiếng</item>
+        <item>Danh thiếp</item>
+        <item>Chuyển văn bản</item>
+    </string-array>
+</resources>

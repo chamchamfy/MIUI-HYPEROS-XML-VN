@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <plurals name="sim_export_success_toast_fmt">
+        <item quantity="one">Đã xuất 1 liên hệ SIM</item>
+        <item quantity="other">Đã xuất %d liên hệ SIM</item>
+    </plurals>
+</resources>

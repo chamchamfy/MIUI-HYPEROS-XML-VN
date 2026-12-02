@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="array_diag_log_type">
+        <item>Modem</item>
+        <item>âm thanh</item>
+        <item>GPS</item>
+        <item>cảm biến</item>
+    </string-array>
+    <string-array name="array_hook_interface_type">
+        <item>Cổng COM</item>
+        <item>Cổng phụ</item>
+    </string-array>
+    <string-array name="data_delimiter">
+        <item>Dấu phẩy phân tách</item>
+        <item>Dấu cách phân tách</item>
+    </string-array>
+    <string-array name="data_type">
+        <item>Thập phân</item>
+        <item>Thập lục phân</item>
+    </string-array>
+    <string-array name="mbn_txt_path_name">
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="mbn_type">
+        <item>Phần cứng</item>
+        <item>Phần mềm</item>
+    </string-array>
+    <string-array name="modem_network_types">
+        <item>GSM</item>
+        <item>WCDMA</item>
+        <item>LTE</item>
+        <item>NR</item>
+    </string-array>
+    <string-array name="mtb_array_ant_status">
+        <item>Bật Asdiv</item>
+        <item>Tắt Asdiv</item>
+        <item>Xuyên ăng-ten</item>
+        <item>Hoán đổi ăng-ten</item>
+    </string-array>
+    <string-array name="nv_efs_opt_fail_cause_desc">
+        <item>Thao tác thành công</item>
+        <item>Mục chưa được kích hoạt</item>
+    </string-array>
+    <string-array name="private_nv_backup_type">
+        <item>Có dữ liệu riêng tư (imei v.v.)</item>
+        <item>Không có dữ liệu riêng tư (imei v.v.)</item>
+    </string-array>
+    <string-array name="sar_test_status">
+        <item>Đóng</item>
+        <item>Mặc định</item>
+        <item>Mở (Bắt buộc)</item>
+    </string-array>
+    <string-array name="string_array_common_switch_type">
+        <item>TẮT</item>
+        <item>BẬT</item>
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="sub_id_idx">
+        <item>PHỤ 0</item>
+        <item>PHỤ 1</item>
+    </string-array>
+    <string-array name="sub_id_mask">
+        <item>PHỤ 0</item>
+        <item>PHỤ 1</item>
+        <item>Tất cả PHỤ</item>
+    </string-array>
+    <string-array name="sub_id_mask_2">
+        <item>PHỤ 0</item>
+        <item>PHỤ 1</item>
+    </string-array>
+    <string-array name="sub_mask_single">
+        <item>PHỤ 0</item>
+    </string-array>
+    <string-array name="xiaomi_ramdump_type">
+        <item>Mặc định</item>
+        <item>đóng</item>
+        <item>mở</item>
+    </string-array>
+    <string-array name="xiaomi_ssr_dump_type">
+        <item>Mặc định</item>
+        <item>SSR</item>
+        <item>Trích xuất toàn bộ</item>
+        <item>Không hợp lệ</item>
+    </string-array>
+</resources>

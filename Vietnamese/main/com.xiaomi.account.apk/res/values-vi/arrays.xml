@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="education">
+        <item>Trung học</item>
+        <item>Trung cấp</item>
+        <item>Phổ thông trung học</item>
+        <item>Trung cấp</item>
+        <item>Đại học</item>
+        <item>Thạc sĩ</item>
+        <item>Tiến sĩ</item>
+    </string-array>
+    <string-array name="income">
+        <item>&lt;2,000 Tệ</item>
+        <item>2,001~4,000 Tệ</item>
+        <item>4,001~6,000 Tệ</item>
+        <item>6,001~8,000 Tệ</item>
+        <item>8,001~12,000 Tệ</item>
+        <item>12,000 Tệ</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="passport_privacy_dialog_optional_perm_desc">
+        <item>Máy ảnh</item>
+    </string-array>
+    <string-array name="passport_privacy_dialog_runtime_perm_desc">
+        <item>Để truy cập số điện thoại của thiết bị nhằm hỗ trợ đăng nhập bằng một chạm, và khi sử dụng Chế độ thất lạc trong Tìm thiết bị để có thể thực hiện cuộc gọi đến số bạn cung cấp</item>
+        <item>Để thực hiện cuộc gọi đến số điện thoại bạn cung cấp khi sử dụng Chế độ thất lạc trong Tìm thiết bị</item>
+        <item>Để định vị thiết bị của bạn thông qua Tìm thiết bị</item>
+        <item>"Để định vị thiết bị của bạn qua SMS khi không có kết nối mạng"</item>
+        <item>Để truy cập hoặc lưu trữ dữ liệu liên quan đến Tìm thiết bị</item>
+        <item>Để yêu cầu thiết bị phát âm thanh trong Tìm thiết bị</item>
+    </string-array>
+    <string-array name="question_no1">
+        <item>Gia đình</item>
+        <item>Tên bà ngoại</item>
+        <item>Tên ông ngoại</item>
+        <item>Tên ông nội</item>
+        <item>Tên bà nội</item>
+        <item>Sinh nhật cha</item>
+        <item>Sinh nhật mẹ</item>
+        <item>Tuổi của cha mẹ bạn cách nhau bao nhiêu (năm và tháng)?</item>
+    </string-array>
+    <string-array name="question_no2">
+        <item>Trường cũ</item>
+        <item>Tên thầy chủ nhiệm hồi trung học của bạn?</item>
+        <item>Tên thầy chủ nhiệm hồi tiểu học của bạn?</item>
+        <item>Mã số sinh viên hồi đại học của bạn</item>
+        <item>Tên người bạn cùng phòng thời đại học là gì?</item>
+        <item>Tên của thầy hướng dẫn ở trường đại học là gì?</item>
+    </string-array>
+    <string-array name="question_no3">
+        <item>Thông tin cá nhân</item>
+        <item>Cha mẹ gọi bạn biệt danh là gì?</item>
+        <item>6 số cuối của hộ chiếu</item>
+        <item>Bạn sinh ở bệnh viện nào?</item>
+        <item>Tên người bạn tốt nhất của bạn là gì?</item>
+    </string-array>
+    <string-array name="question_no4">
+        <item>Lần đầu</item>
+        <item>Tên của thú cưng đầu tiên của bạn là gì?</item>
+        <item>Tên của bạn gái/bạn trai đầu tiên của bạn là gì?</item>
+        <item>Tên công ty bạn làm việc đầu tiên là gì?</item>
+    </string-array>
+    <string-array name="question_no5">
+        <item>Tình trạng hôn nhân</item>
+        <item>Bạn kết hôn khi nào?</item>
+        <item>Tên vợ/chồng của bạn</item>
+        <item>Sinh nhật vợ/chồng của bạn</item>
+    </string-array>
+    <string-array name="settings_search_account_and_authority">
+        <item>Tài khoản</item>
+        <item>Thêm và quản lý tài khoản bên thứ ba</item>
+        <item>Ủy quyền;Tài khoản;Tài khoản Mi;Thêm;Ghép nối;Xiaomi;Xem;SNS;WeChat;Google;Weibo</item>
+    </string-array>
+    <string-array name="settings_search_account_and_authority_global">
+        <item>Tài khoản</item>
+        <item>Thêm và quản lý tài khoản bên thứ ba</item>
+        <item>Tài khoản;Mạng xã hội;Facebook;Google;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_account_and_authority_non_global">
+        <item>Tài khoản</item>
+        <item>Xem các tài khoản WeChat và mạng xã hội khác đã kết nối</item>
+        <item>Quyền;Mạng xã hội;WeChat;Tài khoản Xiaomi;Tài khoản</item>
+    </string-array>
+    <string-array name="settings_search_change_password">
+        <item>Đổi mật khẩu</item>
+        <item>Đổi mật khẩu Tài khoản Xiaomi</item>
+        <item>Đổi mật khẩu;Cập nhật mật khẩu;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_cloud_space_share">
+        <item>Dung lượng lưu trữ gia đình</item>
+        <item>Xem/bật dung lượng lưu trữ gia đình</item>
+        <item>Dung lượng lưu trữ gia đình;Chia sẻ lưu trữ</item>
+    </string-array>
+    <string-array name="settings_search_family_service">
+        <item>Dịch vụ gia đình</item>
+        <item>Xem/bật dịch vụ gia đình</item>
+        <item>Gia đình;Dịch vụ gia đình;Chia sẻ gia đình</item>
+    </string-array>
+    <string-array name="settings_search_help_center">
+        <item>Trợ giúp</item>
+        <item>Nhận trợ giúp và hỗ trợ cho Tài khoản Xiaomi</item>
+        <item>Tài khoản Mi;Tài khoản;Tài khoản Xiaomi;Trợ giúp tài khoản;Trung tâm trợ giúp</item>
+    </string-array>
+    <string-array name="settings_search_login_2_step_verify">
+        <item>Xác thực 2 bước</item>
+        <item>Đặt xác thực 2 bước cho Tài khoản Mi của bạn</item>
+        <item>Đăng nhập;Đăng nhập;2 bước;xác minh;Xiaomi;Tài khoản;Tài khoản Mi;Cài đặt</item>
+    </string-array>
+    <string-array name="settings_search_login_and_security">
+        <item>Bảo mật tài khoản</item>
+        <item>Số điện thoại và email khôi phục, quản lý mật khẩu</item>
+        <item>Bảo mật tài khoản;Đăng nhập;Số điện thoại khôi phục;Email khôi phục;Bảo vệ tài khoản;Số điện thoại;Email;Đổi mật khẩu;Thêm số điện thoại;Thêm email;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_manage_device">
+        <item>Thiết bị</item>
+        <item>Quản lý các thiết bị liên kết với Tài khoản Xiaomi của bạn</item>
+        <item>Quản lý thiết bị;Thiết bị của tôi;Thiết bị;Danh sách thiết bị;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_payment_information">
+        <item>Thông tin thanh toán</item>
+        <item>Xem và quản lý thông tin thanh toán</item>
+        <item>Thanh toán;Thông tin;Xiaomi;Tài khoản Mi;Tài khoản</item>
+    </string-array>
+    <string-array name="settings_search_privacy_policy">
+        <item>Chính sách quyền riêng tư</item>
+        <item>Xem Chính sách quyền riêng tư của Tài khoản Xiaomi</item>
+        <item>Tài khoản Mi;Tài khoản;Tài khoản Xiaomi;Chính sách quyền riêng tư</item>
+    </string-array>
+    <string-array name="settings_search_security_email_address">
+        <item>Email khôi phục</item>
+        <item>Thêm email khôi phục</item>
+        <item>Email khôi phục;Email;Thêm email;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_security_phone_number">
+        <item>Số điện thoại khôi phục</item>
+        <item>Thêm số điện thoại khôi phục</item>
+        <item>Số điện thoại khôi phục;Thêm số điện thoại;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_system_ad">
+        <item>Quảng cáo</item>
+        <item>Quản lý quảng cáo hệ thống</item>
+        <item>Quảng cáo;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_user_information">
+        <item>Thông tin tài khoản</item>
+        <item>Xem ảnh hồ sơ và quản lý thông tin tài khoản</item>
+        <item>Thông tin cá nhân;ảnh hồ sơ;biệt danh;thông tin tài khoản;Mi ID;ID;Tài khoản Mi;Tài khoản;Tài khoản Xiaomi</item>
+    </string-array>
+    <string-array name="settings_search_user_protocol">
+        <item>Điều khoản sử dụng</item>
+        <item>Điều khoản sử dụng</item>
+        <item>Tài khoản Mi;Tài khoản;Tài khoản Xiaomi;Điều khoản sử dụng;EULA</item>
+    </string-array>
+</resources>

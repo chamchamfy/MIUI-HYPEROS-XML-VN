@@ -1,0 +1,1358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ai_camera_default_prompts">
+        <item>Đây là gì?</item>
+        <item>Giải bài tập</item>
+        <item>Nhận diện chữ trong ảnh</item>
+        <item>Dịch chữ trong ảnh</item>
+    </string-array>
+    <string-array name="ai_camera_mode_name">
+        <item>Quét</item>
+        <item>Chụp mọi thứ</item>
+        <item>Chụp bài tập AI</item>
+        <item>Dịch</item>
+        <item>Nhận diện chữ</item>
+    </string-array>
+    <string-array name="ai_camera_question_mode_name">
+        <item>Nhanh</item>
+        <item>Chi tiết</item>
+        <item>Tiêu chuẩn</item>
+    </string-array>
+    <string-array name="ai_video_camera">
+        <item>Góc máy: Cố định</item>
+        <item>Góc máy: Không cố định</item>
+    </string-array>
+    <string-array name="ai_video_duration">
+        <item>Thời lượng: 5s</item>
+        <item>Thời lượng: 10s</item>
+    </string-array>
+    <string-array name="ai_video_home_tabs">
+        <item>Gợi ý</item>
+        <item>Ảnh thành video</item>
+        <item>Văn bản thành video</item>
+    </string-array>
+    <string-array name="android.permission.ACCESS_FINE_LOCATION">
+        <item>Truy cập vị trí</item>
+        <item>Cho các dịch vụ liên quan đến thời tiết</item>
+    </string-array>
+    <string-array name="android.permission.CAMERA">
+        <item>Truy cập camera</item>
+        <item>Để nhận diện các mục từ trang web</item>
+    </string-array>
+    <string-array name="android.permission.MEDIA_CONTENT_CONTROL">
+        <item>Điều chỉnh âm lượng phương tiện</item>
+        <item>Để điều chỉnh âm lượng bằng lệnh thoại</item>
+    </string-array>
+    <string-array name="android.permission.READ_CALENDAR">
+        <item>Lấy quyền đọc lịch</item>
+        <item>Khi bạn sử dụng dịch vụ lịch, bạn có thể bật tính năng lịch để sử dụng</item>
+    </string-array>
+    <string-array name="android.permission.READ_MEDIA_VIDEO">
+        <item>Lấy quyền truy cập tệp ảnh và video trên thiết bị</item>
+        <item>Khi bạn sử dụng dịch vụ bộ nhớ đệm video, bạn có thể bật quyền truy cập ảnh và video trên thiết bị để xem video được lưu trong bộ nhớ đệm</item>
+    </string-array>
+    <string-array name="android.permission.RECORD_AUDIO">
+        <item>Truy cập micro</item>
+        <item>Để sử dụng lệnh thoại</item>
+    </string-array>
+    <string-array name="android.permission.WRITE_CALENDAR">
+        <item>Lấy quyền ghi lịch</item>
+        <item>Khi bạn sử dụng dịch vụ lịch, bạn có thể bật tính năng lịch để sử dụng</item>
+    </string-array>
+    <string-array name="android.permission.WRITE_EXTERNAL_STORAGE">
+        <item>Truy cập và lưu mục vào bộ nhớ thiết bị</item>
+        <item>Để tải xuống và lưu các mục vào thiết bị của bạn</item>
+    </string-array>
+    <string-array name="bookmark_group_menu_choices">
+        <item>Chỉnh sửa</item>
+        <item>Xóa</item>
+        <item>Chọn</item>
+    </string-array>
+    <string-array name="bookmark_local_menu_choices">
+        <item>Mở trong tab mới</item>
+        <item>Sao chép URL</item>
+        <item>Xóa trang đã lưu</item>
+    </string-array>
+    <string-array name="bookmark_menu_choices">
+        <item>Mở trong tab mới</item>
+        <item>Chỉnh sửa đánh dấu</item>
+        <item>Thêm vào trang bắt đầu</item>
+        <item>Sao chép URL đánh dấu</item>
+        <item>Xóa các trang đánh dấu</item>
+        <item>Chọn</item>
+    </string-array>
+    <string-array name="bookmark_menu_more">
+        <item>Nhập trang đánh dấu</item>
+        <item>Xuất trang đánh dấu</item>
+        <item>Trang đánh dấu mới</item>
+        <item>Thư mục mới</item>
+    </string-array>
+    <string-array name="bookmarks_cm_customization">
+        <item>Mạng MM</item>
+        <item>http://a.10086.cn/j/6061/</item>
+        <item>Đọc sách trên di động</item>
+        <item>http://wap.cmread.com</item>
+        <item>Trò chơi di động</item>
+        <item>http://g.10086.cn</item>
+        <item>Video di động</item>
+        <item>http://wap.cmvideo.cn</item>
+        <item>Âm nhạc không dây</item>
+        <item>http://m.10086.cn/wireless/html5/index.html</item>
+        <item>Trang web lướt sóng</item>
+        <item>http://go.10086.cn/?coc=6GG2GGRq</item>
+        <item>Trang chủ Fetion</item>
+        <item>http://f.10086.cn</item>
+        <item>Hộp thư 139</item>
+        <item>http://mail.10086.cn</item>
+        <item>\12580</item>
+        <item>http://12580wap.10086.cn/?pid=PCM002942000</item>
+    </string-array>
+    <string-array name="bookmarks_cu_customization">
+        <item>Cổng thông tin Wo</item>
+        <item>http://www.wo.com.cn</item>
+    </string-array>
+    <string-array name="bookmarks_zh">
+        <item>Diễn đàn Xiaomi</item>
+        <item>http://bbs.xiaomi.cn/</item>
+        <item>Baidu</item>
+        <item>http://m.baidu.com/?from=1269a</item>
+        <item>Google</item>
+        <item>http://www.google.com.hk/</item>
+        <item>Sina</item>
+        <item>http://3g.sina.com.cn/</item>
+        <item>QQ</item>
+        <item>http://3g.qq.com/</item>
+        <item>Phoenix</item>
+        <item>http://i.ifeng.com/?ch=rj_mr</item>
+        <item>NetEase</item>
+        <item>http://3g.163.com/</item>
+    </string-array>
+    <string-array name="bookshelf__general_shared__main_categories">
+        <item>Giá sách</item>
+        <item>kệ sách</item>
+        <item>Giá sách</item>
+    </string-array>
+    <string-array name="city">
+        <item>A Bá</item>
+        <item>aba</item>
+        <item>\101271901</item>
+        <item>Aksu</item>
+        <item>akesu</item>
+        <item>\101130801</item>
+        <item>Altay</item>
+        <item>aletai</item>
+        <item>\101131401</item>
+        <item>Ngari</item>
+        <item>ali</item>
+        <item>\101140701</item>
+        <item>An Khang</item>
+        <item>ankang</item>
+        <item>\101110701</item>
+        <item>An Khánh</item>
+        <item>anqing</item>
+        <item>\101220601</item>
+        <item>An Sơn</item>
+        <item>anshan</item>
+        <item>\101070301</item>
+        <item>An Thuận</item>
+        <item>anshun</item>
+        <item>\101260301</item>
+        <item>An Dương</item>
+        <item>anyang</item>
+        <item>\101180201</item>
+        <item>Bạch Thành</item>
+        <item>baicheng</item>
+        <item>\101060601</item>
+        <item>Bách Sắc</item>
+        <item>baise</item>
+        <item>\101301001</item>
+        <item>Bạch Sơn</item>
+        <item>baishan</item>
+        <item>\101060901</item>
+        <item>Bạch Ngân</item>
+        <item>baiyin</item>
+        <item>\101161301</item>
+        <item>Bạng Phụ</item>
+        <item>bangbu</item>
+        <item>\101220201</item>
+        <item>Bảo Định</item>
+        <item>baoding</item>
+        <item>\101090201</item>
+        <item>Bảo Kê</item>
+        <item>baoji</item>
+        <item>\101110901</item>
+        <item>Bảo Sơn</item>
+        <item>baoshan</item>
+        <item>\101290501</item>
+        <item>Bao Đầu</item>
+        <item>baotou</item>
+        <item>\101080201</item>
+        <item>Ba Trung</item>
+        <item>bazhong</item>
+        <item>\101270901</item>
+        <item>Bắc Hải</item>
+        <item>beihai</item>
+        <item>\101301301</item>
+        <item>Bắc Kinh</item>
+        <item>beijing</item>
+        <item>\101010100</item>
+        <item>Bản Khê</item>
+        <item>benxi</item>
+        <item>\101070501</item>
+        <item>Tất Tiết</item>
+        <item>bijie</item>
+        <item>\101260701</item>
+        <item>Tân Châu</item>
+        <item>binzhou</item>
+        <item>\101121101</item>
+        <item>Bạc Châu</item>
+        <item>bozhou</item>
+        <item>\101220901</item>
+        <item>Thương Châu</item>
+        <item>cangzhou</item>
+        <item>\101090701</item>
+        <item>Trường Xuân</item>
+        <item>changchun</item>
+        <item>\101060101</item>
+        <item>Thường Đức</item>
+        <item>changde</item>
+        <item>\101250601</item>
+        <item>Qamdo</item>
+        <item>changdu</item>
+        <item>\101140501</item>
+        <item>Xương Cát</item>
+        <item>changji</item>
+        <item>\101130401</item>
+        <item>Trường Sa</item>
+        <item>changsha</item>
+        <item>\101250101</item>
+        <item>Trường Trị</item>
+        <item>changzhi</item>
+        <item>\101100501</item>
+        <item>Thường Châu</item>
+        <item>changzhou</item>
+        <item>\101191101</item>
+        <item>Sào Hồ</item>
+        <item>chaohu</item>
+        <item>\101220105</item>
+        <item>Triều Dương</item>
+        <item>chaoyang</item>
+        <item>\101071201</item>
+        <item>Triều Châu</item>
+        <item>chaozhou</item>
+        <item>\101281501</item>
+        <item>Thừa Đức</item>
+        <item>chengde</item>
+        <item>\101090402</item>
+        <item>Thành Đô</item>
+        <item>chengdou</item>
+        <item>\101270101</item>
+        <item>Sâm Châu</item>
+        <item>chenzhou</item>
+        <item>\101250501</item>
+        <item>Xích Phong</item>
+        <item>chifeng</item>
+        <item>\101080601</item>
+        <item>Trì Châu</item>
+        <item>chizhou</item>
+        <item>\101221701</item>
+        <item>Trùng Khánh</item>
+        <item>chongqing</item>
+        <item>\101040100</item>
+        <item>Sùng Tả</item>
+        <item>chongzuo</item>
+        <item>\101300201</item>
+        <item>Sở Hùng</item>
+        <item>chuxiong</item>
+        <item>\101290801</item>
+        <item>Trừ Châu</item>
+        <item>chuzhou</item>
+        <item>\101221101</item>
+        <item>Đại Lý</item>
+        <item>dali</item>
+        <item>\101290201</item>
+        <item>Đại Liên</item>
+        <item>dalian</item>
+        <item>\101070201</item>
+        <item>Đan Đông</item>
+        <item>dandong</item>
+        <item>\101070601</item>
+        <item>Đại Khánh</item>
+        <item>daqing</item>
+        <item>\101050901</item>
+        <item>Đại Đồng</item>
+        <item>datong</item>
+        <item>\101100201</item>
+        <item>Đại Hưng An Lĩnh</item>
+        <item>daxinganling</item>
+        <item>\101050701</item>
+        <item>Đạt Châu</item>
+        <item>dazhou</item>
+        <item>\101270601</item>
+        <item>Đức Hoành</item>
+        <item>dehong</item>
+        <item>\101291501</item>
+        <item>Đức Dương</item>
+        <item>deyang</item>
+        <item>\101272001</item>
+        <item>Đức Châu</item>
+        <item>dezhou</item>
+        <item>\101120401</item>
+        <item>Định Tây</item>
+        <item>dingxi</item>
+        <item>\101160201</item>
+        <item>Đông Hoản</item>
+        <item>dongguan</item>
+        <item>\101281601</item>
+        <item>Đông Dinh</item>
+        <item>dongying</item>
+        <item>\101121201</item>
+        <item>Ordos</item>
+        <item>eerduosi</item>
+        <item>\101080701</item>
+        <item>Ân Thi</item>
+        <item>enshi</item>
+        <item>\101201001</item>
+        <item>Ngạc Châu</item>
+        <item>ezhou</item>
+        <item>\101200301</item>
+        <item>Phòng Thành Cảng</item>
+        <item>fangchenggang</item>
+        <item>\101301401</item>
+        <item>Phật Sơn</item>
+        <item>foshan</item>
+        <item>\101280800</item>
+        <item>Phủ Thuận</item>
+        <item>fushun</item>
+        <item>\101070401</item>
+        <item>Phụ Tân</item>
+        <item>fuxin</item>
+        <item>\101070901</item>
+        <item>Phụ Dương</item>
+        <item>fuyang</item>
+        <item>\101220801</item>
+        <item>Phủ Châu</item>
+        <item>fuzhou</item>
+        <item>\101240401</item>
+        <item>Phúc Châu</item>
+        <item>fuzhou</item>
+        <item>\101230101</item>
+        <item>Cam Nam</item>
+        <item>gannan</item>
+        <item>\101050204</item>
+        <item>Cám Châu</item>
+        <item>ganzhou</item>
+        <item>\101240701</item>
+        <item>Cam Tư</item>
+        <item>ganzi</item>
+        <item>\101271801</item>
+        <item>Quảng An</item>
+        <item>guangan</item>
+        <item>\101270801</item>
+        <item>Quảng Nguyên</item>
+        <item>guangyuan</item>
+        <item>\101272101</item>
+        <item>Quảng Châu</item>
+        <item>guangzhou</item>
+        <item>\101280101</item>
+        <item>Quý Cảng</item>
+        <item>guigang</item>
+        <item>\101300801</item>
+        <item>Quế Lâm</item>
+        <item>guilin</item>
+        <item>\101300501</item>
+        <item>Quý Dương</item>
+        <item>guiyang</item>
+        <item>\101260101</item>
+        <item>Golog</item>
+        <item>guoluo</item>
+        <item>\101150501</item>
+        <item>Cố Nguyên</item>
+        <item>guyuan</item>
+        <item>\101170401</item>
+        <item>Cáp Nhĩ Tân</item>
+        <item>haerbin</item>
+        <item>\101050101</item>
+        <item>Hải Bắc</item>
+        <item>haibei</item>
+        <item>\101150801</item>
+        <item>Hải Đông</item>
+        <item>haidong</item>
+        <item>\101150201</item>
+        <item>Hải Khẩu</item>
+        <item>haikou</item>
+        <item>\101310101</item>
+        <item>Hải Tây</item>
+        <item>haixi</item>
+        <item>\101150701</item>
+        <item>Kumul</item>
+        <item>hami</item>
+        <item>\101131201</item>
+        <item>Hàm Đan</item>
+        <item>handan</item>
+        <item>\101091001</item>
+        <item>Hàng Châu</item>
+        <item>hangzhou</item>
+        <item>\101210101</item>
+        <item>Hán Trung</item>
+        <item>hanzhong</item>
+        <item>\101110801</item>
+        <item>Hạc Bích</item>
+        <item>hebi</item>
+        <item>\101181201</item>
+        <item>Hà Trì</item>
+        <item>hechi</item>
+        <item>\101301201</item>
+        <item>Hợp Phì</item>
+        <item>hefei</item>
+        <item>\101220101</item>
+        <item>Hạc Cương</item>
+        <item>hegang</item>
+        <item>\101051201</item>
+        <item>Hắc Hà</item>
+        <item>heihe</item>
+        <item>\101050601</item>
+        <item>Hành Thủy</item>
+        <item>hengshui</item>
+        <item>\101090801</item>
+        <item>Hành Dương</item>
+        <item>hengyang</item>
+        <item>\101250401</item>
+        <item>Hòa Điền</item>
+        <item>hetian</item>
+        <item>\101131301</item>
+        <item>Hà Nguyên</item>
+        <item>heyuan</item>
+        <item>\101281201</item>
+        <item>Hà Trạch</item>
+        <item>heze</item>
+        <item>\101121001</item>
+        <item>Hạ Châu</item>
+        <item>hezhou</item>
+        <item>\101300701</item>
+        <item>Hồng Hà</item>
+        <item>honghe</item>
+        <item>\101290301</item>
+        <item>Hoài An</item>
+        <item>huaian</item>
+        <item>\101190901</item>
+        <item>Hoài Bắc</item>
+        <item>huaibei</item>
+        <item>\101221201</item>
+        <item>Hoài Hóa</item>
+        <item>huaihua</item>
+        <item>\101251201</item>
+        <item>Hoài Nam</item>
+        <item>huainan</item>
+        <item>\101220401</item>
+        <item>Hoàng Cương</item>
+        <item>huanggang</item>
+        <item>\101200501</item>
+        <item>Hoàng Nam</item>
+        <item>huangnan</item>
+        <item>\101150301</item>
+        <item>Hoàng Sơn</item>
+        <item>huangshan</item>
+        <item>\101221001</item>
+        <item>Hoàng Thạch</item>
+        <item>huangshi</item>
+        <item>\101200601</item>
+        <item>Hohhot</item>
+        <item>huhehaote</item>
+        <item>\101080101</item>
+        <item>Huệ Châu</item>
+        <item>huizhou</item>
+        <item>\101280301</item>
+        <item>Hồ Lô Đảo</item>
+        <item>huludao</item>
+        <item>\101071401</item>
+        <item>Hồ Châu</item>
+        <item>huzhou</item>
+        <item>\101210201</item>
+        <item>Giam Tư</item>
+        <item>jiamusi</item>
+        <item>\101050401</item>
+        <item>Cát An</item>
+        <item>jian</item>
+        <item>\101240601</item>
+        <item>Giang Môn</item>
+        <item>jiangmen</item>
+        <item>\101281101</item>
+        <item>Tiêu Tác</item>
+        <item>jiaozuo</item>
+        <item>\101181101</item>
+        <item>Gia Hưng</item>
+        <item>jiaxing</item>
+        <item>\101210301</item>
+        <item>Gia Dục Quan</item>
+        <item>jiayuguan</item>
+        <item>\101161401</item>
+        <item>Yết Dương</item>
+        <item>jieyang</item>
+        <item>\101281901</item>
+        <item>Cát Lâm</item>
+        <item>jilin</item>
+        <item>\101060201</item>
+        <item>Tế Nam</item>
+        <item>jinan</item>
+        <item>\101120101</item>
+        <item>Kim Xương</item>
+        <item>jinchang</item>
+        <item>\101160601</item>
+        <item>Tấn Thành</item>
+        <item>jincheng</item>
+        <item>\101100601</item>
+        <item>Cảnh Đức Trấn</item>
+        <item>jingdezhen</item>
+        <item>\101240801</item>
+        <item>Kinh Môn</item>
+        <item>jingmen</item>
+        <item>\101201401</item>
+        <item>Kinh Châu</item>
+        <item>jingzhou</item>
+        <item>\101200801</item>
+        <item>Kim Hoa</item>
+        <item>jinhua</item>
+        <item>\101210901</item>
+        <item>Tế Ninh</item>
+        <item>jining</item>
+        <item>\101120701</item>
+        <item>Tấn Trung</item>
+        <item>jinzhong</item>
+        <item>\101100401</item>
+        <item>Cẩm Châu</item>
+        <item>jinzhou</item>
+        <item>\101070701</item>
+        <item>Cửu Giang</item>
+        <item>jiujiang</item>
+        <item>\101240201</item>
+        <item>Tửu Tuyền</item>
+        <item>jiuquan</item>
+        <item>\101160801</item>
+        <item>Kê Tây</item>
+        <item>jixi</item>
+        <item>\101051101</item>
+        <item>Tế Nguyên</item>
+        <item>jiyuan</item>
+        <item>\101181801</item>
+        <item>Khai Phong</item>
+        <item>kaifeng</item>
+        <item>\101180801</item>
+        <item>Kashgar</item>
+        <item>kashen</item>
+        <item>\101130901</item>
+        <item>Karamay</item>
+        <item>kelamayi</item>
+        <item>\101130201</item>
+        <item>Côn Minh</item>
+        <item>kunming</item>
+        <item>\101290101</item>
+        <item>Lai Tân</item>
+        <item>laibin</item>
+        <item>\101300401</item>
+        <item>Lai Vu</item>
+        <item>laiwu</item>
+        <item>\101121601</item>
+        <item>Lang Phường</item>
+        <item>langfang</item>
+        <item>\101090601</item>
+        <item>Lan Châu</item>
+        <item>lanzhou</item>
+        <item>\101160101</item>
+        <item>Lhasa</item>
+        <item>lasa</item>
+        <item>\101140101</item>
+        <item>Lạc Sơn</item>
+        <item>leshan</item>
+        <item>\101271401</item>
+        <item>Lương Sơn</item>
+        <item>liangshan</item>
+        <item>\101271601</item>
+        <item>Liên Vân Cảng</item>
+        <item>lianyungang</item>
+        <item>\101191001</item>
+        <item>Liêu Thành</item>
+        <item>liaocheng</item>
+        <item>\101121701</item>
+        <item>Liêu Dương</item>
+        <item>liaoyang</item>
+        <item>\101071001</item>
+        <item>Liêu Nguyên</item>
+        <item>liaoyuan</item>
+        <item>\101060701</item>
+        <item>Lệ Giang</item>
+        <item>lijiang</item>
+        <item>\101291401</item>
+        <item>Lâm Thương</item>
+        <item>lincang</item>
+        <item>\101291101</item>
+        <item>Lâm Phần</item>
+        <item>linfen</item>
+        <item>\101100701</item>
+        <item>Lâm Hạ</item>
+        <item>linxia</item>
+        <item>\101161101</item>
+        <item>Lâm Nghi</item>
+        <item>linyi</item>
+        <item>\101120901</item>
+        <item>Nyingchi</item>
+        <item>linzhi</item>
+        <item>\101140401</item>
+        <item>Lệ Thủy</item>
+        <item>lishui</item>
+        <item>\101210801</item>
+        <item>Liễu Châu</item>
+        <item>liuzhou</item>
+        <item>\101300301</item>
+        <item>Long Nham</item>
+        <item>longyan</item>
+        <item>\101230701</item>
+        <item>Lâu Để</item>
+        <item>loudi</item>
+        <item>\101250801</item>
+        <item>Lục An</item>
+        <item>luan</item>
+        <item>\101221501</item>
+        <item>Tháp Hà</item>
+        <item>luohe</item>
+        <item>\101181501</item>
+        <item>Lạc Dương</item>
+        <item>luoyang</item>
+        <item>\101180901</item>
+        <item>Lô Châu</item>
+        <item>luzhou</item>
+        <item>\101271001</item>
+        <item>Lữ Lương</item>
+        <item>lvliang</item>
+        <item>\101101100</item>
+        <item>Mã An Sơn</item>
+        <item>maanshan</item>
+        <item>\101220501</item>
+        <item>Mậu Danh</item>
+        <item>maoming</item>
+        <item>\101282001</item>
+        <item>Mi Sơn</item>
+        <item>meishan</item>
+        <item>\101271501</item>
+        <item>Mai Châu</item>
+        <item>meizhou</item>
+        <item>\101280401</item>
+        <item>Miên Dương</item>
+        <item>mianyang</item>
+        <item>\101270401</item>
+        <item>Mẫu Đơn Giang</item>
+        <item>mudanjiang</item>
+        <item>\101050301</item>
+        <item>Nam Xương</item>
+        <item>nanchang</item>
+        <item>\101240101</item>
+        <item>Nam Sung</item>
+        <item>nanchong</item>
+        <item>\101270501</item>
+        <item>Nam Kinh</item>
+        <item>nanjing</item>
+        <item>\101190101</item>
+        <item>Nam Ninh</item>
+        <item>nanning</item>
+        <item>\101300101</item>
+        <item>Nam Bình</item>
+        <item>nanping</item>
+        <item>\101230901</item>
+        <item>Nam Thông</item>
+        <item>nantong</item>
+        <item>\101190501</item>
+        <item>Nam Dương</item>
+        <item>nanyang</item>
+        <item>\101180701</item>
+        <item>Nội Giang</item>
+        <item>neijiang</item>
+        <item>\101271201</item>
+        <item>Nagqu</item>
+        <item>neiqu</item>
+        <item>\101140601</item>
+        <item>Ninh Ba</item>
+        <item>ningbo</item>
+        <item>\101210401</item>
+        <item>Ninh Đức</item>
+        <item>ningde</item>
+        <item>\101230301</item>
+        <item>Nộ Giang</item>
+        <item>nujiang</item>
+        <item>\101291201</item>
+        <item>Bàn Cẩm</item>
+        <item>panjin</item>
+        <item>\101071301</item>
+        <item>Phàn Chi Hoa</item>
+        <item>panzhihua</item>
+        <item>\101270201</item>
+        <item>Bình Đỉnh Sơn</item>
+        <item>pingdingshan</item>
+        <item>\101180501</item>
+        <item>Bình Lương</item>
+        <item>pingliang</item>
+        <item>\101160301</item>
+        <item>Bình Hương</item>
+        <item>pingxiang</item>
+        <item>\101240901</item>
+        <item>Phổ Nhĩ</item>
+        <item>puer</item>
+        <item>\101290901</item>
+        <item>Phủ Điền</item>
+        <item>putian</item>
+        <item>\101230401</item>
+        <item>Bộc Dương</item>
+        <item>puyang</item>
+        <item>\101181301</item>
+        <item>Thanh Đảo</item>
+        <item>qingdao</item>
+        <item>\101120201</item>
+        <item>Khánh Dương</item>
+        <item>qingyang</item>
+        <item>\101160401</item>
+        <item>Thanh Viễn</item>
+        <item>qingyuan</item>
+        <item>\101281301</item>
+        <item>Tần Hoàng Đảo</item>
+        <item>qinhuangdao</item>
+        <item>\101091101</item>
+        <item>Khâm Châu</item>
+        <item>qinzhou</item>
+        <item>\101301101</item>
+        <item>Tề Tề Cáp Nhĩ</item>
+        <item>qiqihaer</item>
+        <item>\101050201</item>
+        <item>Thất Đài Hà</item>
+        <item>qitaihe</item>
+        <item>\101051002</item>
+        <item>Tuyền Châu</item>
+        <item>quanzhou</item>
+        <item>\101230501</item>
+        <item>Khúc Tĩnh</item>
+        <item>qujing</item>
+        <item>\101290401</item>
+        <item>Cù Châu</item>
+        <item>quzhou</item>
+        <item>\101211001</item>
+        <item>Nhật Chiếu</item>
+        <item>rizhao</item>
+        <item>\101121501</item>
+        <item>Tam Môn Hiệp</item>
+        <item>sanmenxia</item>
+        <item>\101181701</item>
+        <item>Tam Minh</item>
+        <item>sanming</item>
+        <item>\101230801</item>
+        <item>Tam Á</item>
+        <item>sanya</item>
+        <item>\101310201</item>
+        <item>Thượng Hải</item>
+        <item>shanghai</item>
+        <item>\101020100</item>
+        <item>Thương Lạc</item>
+        <item>shangluo</item>
+        <item>\101110601</item>
+        <item>Thương Khâu</item>
+        <item>shangqiu</item>
+        <item>\101181001</item>
+        <item>Thượng Nhiêu</item>
+        <item>shangrao</item>
+        <item>\101240301</item>
+        <item>Sơn Nam</item>
+        <item>shannan</item>
+        <item>\101140301</item>
+        <item>Sán Đầu</item>
+        <item>shantou</item>
+        <item>\101280501</item>
+        <item>Sán Vĩ</item>
+        <item>shanwei</item>
+        <item>\101282101</item>
+        <item>Thiều Quan</item>
+        <item>shaoguan</item>
+        <item>\101280201</item>
+        <item>Thiệu Hưng</item>
+        <item>shaoxing</item>
+        <item>\101210501</item>
+        <item>Thiệu Dương</item>
+        <item>shaoyang</item>
+        <item>\101250901</item>
+        <item>Thẩm Dương</item>
+        <item>shenyang</item>
+        <item>\101070101</item>
+        <item>Thâm Quyến</item>
+        <item>shenzhen</item>
+        <item>\101280601</item>
+        <item>Thạch Gia Trang</item>
+        <item>shijiazhuang</item>
+        <item>\101090101</item>
+        <item>Thập Yển</item>
+        <item>shiyan</item>
+        <item>\101201101</item>
+        <item>Thạch Chủy Sơn</item>
+        <item>shizuishan</item>
+        <item>\101170201</item>
+        <item>Song Áp Sơn</item>
+        <item>shuangyashan</item>
+        <item>\101051301</item>
+        <item>Sóc Châu</item>
+        <item>shuozhou</item>
+        <item>\101100901</item>
+        <item>Tứ Bình</item>
+        <item>siping</item>
+        <item>\101060401</item>
+        <item>Tùng Nguyên</item>
+        <item>songyuan</item>
+        <item>\101060801</item>
+        <item>Tuy Hóa</item>
+        <item>suihua</item>
+        <item>\101050501</item>
+        <item>Toại Ninh</item>
+        <item>suining</item>
+        <item>\101270701</item>
+        <item>Tùy Châu</item>
+        <item>suizhou</item>
+        <item>\101201301</item>
+        <item>Túc Thiên</item>
+        <item>suqian</item>
+        <item>\101191301</item>
+        <item>Tô Châu</item>
+        <item>suzhou</item>
+        <item>\101190401</item>
+        <item>Tháp Thành</item>
+        <item>tacheng</item>
+        <item>\101131101</item>
+        <item>Thái An</item>
+        <item>taian</item>
+        <item>\101120801</item>
+        <item>Thái Nguyên</item>
+        <item>taiyuan</item>
+        <item>\101100101</item>
+        <item>Đài Châu</item>
+        <item>taizhou</item>
+        <item>\101210601</item>
+        <item>Thái Châu</item>
+        <item>taizhou</item>
+        <item>\101191201</item>
+        <item>Đường Sơn</item>
+        <item>tangshan</item>
+        <item>\101090501</item>
+        <item>Thiên Tân</item>
+        <item>tianjin</item>
+        <item>\101030100</item>
+        <item>Thiên Thủy</item>
+        <item>tianshui</item>
+        <item>\101160901</item>
+        <item>Thiết Lĩnh</item>
+        <item>tieling</item>
+        <item>\101071101</item>
+        <item>Đồng Xuyên</item>
+        <item>tongchuan</item>
+        <item>\101111001</item>
+        <item>Thông Hóa</item>
+        <item>tonghua</item>
+        <item>\101060501</item>
+        <item>Thông Liêu</item>
+        <item>tongliao</item>
+        <item>\101080501</item>
+        <item>Đồng Lăng</item>
+        <item>tongling</item>
+        <item>\101221301</item>
+        <item>Đồng Nhân</item>
+        <item>tongren</item>
+        <item>\101260601</item>
+        <item>Turpan</item>
+        <item>tulufan</item>
+        <item>\101130501</item>
+        <item>Duy Phường</item>
+        <item>weifang</item>
+        <item>\101120601</item>
+        <item>Uy Hải</item>
+        <item>weihai</item>
+        <item>\101121301</item>
+        <item>Vị Nam</item>
+        <item>weinan</item>
+        <item>\101110501</item>
+        <item>Văn Sơn</item>
+        <item>wenshan</item>
+        <item>\101290601</item>
+        <item>Ôn Châu</item>
+        <item>wenzhou</item>
+        <item>\101210701</item>
+        <item>Ô Hải</item>
+        <item>wuhai</item>
+        <item>\101080301</item>
+        <item>Vũ Hán</item>
+        <item>wuhan</item>
+        <item>\101200101</item>
+        <item>Vu Hồ</item>
+        <item>wuhu</item>
+        <item>\101220301</item>
+        <item>Ürümqi</item>
+        <item>wulumuqi</item>
+        <item>\101130101</item>
+        <item>Vũ Uy</item>
+        <item>wuwei</item>
+        <item>\101160501</item>
+        <item>Vô Tích</item>
+        <item>wuxi</item>
+        <item>\101190201</item>
+        <item>Ngô Trung</item>
+        <item>wuzhong</item>
+        <item>\101170301</item>
+        <item>Ngô Châu</item>
+        <item>wuzhou</item>
+        <item>\101300601</item>
+        <item>Hạ Môn</item>
+        <item>xiamen</item>
+        <item>\101230201</item>
+        <item>Tây An</item>
+        <item>xian</item>
+        <item>\101110101</item>
+        <item>Tương Đàm</item>
+        <item>xiangtan</item>
+        <item>\101250201</item>
+        <item>Tương Dương</item>
+        <item>xiangyang</item>
+        <item>\101200201</item>
+        <item>Hàm Ninh</item>
+        <item>xianning</item>
+        <item>\101200701</item>
+        <item>Hàm Dương</item>
+        <item>xianyang</item>
+        <item>\101110200</item>
+        <item>Hiếu Cảm</item>
+        <item>xiaogan</item>
+        <item>\101200401</item>
+        <item>Hưng An</item>
+        <item>xingan</item>
+        <item>\101300506</item>
+        <item>Hình Đài</item>
+        <item>xingtai</item>
+        <item>\101090901</item>
+        <item>Tây Ninh</item>
+        <item>xining</item>
+        <item>\101150101</item>
+        <item>Tân Hương</item>
+        <item>xinxiang</item>
+        <item>\101180301</item>
+        <item>Tín Dương</item>
+        <item>xinyang</item>
+        <item>\101180601</item>
+        <item>Tân Dư</item>
+        <item>xinyu</item>
+        <item>\101241001</item>
+        <item>Hãn Châu</item>
+        <item>xinzhou</item>
+        <item>\101101001</item>
+        <item>Tuyên Thành</item>
+        <item>xuancheng</item>
+        <item>\101221401</item>
+        <item>Hứa Xương</item>
+        <item>xuchang</item>
+        <item>\101180401</item>
+        <item>Từ Châu</item>
+        <item>xuzhou</item>
+        <item>\101190801</item>
+        <item>Nhã An</item>
+        <item>yaan</item>
+        <item>\101271701</item>
+        <item>Diên An</item>
+        <item>yanan</item>
+        <item>\101110300</item>
+        <item>Diêm Thành</item>
+        <item>yancheng</item>
+        <item>\101190701</item>
+        <item>Dương Giang</item>
+        <item>yangjiang</item>
+        <item>\101281801</item>
+        <item>Dương Tuyền</item>
+        <item>yangquan</item>
+        <item>\101100301</item>
+        <item>Dương Châu</item>
+        <item>yangzhou</item>
+        <item>\101190601</item>
+        <item>Yên Đài</item>
+        <item>yantai</item>
+        <item>\101120501</item>
+        <item>Nghi Tân</item>
+        <item>yibin</item>
+        <item>\101271101</item>
+        <item>Nghi Xương</item>
+        <item>yichang</item>
+        <item>\101200901</item>
+        <item>Nghi Xuân</item>
+        <item>yichun</item>
+        <item>\101240501</item>
+        <item>Y Xuân</item>
+        <item>yichun</item>
+        <item>\101050801</item>
+        <item>Ngân Xuyên</item>
+        <item>yinchuan</item>
+        <item>\101170101</item>
+        <item>Doanh Khẩu</item>
+        <item>yingkou</item>
+        <item>\101070801</item>
+        <item>Ưng Đàm</item>
+        <item>yingtan</item>
+        <item>\101241101</item>
+        <item>Ích Dương</item>
+        <item>yiyang</item>
+        <item>\101250700</item>
+        <item>Vĩnh Châu</item>
+        <item>yongzhou</item>
+        <item>\101251401</item>
+        <item>Nhạc Dương</item>
+        <item>yueyang</item>
+        <item>\101251001</item>
+        <item>Ngọc Lâm</item>
+        <item>yulin</item>
+        <item>\101300901</item>
+        <item>Du Lâm</item>
+        <item>yulin</item>
+        <item>\101110401</item>
+        <item>Vận Thành</item>
+        <item>yuncheng</item>
+        <item>\101100801</item>
+        <item>Vân Phù</item>
+        <item>yunfu</item>
+        <item>\101281401</item>
+        <item>Yushu</item>
+        <item>yushu</item>
+        <item>\101150601</item>
+        <item>Ngọc Khê</item>
+        <item>yuxi</item>
+        <item>\101290701</item>
+        <item>Tảo Trang</item>
+        <item>zaozhuang</item>
+        <item>\101121401</item>
+        <item>Trương Gia Giới</item>
+        <item>zhangjiajie</item>
+        <item>\101251101</item>
+        <item>Trương Gia Khẩu</item>
+        <item>zhangjiakou</item>
+        <item>\101090301</item>
+        <item>Trương Dịch</item>
+        <item>zhangye</item>
+        <item>\101160701</item>
+        <item>Chương Châu</item>
+        <item>zhangzhou</item>
+        <item>\101230601</item>
+        <item>Trạm Giang</item>
+        <item>zhanjiang</item>
+        <item>\101281001</item>
+        <item>Triệu Khánh</item>
+        <item>zhaoqing</item>
+        <item>\101280901</item>
+        <item>Chiêu Thông</item>
+        <item>zhaotong</item>
+        <item>\101291001</item>
+        <item>Trịnh Châu</item>
+        <item>zhengzhou</item>
+        <item>\101180101</item>
+        <item>Trấn Giang</item>
+        <item>zhenjiang</item>
+        <item>\101190301</item>
+        <item>Trung Sơn</item>
+        <item>zhongshan</item>
+        <item>\101281701</item>
+        <item>Trung Vệ</item>
+        <item>zhongwei</item>
+        <item>\101170501</item>
+        <item>Chu Khẩu</item>
+        <item>zhoukou</item>
+        <item>\101181401</item>
+        <item>Chu Sơn</item>
+        <item>zhoushan</item>
+        <item>\101211101</item>
+        <item>Chu Hải</item>
+        <item>zhuhai</item>
+        <item>\101280701</item>
+        <item>Trú Mã Điếm</item>
+        <item>zhumadian</item>
+        <item>\101181601</item>
+        <item>Chu Châu</item>
+        <item>zhuzhou</item>
+        <item>\101250301</item>
+        <item>Truy Bác</item>
+        <item>zibo</item>
+        <item>\101120301</item>
+        <item>Tự Cống</item>
+        <item>zigong</item>
+        <item>\101270301</item>
+        <item>Tư Dương</item>
+        <item>ziyang</item>
+        <item>\101271301</item>
+        <item>Tuân Nghĩa</item>
+        <item>zunyi</item>
+        <item>\101260201</item>
+    </string-array>
+    <string-array name="com.android.launcher.permission.INSTALL_SHORTCUT">
+        <item>Tạo lối tắt</item>
+        <item>Để tạo lối tắt trên màn hình chính</item>
+    </string-array>
+    <string-array name="comment_negative_items">
+        <item>Lạm dụng</item>
+        <item>Khiêu dâm</item>
+        <item>Vi phạm pháp luật</item>
+        <item>Quảng cáo</item>
+        <item>Không lành mạnh</item>
+        <item>Dưới tuổi</item>
+        <item>Giả mạo</item>
+        <item>Không thích</item>
+    </string-array>
+    <string-array name="entries_premium_pattern_style">
+        <item>Gợi ý động</item>
+        <item>Kiểu mặc định</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Bình thường</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="feedback_ad_dislike_items">
+        <item>Không quan tâm</item>
+        <item>Xuất hiện lặp lại</item>
+        <item>Quá nhiều quảng cáo</item>
+        <item>Không liên quan</item>
+        <item>Nội dung chất lượng thấp</item>
+        <item>Liên kết chuyển hướng đến trang sai</item>
+    </string-array>
+    <string-array name="feedback_items">
+        <item>Quảng cáo sai sự thật</item>
+        <item>Hàng giả</item>
+        <item>Nội dung khiêu dâm</item>
+        <item>Nội dung tình dục</item>
+        <item>Nội dung có thể gây hại</item>
+        <item>Hoạt động bất hợp pháp</item>
+        <item>Đạo văn hoặc vấn đề bản quyền</item>
+    </string-array>
+    <string-array name="feedback_items_new">
+        <item>Khiêu dâm, thô tục</item>
+        <item>Gây khó chịu</item>
+        <item>Thông tin sai lệch</item>
+        <item>Nội dung do AI tạo</item>
+        <item>Quảng cáo, tiếp thị</item>
+        <item>Quá nhiều nội dung tương tự</item>
+    </string-array>
+    <string-array name="general__notification_toolbar_default_tips_array">
+        <item>Đang làm mới tiểu thuyết hay cho bạn</item>
+        <item>Bộ sưu tập tiểu thuyết miễn phí dành cho người thiếu sách</item>
+        <item>Tiểu thuyết đã cập nhật, nhấp để xem</item>
+        <item>Chủ nhân, dù bận rộn cũng đừng quên đọc sách</item>
+        <item>Chỉ 3% đàn ông biết những cuốn tiểu thuyết này</item>
+        <item>Tiểu thuyết trên trình duyệt, có đủ, bạn hiểu mà</item>
+        <item>Một đợt sách hay đang đến, nhấp để xem</item>
+    </string-array>
+    <string-array name="history_menu_choices">
+        <item>Mở trong tab mới</item>
+        <item>Thêm vào dấu trang</item>
+        <item>Thêm vào trang chủ</item>
+        <item>Sao chép URL</item>
+        <item>Xóa lịch sử</item>
+        <item>Chọn</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="pref_debug_ad_wechat_mini_version">
+        <item>Bản chính thức</item>
+        <item>Bản trải nghiệm</item>
+        <item>Bản phát triển</item>
+    </string-array>
+    <string-array name="pref_debug_address">
+        <item>Môi trường chính thức</item>
+        <item>Môi trường tiền sản xuất</item>
+        <item>Môi trường kiểm thử</item>
+        <item>Môi trường tùy chỉnh</item>
+        <item>Môi trường staging (Dòng thông tin)</item>
+    </string-array>
+    <string-array name="pref_desktop_ui_config_style">
+        <item>Cổ điển</item>
+        <item>Tuyển chọn</item>
+    </string-array>
+    <string-array name="pref_fling_mode_entries">
+        <item>Quay lại trang trước</item>
+        <item>Không có</item>
+    </string-array>
+    <string-array name="pref_homepage_choices">
+        <item>Mặc định</item>
+        <item>URL tùy chỉnh</item>
+    </string-array>
+    <string-array name="pref_menu_style_array">
+        <item>Đầy đủ</item>
+        <item>Ngắn gọn</item>
+    </string-array>
+    <string-array name="pref_nav_mode_summary">
+        <item>Điện thoại</item>
+        <item>Máy tính bảng</item>
+    </string-array>
+    <string-array name="pref_navscreen_layoutstate_choices">
+        <item>Xem dạng ô</item>
+        <item>Xem dọc</item>
+        <item>Xem ngang</item>
+    </string-array>
+    <string-array name="pref_onesearch_sug_address">
+        <item>Môi trường chính thức</item>
+        <item>Môi trường canary</item>
+        <item>Môi trường tiền sản xuất</item>
+        <item>Môi trường kiểm thử</item>
+    </string-array>
+    <string-array name="pref_pad_ua_choices">
+        <item>Mặc định (Máy tính)</item>
+        <item>Android</item>
+        <item>iPhone</item>
+        <item>iPad</item>
+        <item>Win Chrome</item>
+    </string-array>
+    <string-array name="pref_premium_bottombar_style_array">
+        <item>Kiểu mặc định</item>
+        <item>Kiểu tối giản</item>
+    </string-array>
+    <string-array name="pref_premium_home_page_array">
+        <item>Nguồn tin tức</item>
+        <item>Tính năng AI</item>
+    </string-array>
+    <string-array name="pref_swan_permissions">
+        <item>Cho phép</item>
+        <item>Từ chối</item>
+    </string-array>
+    <string-array name="pref_tab_restore_array">
+        <item>Luôn hỏi</item>
+        <item>Mở</item>
+        <item>Đóng</item>
+    </string-array>
+    <string-array name="pref_text_zoom_choices">
+        <item>Nhỏ xíu</item>
+        <item>Nhỏ</item>
+        <item>Bình thường</item>
+        <item>Lớn</item>
+        <item>Rất lớn</item>
+    </string-array>
+    <string-array name="pref_ua_choices">
+        <item>Android</item>
+        <item>Máy tính để bàn</item>
+        <item>iPhone</item>
+        <item>iPad</item>
+        <item>Mở Chrome</item>
+    </string-array>
+    <string-array name="pref_user_permission_setting">
+        <item>Cài đặt</item>
+        <item>Cài đặt</item>
+    </string-array>
+    <string-array name="pref_web_permissions">
+        <item>Hạn chế</item>
+        <item>Hỏi</item>
+        <item>Cho phép</item>
+    </string-array>
+    <string-array name="pref_web_permissions_sub_one">
+        <item>Hạn chế</item>
+        <item>Hỏi</item>
+    </string-array>
+    <string-array name="pref_web_permissions_sub_two">
+        <item>Hạn chế</item>
+        <item>Cho phép</item>
+    </string-array>
+    <string-array name="quick_bookmark_group_menu_choices">
+        <item>Chỉnh sửa</item>
+        <item>Xóa</item>
+        <item>Đóng thanh đánh dấu</item>
+    </string-array>
+    <string-array name="quick_bookmark_menu_choices">
+        <item>Mở trong tab mới</item>
+        <item>Chỉnh sửa đánh dấu</item>
+        <item>Thêm vào trang bắt đầu</item>
+        <item>Sao chép URL đánh dấu</item>
+        <item>Xóa đánh dấu</item>
+        <item>Đóng thanh đánh dấu</item>
+    </string-array>
+    <string-array name="quick_link_tabs">
+        <item>Đánh dấu</item>
+        <item>Lịch sử</item>
+    </string-array>
+    <string-array name="quick_link_tabs_new">
+        <item>Được chọn lọc</item>
+        <item>Đánh dấu</item>
+        <item>Lịch sử</item>
+    </string-array>
+    <string-array name="shortcut_dialog_delete">
+        <item>Xóa</item>
+        <item>Không, cảm ơn</item>
+    </string-array>
+    <string-array name="shortcut_dialog_keep">
+        <item>OK</item>
+        <item>Theo dõi</item>
+    </string-array>
+    <string-array name="shortcut_dialog_title">
+        <item>Thông báo từ Trình duyệt</item>
+        <item>Theo dõi Thế vận hội cùng Mi</item>
+    </string-array>
+    <string-array name="sniff_black_list">
+        <item>Người tin tưởng không thể bị đánh bại</item>
+        <item>Một cây đào nở hoa</item>
+        <item>Kẻ thù và người thân</item>
+        <item>Chiến lang huyết sắt</item>
+        <item>Thiên đường cuối cùng</item>
+    </string-array>
+    <string-array name="suggestion_topic_tips">
+        <item>Đang xem tập trung</item>
+        <item>Vấn đề chính</item>
+    </string-array>
+    <string-array name="suggestion_weather_condition_message">
+        <item>Trời quang</item>
+        <item>Nhiều mây</item>
+        <item>Âm u</item>
+        <item>Mưa rào</item>
+        <item>Mưa rào có sấm sét</item>
+        <item>Mưa đá</item>
+        <item>Mưa tuyết</item>
+        <item>Mưa nhỏ</item>
+        <item>Mưa vừa</item>
+        <item>Mưa to</item>
+        <item>Mưa rất to</item>
+        <item>Mưa rất to</item>
+        <item>Mưa cực to</item>
+        <item>Tuyết rơi</item>
+        <item>Tuyết rơi nhẹ</item>
+        <item>Tuyết rơi vừa</item>
+        <item>Tuyết rơi dày</item>
+        <item>Tuyết rơi dày đặc</item>
+        <item>Sương mù</item>
+        <item>Mưa băng</item>
+        <item>Bão cát</item>
+        <item>Mưa nhỏ đến vừa</item>
+        <item>Mưa vừa đến to</item>
+        <item>Mưa to đến rất to</item>
+        <item>Mưa to đến mưa rất to</item>
+        <item>Mưa rất to đến mưa đặc biệt to</item>
+        <item>Tuyết nhẹ đến vừa</item>
+        <item>Tuyết vừa đến to</item>
+        <item>Tuyết to đến tuyết lớn</item>
+        <item>Bụi lơ lửng</item>
+        <item>Cát bay</item>
+        <item>Bão cát mạnh</item>
+        <item>Sương mù dày đặc</item>
+        <item>Sương mù dày đặc mạnh</item>
+        <item>Khói mù</item>
+        <item>Khói mù trung bình</item>
+        <item>Khói mù nặng</item>
+        <item>Khói mù nghiêm trọng</item>
+        <item>Sương mù lớn</item>
+        <item>Sương mù dày đặc cực mạnh</item>
+        <item>Không</item>
+        <item>Mưa</item>
+        <item>Tuyết</item>
+    </string-array>
+    <string-array name="voice_choice_item">
+        <item>Giọng nam</item>
+        <item>Giọng nữ</item>
+    </string-array>
+    <string-array name="voice_more_item">
+        <item>Phát lại lặp</item>
+        <item>Tốc độ phát</item>
+        <item>Giọng nói</item>
+    </string-array>
+</resources>

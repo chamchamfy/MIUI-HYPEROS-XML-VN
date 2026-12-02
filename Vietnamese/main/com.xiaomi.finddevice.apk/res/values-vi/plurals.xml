@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="code_device_offline_days">
+        <item quantity="one">Ngoại tuyến %1$d ngày</item>
+        <item quantity="other">Ngoại tuyến %1$d ngày</item>
+    </plurals>
+    <plurals name="day_ago">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <plurals name="find_device_detail_distance_range_km">
+        <item quantity="one">%1$s km</item>
+        <item quantity="other">%1$s km</item>
+    </plurals>
+    <plurals name="find_device_detail_distance_range_m">
+        <item quantity="one">%1$d m</item>
+        <item quantity="other">%1$d m</item>
+    </plurals>
+    <plurals name="find_tag_follow_you">
+        <item quantity="one">Phát hiện %d vật phẩm ở gần bạn. Chạm để xem chi tiết.</item>
+        <item quantity="other">Phát hiện %d vật phẩm ở gần bạn. Chạm để xem chi tiết.</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="hour_ago">
+        <item quantity="one">%1$d giờ trước</item>
+        <item quantity="other">%1$d giờ trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="message_board_max_count_toast">
+        <item quantity="one">Nhập tối đa %d ký tự</item>
+        <item quantity="other">Nhập tối đa %d ký tự</item>
+    </plurals>
+    <plurals name="minute_ago">
+        <item quantity="one">%1$d phút trước</item>
+        <item quantity="other">%1$d phút trước</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="name_too_long_please_retry_2">
+        <item quantity="one">Bạn có thể nhập tối đa %1$d ký tự</item>
+        <item quantity="other">Bạn có thể nhập tối đa %1$d ký tự</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="precise_find_distance">
+        <item quantity="one">Cách %1$s m</item>
+        <item quantity="other">Cách %1$s m</item>
+    </plurals>
+    <plurals name="precise_find_distance_back">
+        <item quantity="one">Cách %1$s m phía sau</item>
+        <item quantity="other">Cách %1$s m phía sau</item>
+    </plurals>
+    <plurals name="precise_find_distance_back_left">
+        <item quantity="one">Cách %1$s m phía sau bên trái</item>
+        <item quantity="other">Cách %1$s m phía sau bên trái</item>
+    </plurals>
+    <plurals name="precise_find_distance_back_right">
+        <item quantity="one">Cách %1$s m phía sau bên phải</item>
+        <item quantity="other">Cách %1$s m phía sau bên phải</item>
+    </plurals>
+    <plurals name="precise_find_distance_front">
+        <item quantity="one">Cách %1$s m phía trước</item>
+        <item quantity="other">Cách %1$s m phía trước</item>
+    </plurals>
+    <plurals name="precise_find_distance_front_left">
+        <item quantity="one">Cách %1$s m phía trước bên trái</item>
+        <item quantity="other">Cách %1$s m phía trước bên trái</item>
+    </plurals>
+    <plurals name="precise_find_distance_front_right">
+        <item quantity="one">Cách %1$s m phía trước bên phải</item>
+        <item quantity="other">Cách %1$s m phía trước bên phải</item>
+    </plurals>
+    <plurals name="precise_find_distance_left">
+        <item quantity="one">Cách %1$s m bên trái</item>
+        <item quantity="other">Cách %1$s m bên trái</item>
+    </plurals>
+    <plurals name="precise_find_distance_near">
+        <item quantity="one">Ở gần trong khoảng %1$s m</item>
+        <item quantity="other">Ở gần trong khoảng %1$s m</item>
+    </plurals>
+    <plurals name="precise_find_distance_right">
+        <item quantity="one">Cách %1$s m bên phải</item>
+        <item quantity="other">Cách %1$s m bên phải</item>
+    </plurals>
+    <plurals name="precise_find_volume_reminder_confirm_time">
+        <item quantity="one">Phát (%d)</item>
+        <item quantity="other">Phát (%d)</item>
+    </plurals>
+    <plurals name="trust_location_search_result_distance">
+        <item quantity="one">%1$d m</item>
+        <item quantity="other">%1$d m</item>
+    </plurals>
+    <plurals name="week_ago">
+        <item quantity="one">%1$d tuần trước</item>
+        <item quantity="other">%1$d tuần trước</item>
+    </plurals>
+</resources>

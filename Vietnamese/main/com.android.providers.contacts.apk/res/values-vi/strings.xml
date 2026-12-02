@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">Lưu trữ liên hệ</string>
+    <string name="call_log_provider_label">Lịch sử cuộc gọi</string>
+    <string name="create_contact">Liên hệ mới</string>
+    <string name="debug_dump_database_message">Bạn sẽ làm như sau: 1) Tạo một bản sao của cơ sở dữ liệu bao gồm thông tin liên quan đến liên hệ và tất cả nhật ký cuộc gọi trên bộ nhớ trong; 2) Gửi bản sao qua email. Đảm bảo xóa bản sao ngay sau khi sao chép thành công từ thiết bị hoặc sau khi email đã được gửi.</string>
+    <string name="debug_dump_delete_button">Xóa ngay</string>
+    <string name="debug_dump_email_body">Đính kèm là cơ sở dữ liệu danh bạ của tôi chứa tất cả thông tin liên hệ của tôi, vì vậy hãy thận trọng khi xử lý.</string>
+    <string name="debug_dump_email_sender_picker">Chọn chương trình để gửi tập tin tới</string>
+    <string name="debug_dump_email_subject">Đi kèm với cơ sở dữ liệu danh bạ</string>
+    <string name="debug_dump_start_button">Bắt đầu</string>
+    <string name="debug_dump_title">Sao chép cơ sở dữ liệu sổ địa chỉ</string>
+    <string name="default_directory">Liên hệ</string>
+    <string name="edit_contact">Thêm vào liên hệ</string>
+    <string name="group_name_contacts">Liên hệ</string>
+    <string name="group_name_coworkers">Đồng nghiệp</string>
+    <string name="group_name_family">Gia đình</string>
+    <string name="group_name_friends">Bạn bè</string>
+    <string name="local_invisible_directory">Khác</string>
+    <string name="low_memory_toast">Điện thoại không còn đủ dung lượng lưu trữ và không thể sử dụng được.</string>
+    <string name="movable_contacts_count">"{contacts_count, plural, =1 {# chắc chắn liên hệ đã tồn tại} other {# đảm bảo liên hệ đã tồn tại} }"</string>
+    <string name="move_contacts_to_default_account_dialog_cancel_button_text">"Không đồng bộ"</string>
+    <string name="move_contacts_to_default_account_dialog_message">Bạn có thể đồng bộ %1$s sao lưu từ %2$s (%3$s)</string>
+    <string name="move_contacts_to_default_account_dialog_sync_button_text">Đồng bộ</string>
+    <string name="move_contacts_to_default_account_dialog_title">Đồng bộ hóa các liên hệ hiện có?</string>
+    <string name="pound_search_tip">Nhập số sau # để tìm kiếm liên hệ theo số</string>
+    <string name="provider_label">Liên hệ</string>
+    <string name="read_write_all_voicemail_description">Cho phép ứng dụng lưu trữ và truy xuất tất cả thư thoại mà thiết bị này có thể truy cập.</string>
+    <string name="read_write_all_voicemail_label">Truy cập tất cả thư thoại</string>
+    <string name="search_the_yellowpage">Tìm kiếm Danh bạ web</string>
+    <string name="send_sms">Gửi tin nhắn</string>
+    <string name="sharedUserLabel">Ứng dụng Lõi Android</string>
+    <string name="sim_state_changed">Trạng thái của thẻ SIM đã thay đổi</string>
+    <string name="third_party_delete_contact_info">\"%s\" đang cố gắng để xóa liên hệ của bạn. Hành động này không thể được thực hiện bởi các ứng dụng của bên thứ ba. Để xóa liên hệ, sử dụng ứng dụng Liên hệ được xây dựng trong OS thay thế.</string>
+    <string name="unknown">Số chưa biết</string>
+    <string name="update_accounts_changed">Tài khoản đã thay đổi</string>
+    <string name="upgrade_msg">Đang cập nhật cơ sở dữ liệu liên hệ.</string>
+    <string name="upgrade_out_of_memory_notification_text">Nhấp để hoàn tất nâng cấp.</string>
+    <string name="upgrade_out_of_memory_notification_ticker">Nâng cấp liên hệ yêu cầu nhiều dung lượng lưu trữ hơn.</string>
+    <string name="upgrade_out_of_memory_notification_title">Nâng cấp bộ nhớ để chứa nhiều liên hệ hơn</string>
+    <string name="video_call">Cuộc gọi video</string>
+    <string name="voicemail_cleanup">Xử lý thư thoại</string>
+    <string name="voicemail_from_column">\"Người gửi thư thoại\"</string>
+</resources>

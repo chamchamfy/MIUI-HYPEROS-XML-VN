@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Tức thì</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="other">trong %d phút</item>
+        <item quantity="one">trong 1 phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="other">%d phút trước</item>
+        <item quantity="one">1 phút trước</item>
+    </plurals>
+    <plurals name="additional_permissions_more">
+        <item quantity="other">%1$d quyền khác</item>
+        <item quantity="one">%1$d quyền khác</item>
+    </plurals>
+    <plurals name="app_info_permission_count">
+        <item quantity="one">Quyền %1$s</item>
+        <item quantity="other">Các quyền %1$s</item>
+    </plurals>
+    <plurals name="app_info_permission_count_">
+        <item quantity="one">Quyền %1$s,</item>
+        <item quantity="other">Các quyền %1$s,</item>
+    </plurals>
+    <plurals name="app_info_private_permission_count">
+        <item quantity="one">Quyền liên quan đến quyền riêng tư %1$s</item>
+        <item quantity="other">Các quyền liên quan đến quyền riêng tư %1$s</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="one">Đánh giá %1$s</item>
+        <item quantity="other">Các đánh giá %1$s</item>
+    </plurals>
+    <plurals name="fingerprint_authrioze_retry_after_seconds">
+        <item quantity="one">"Không thể xác minh vân tay của bạn %1$d lần. Hãy thử lại sau %2$d giây."</item>
+        <item quantity="other">"Không thể xác minh vân tay của bạn %1$d lần. Hãy thử lại sau %2$d giây."</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="input_text_count_limit_talkback_one">
+        <item quantity="one">Đã nhập %1$d ký tự.</item>
+        <item quantity="other">Đã nhập %1$d ký tự.</item>
+    </plurals>
+    <plurals name="input_text_count_limit_talkback_two">
+        <item quantity="one">Nhập tối đa %1$d ký tự.</item>
+        <item quantity="other">Nhập tối đa %1$d ký tự.</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="miui_app_all_permission_number">
+        <item quantity="other">%d quyền</item>
+    </plurals>
+    <plurals name="miui_app_privacy_permission_number">
+        <item quantity="other">&lt;Data&gt;&lt;font color=#0D84FF&gt;%d&lt;/font&gt; quyền riêng tư liên quan&lt;/Data&gt;</item>
+    </plurals>
+    <plurals name="miui_permission_detail">
+        <item quantity="other">%d quyền</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d phút trước</item>
+        <item quantity="one">1 phút trước</item>
+    </plurals>
+    <plurals name="password_wrong_retry_msg">
+        <item quantity="one">Quá nhiều lần thử không thành công. Hãy thử lại sau %1$S giây.</item>
+        <item quantity="other">Quá nhiều lần thử không thành công. Hãy thử lại sau %1$S giây.</item>
+    </plurals>
+    <plurals name="pure_mode_guard_day">
+        <item quantity="one">Chế độ bảo mật đã bật trong %d ngày</item>
+        <item quantity="other">Chế độ bảo mật đã bật trong %d ngày</item>
+    </plurals>
+    <plurals name="quick_game_install_count">
+        <item quantity="one">Cài đặt %1$s</item>
+        <item quantity="other">Cài đặt %1$s</item>
+    </plurals>
+    <plurals name="quick_game_playing_count">
+        <item quantity="one">Người chơi %1$s</item>
+        <item quantity="other">Người chơi %1$s</item>
+    </plurals>
+    <plurals name="settings_security_mode_enable_count">
+        <item quantity="one">Chế độ bảo mật đang hoạt động trên &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; thiết bị</item>
+        <item quantity="other">Chế độ bảo mật đang hoạt động trên &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; thiết bị</item>
+    </plurals>
+    <plurals name="settings_security_mode_protect_count">
+        <item quantity="one">Đã vô hiệu hóa &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; rủi ro</item>
+        <item quantity="other">Đã vô hiệu hóa &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; rủi ro</item>
+    </plurals>
+    <plurals name="settings_security_mode_protect_days">
+        <item quantity="one">Chế độ bảo mật đã bật trong &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; ngày</item>
+        <item quantity="other">Chế độ bảo mật đã bật trong &lt;font color=#0D84FF&gt;%1$s&lt;/font&gt; ngày</item>
+    </plurals>
+    <plurals name="settings_security_mode_title_on_msg">
+        <item quantity="one">Chế độ bảo mật đã bật trong %1$s ngày</item>
+        <item quantity="other">Chế độ bảo mật đã bật trong %1$s ngày</item>
+    </plurals>
+</resources>

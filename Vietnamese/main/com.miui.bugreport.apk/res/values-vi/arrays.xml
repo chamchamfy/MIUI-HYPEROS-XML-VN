@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="history_net_diag_err_link_quality">
+        <item>Chất lượng kết nối Wi-Fi kém trong các lần bất thường trước đó. Hãy thử thay đổi kênh bộ định tuyến hoặc khởi động lại bộ định tuyến.</item>
+        <item>Không thể truy cập cổng kết nối trong các lần bất thường trước đó. Hãy thử kết nối lại Wi-Fi hoặc khởi động lại bộ định tuyến.</item>
+        <item>Các lần bất thường trước đó cho thấy nhiễu kênh Wi-Fi đáng kể. Hãy thử thay đổi kênh bộ định tuyến hoặc khởi động lại bộ định tuyến.</item>
+    </string-array>
+    <string-array name="history_net_diag_err_link_quality_china">
+        <item>Các lần bất thường trước đó cho thấy chất lượng kết nối WLAN kém. Hãy thử thay đổi kênh bộ định tuyến hoặc khởi động lại bộ định tuyến.</item>
+        <item>Dữ liệu lịch sử cho thấy cổng kết nối không thể truy cập được. Vui lòng thử kết nối lại với WLAN hoặc khởi động lại bộ định tuyến.</item>
+        <item>Dữ liệu lịch sử cho thấy nhiễu đáng kể trên kênh WLAN hiện tại. Vui lòng thử thay đổi kênh bộ định tuyến hoặc khởi động lại bộ định tuyến.</item>
+    </string-array>
+    <string-array name="history_net_diag_err_network_latency">
+        <item>Độ trễ mạng nội bộ WiFi trước đó cao. Vui lòng thử khởi động lại bộ định tuyến hoặc chọn mạng khác.</item>
+        <item>Độ trễ internet WiFi trước đó cao. Vui lòng kiểm tra mạng của nhà cung cấp dịch vụ hoặc chọn mạng khác.</item>
+    </string-array>
+    <string-array name="history_net_diag_err_network_rssi">
+        <item>Trong các lần bất thường trước đó, cường độ tín hiệu Wi-Fi yếu. Vui lòng di chuyển đến khu vực có tín hiệu mạnh hơn để có trải nghiệm tối ưu.</item>
+        <item>Trong các lần bất thường trước đó, cường độ tín hiệu Wi-Fi dao động đáng kể. Vui lòng di chuyển đến khu vực có tín hiệu mạnh hơn để có trải nghiệm tối ưu.</item>
+    </string-array>
+    <string-array name="history_net_diag_err_network_rssi_china">
+        <item>Các lần bất thường trước đó cho thấy tín hiệu WLAN yếu. Vui lòng di chuyển đến khu vực có tín hiệu mạnh hơn để có trải nghiệm tối ưu.</item>
+        <item>Các lần bất thường trước đó cho thấy tín hiệu WLAN dao động đáng kể. Vui lòng di chuyển đến khu vực có tín hiệu mạnh hơn để có trải nghiệm tối ưu.</item>
+    </string-array>
+    <string-array name="history_net_diag_err_network_topology">
+        <item>Trong các lần bất thường trước đó, cấu hình mạng bộ định tuyến không bình thường. Vui lòng kiểm tra cài đặt DHCP của bộ định tuyến và kết nối cáp Ethernet.</item>
+    </string-array>
+    <string-array name="net_diag_err_link_quality">
+        <item>Kết nối Wi-Fi kém. Hãy chuyển đổi băng tần không dây hoặc khởi động lại bộ định tuyến.</item>
+        <item>Không thể truy cập mạng. Hãy kết nối lại Wi-Fi hoặc khởi động lại bộ định tuyến.</item>
+    </string-array>
+    <string-array name="net_diag_err_link_quality_china">
+        <item>Kết nối Wi-Fi kém. Hãy chuyển đổi băng tần không dây hoặc khởi động lại bộ định tuyến.</item>
+        <item>Không thể truy cập mạng. Hãy kết nối lại WLAN hoặc khởi động lại bộ định tuyến.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_connectivity">
+        <item>Cần xác thực để truy cập mạng</item>
+        <item>Truy cập mạng bị hạn chế. Hãy điều chỉnh thời gian trên thiết bị này và kiểm tra cài đặt mạng của bộ định tuyến.</item>
+        <item>Lỗi mạng. Hãy kiểm tra cài đặt proxy HTTP.</item>
+        <item>Lỗi mạng. Hãy kiểm tra xem bộ định tuyến có thể truy cập internet hay không.</item>
+        <item>Không thể truy cập mạng. Hãy kết nối lại Wi-Fi hoặc khởi động lại bộ định tuyến.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_connectivity_china">
+        <item>Cần xác thực để truy cập mạng</item>
+        <item>Truy cập mạng bị hạn chế. Hãy điều chỉnh thời gian trên thiết bị này và kiểm tra cài đặt mạng của bộ định tuyến.</item>
+        <item>Lỗi mạng. Hãy kiểm tra cài đặt proxy HTTP.</item>
+        <item>Lỗi mạng. Kiểm tra xem bộ định tuyến có truy cập được internet không.</item>
+        <item>"Không thể kết nối mạng. Hãy kết nối lại WLAN hoặc khởi động lại bộ định tuyến."</item>
+    </string-array>
+    <string-array name="net_diag_err_network_dns">
+        <item>"Lỗi máy chủ DNS. Kiểm tra cấu hình DNS của bộ định tuyến."</item>
+        <item>"Máy chủ DNS phản hồi quá chậm. Kiểm tra cấu hình DNS của bộ định tuyến."</item>
+        <item>"Không thể truy cập mạng. Hãy kết nối lại Wi-Fi hoặc khởi động lại bộ định tuyến."</item>
+    </string-array>
+    <string-array name="net_diag_err_network_dns_china">
+        <item>"Lỗi máy chủ DNS. Kiểm tra cấu hình DNS của bộ định tuyến."</item>
+        <item>"Máy chủ DNS phản hồi quá chậm. Kiểm tra cấu hình DNS của bộ định tuyến."</item>
+        <item>"Không thể truy cập cổng kết nối (gateway). Hãy kết nối lại WLAN hoặc khởi động lại bộ định tuyến."</item>
+    </string-array>
+    <string-array name="net_diag_err_network_latency">
+        <item>Mạng nội bộ phản hồi quá chậm. Hãy khởi động lại bộ định tuyến hoặc kết nối với mạng khác.</item>
+        <item>Internet phản hồi quá chậm. Kiểm tra cài đặt mạng của nhà cung cấp dịch vụ hoặc kết nối với mạng khác.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_parameters">
+        <item>Chuyển từ IP tĩnh sang DHCP</item>
+    </string-array>
+    <string-array name="net_diag_err_network_parameters_china">
+        <item>Chuyển từ IP tĩnh sang DHCP</item>
+        <item>IPv6 không thể truy cập Internet trên mạng WLAN hiện tại, cần phải tắt chức năng IPv6</item>
+        <item>Mạng WLAN hiện tại đang được cấu hình với địa chỉ IP tĩnh. IPv6 không thể truy cập Internet. Vui lòng thử chuyển sang DHCP và tắt chức năng IPv6.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_protocol">
+        <item>Lỗi giao thức mạng. Hãy kết nối lại Wi-Fi hoặc khởi động lại thiết bị.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_protocol_china">
+        <item>Lỗi giao thức mạng. Hãy kết nối lại WLAN hoặc khởi động lại thiết bị.</item>
+    </string-array>
+    <string-array name="net_diag_err_network_rssi">
+        <item>Di chuyển đến khu vực có sóng Wi-Fi tốt hơn</item>
+    </string-array>
+    <string-array name="net_diag_err_network_rssi_china">
+        <item>Di chuyển đến khu vực có sóng WLAN tốt hơn</item>
+    </string-array>
+    <string-array name="net_diag_err_network_topology">
+        <item>"Kiểm tra cài đặt DHCP và kết nối dây của bộ định tuyến"</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="reproductivity">
+        <item>Mỗi lần</item>
+        <item>Thường xuyên</item>
+        <item>Thỉnh thoảng</item>
+        <item>Một lần</item>
+    </string-array>
+    <string-array name="wifi_diag_err_router_info">
+        <item>"Mạng hiện đang được thiết lập chế độ gộp băng tần (dual-band coexistence). Vui lòng thử tắt tính năng này trên bộ định tuyến."</item>
+        <item>"Mạng hiện đang được cấu hình là mạng Wi-Fi 7 MLO. Vui lòng thử tắt tùy chọn MLO trên bộ định tuyến."</item>
+    </string-array>
+    <string-array name="wifi_diag_err_router_info_china">
+        <item>"Mạng hiện đang được thiết lập chế độ gộp băng tần (dual-band coexistence). Vui lòng thử tắt tính năng này trên bộ định tuyến."</item>
+        <item>"Mạng hiện đang được cấu hình là mạng WLAN 7 MLO. Vui lòng thử tắt tùy chọn MLO trên bộ định tuyến."</item>
+    </string-array>
+    <string-array name="wifi_diag_err_sta_settings">
+        <item>Cài đặt “Chặn tất cả kết nối không sử dụng VPN” đang được bật. Vui lòng tắt cài đặt này và thử lại.</item>
+        <item>VPN đang được bật. Vui lòng tắt VPN và thử lại.</item>
+        <item>Vui lòng thử chuyển sang mạng 5G hoặc tắt Bluetooth.</item>
+    </string-array>
+    <string-array name="wifi_diag_err_wifi_base">
+        <item>"Không thể bật Wi-Fi. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể tìm thấy điểm phát sóng. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể bật Wi-Fi. Hãy tắt rồi bật lại Wi-Fi hoặc khởi động lại bộ định tuyến của bạn."</item>
+        <item>Wi-Fi đã bị ngắt kết nối nhiều lần. Hãy tắt rồi bật lại Wi-Fi hoặc khởi động lại bộ định tuyến của bạn.</item>
+        <item>"Không thể bật điểm phát sóng. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể bật điểm phát sóng. Hãy tắt Chế độ máy bay và thử lại."</item>
+    </string-array>
+    <string-array name="wifi_diag_err_wifi_base_china">
+        <item>"Không thể bật WLAN. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể tìm thấy điểm phát sóng. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể bật WLAN. Hãy tắt rồi bật lại WLAN hoặc khởi động lại bộ định tuyến của bạn."</item>
+        <item>WLAN đã bị ngắt kết nối nhiều lần. Hãy tắt rồi bật lại WLAN hoặc khởi động lại bộ định tuyến của bạn.</item>
+        <item>"Không thể bật điểm phát sóng. Hãy khởi động lại thiết bị hoặc cập nhật lên phiên bản hệ thống mới nhất."</item>
+        <item>"Không thể bật điểm phát sóng. Hãy tắt Chế độ máy bay và thử lại."</item>
+    </string-array>
+</resources>

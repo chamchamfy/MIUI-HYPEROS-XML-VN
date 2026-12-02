@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="activate_dialog_count_down">
+        <item quantity="one">Tự động mở sau %1$s giây</item>
+        <item quantity="other">Tự động mở sau %1$s giây</item>
+    </plurals>
+    <plurals name="columbus_exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="columbus_exo_controls_rewind_by_amount_description">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="contact_item_name_quantity">
+        <item quantity="one">%d liên hệ</item>
+        <item quantity="other">%d liên hệ</item>
+    </plurals>
+    <plurals name="delete_confirm_multiple_files">
+        <item quantity="one">Xóa %d tệp đã chọn?</item>
+        <item quantity="other">Xóa %d tệp đã chọn?</item>
+    </plurals>
+    <plurals name="device_found">
+        <item quantity="one">Có %1$s thiết bị khả dụng</item>
+        <item quantity="other">Có %1$s thiết bị khả dụng</item>
+    </plurals>
+    <plurals name="dialog_file_delete_title_count">
+        <item quantity="one">Xóa %1$s hình ảnh ngay bây giờ?</item>
+        <item quantity="other">Xóa %1$s hình ảnh ngay bây giờ?</item>
+    </plurals>
+    <plurals name="files_transfer_status">
+        <item quantity="one">%1$d/%2$d tệp</item>
+        <item quantity="other">%1$d/%2$d tệp</item>
+    </plurals>
+    <plurals name="input_charaters_count">
+        <item quantity="one">Nhập tối đa %1$d ký tự</item>
+        <item quantity="other">Nhập tối đa %1$d ký tự</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="receiver_file_num">
+        <item quantity="one">%2$d tệp từ %1$s</item>
+        <item quantity="other">%2$d tệp từ %1$s</item>
+    </plurals>
+    <plurals name="repeat_sending_warning_quantity">
+        <item quantity="one">%1$s và %2$s mục khác đang được truyền.</item>
+        <item quantity="other">%1$s và %2$s mục khác đang được truyền.</item>
+    </plurals>
+    <plurals name="selected_file_num">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="sender_file_num">
+        <item quantity="one">%1$d mục</item>
+        <item quantity="other">%1$d mục</item>
+    </plurals>
+    <plurals name="tb_image_list_last_item">
+        <item quantity="one">"%d ảnh khác không được hiển thị. Nhấn để xem."</item>
+        <item quantity="other">"%d ảnh khác không được hiển thị. Nhấn để xem."</item>
+    </plurals>
+    <plurals name="tb_result_rating">
+        <item quantity="one">%d sao</item>
+        <item quantity="other">%d sao</item>
+    </plurals>
+    <plurals name="tb_selected_count">
+        <item quantity="one">Đã chọn %d tệp</item>
+        <item quantity="other">Đã chọn %d tệp</item>
+    </plurals>
+    <plurals name="tb_video_list_last_item">
+        <item quantity="one">"%d video khác không được hiển thị. Nhấn để xem."</item>
+        <item quantity="other">"%d video khác không được hiển thị. Nhấn để xem."</item>
+    </plurals>
+    <plurals name="transfer_list_received_header">
+        <item quantity="one">Nhận %1$d tệp (%2$s)</item>
+        <item quantity="other">Nhận %1$d tệp (%2$s)</item>
+    </plurals>
+    <plurals name="transfer_list_sent_header">
+        <item quantity="one">Gửi %1$d tệp (%2$s)</item>
+        <item quantity="other">Gửi %1$d tệp (%2$s)</item>
+    </plurals>
+    <plurals name="transfer_time_seconds">
+        <item quantity="one">%1$s giây</item>
+        <item quantity="other">%1$s giây</item>
+    </plurals>
+    <plurals name="upgrade_package_found_count">
+        <item quantity="one">Đã tìm thấy bản cập nhật cho %d ứng dụng</item>
+        <item quantity="other">Đã tìm thấy bản cập nhật cho %d ứng dụng</item>
+    </plurals>
+    <plurals name="webshare_title">
+        <item quantity="one">%1$s đã chia sẻ %2$s mục</item>
+        <item quantity="other">%1$s đã chia sẻ %2$s mục</item>
+    </plurals>
+</resources>

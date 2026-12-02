@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="alarm_alert_snooze_set">
+        <item quantity="one">Tạm hoãn trong %d phút.</item>
+        <item quantity="other">Tạm hoãn trong %d phút.</item>
+    </plurals>
+    <plurals name="alarms_count">
+        <item quantity="one">Ca %s</item>
+        <item quantity="other">%s ca</item>
+    </plurals>
+    <plurals name="auto_silence_summary">
+        <item quantity="other">Báo thức sẽ im lặng sau %d phút</item>
+        <item quantity="one">Báo thức sẽ im lặng sau %d phút</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">%d ngày</item>
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="delete_alarm_confirm">
+        <item quantity="other">Xóa báo thức đã chọn?</item>
+        <item quantity="one">Xóa báo thức đã chọn?</item>
+    </plurals>
+    <plurals name="delete_timezone_confirm">
+        <item quantity="other">Xóa múi giờ đã chọn?</item>
+        <item quantity="one">Xóa múi giờ đã chọn?</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="hour">
+        <item quantity="one">%d giờ</item>
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="index_in_shift_alarms">
+        <item quantity="one">Ngày %s</item>
+        <item quantity="other">Ngày %s</item>
+    </plurals>
+    <plurals name="index_in_shift_alarms_des">
+        <item quantity="one">Thay đổi ngày %s</item>
+        <item quantity="other">Thay đổi ngày %s</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="life_post_wake_up_item_acumu_day">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="minute_text">
+        <item quantity="other">" phút"</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="shift_alarm_duration">
+        <item quantity="one">%s ngày</item>
+        <item quantity="other">%s ngày</item>
+    </plurals>
+    <plurals name="sleep_duration_hour">
+        <item quantity="one">%1$s giờ</item>
+        <item quantity="other">%1$s giờ</item>
+    </plurals>
+    <plurals name="sleep_duration_hour_avg">
+        <item quantity="one">%1$s giờ</item>
+        <item quantity="other">%1$s giờ</item>
+    </plurals>
+    <plurals name="sleep_duration_hour_new">
+        <item quantity="one">%1$d giờ</item>
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="sleep_duration_min">
+        <item quantity="one">%1$s phút</item>
+        <item quantity="other">%1$s phút</item>
+    </plurals>
+    <plurals name="sleep_duration_min_avg">
+        <item quantity="one">%1$s phút</item>
+        <item quantity="other">%1$s phút</item>
+    </plurals>
+    <plurals name="sleep_duration_min_new">
+        <item quantity="one">%1$d phút</item>
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="snooze_duration_changed_info">
+        <item quantity="one">Đã thay đổi khoảng thời gian báo thức lại thành %d phút</item>
+        <item quantity="other">Đã thay đổi khoảng thời gian báo thức lại thành %d phút</item>
+    </plurals>
+    <plurals name="snooze_duration_count">
+        <item quantity="one">Hết giờ %1$s lần</item>
+        <item quantity="other">Hết giờ %1$s lần</item>
+    </plurals>
+    <plurals name="snooze_duration_desc">
+        <item quantity="other">Mỗi %1$s phút, kêu %2$s lần</item>
+    </plurals>
+    <plurals name="snooze_duration_min">
+        <item quantity="one">Mỗi %1$s phút</item>
+        <item quantity="other">Mỗi %1$s phút</item>
+    </plurals>
+    <plurals name="snooze_duration_minute">
+        <item quantity="one">Mỗi %1$d phút</item>
+        <item quantity="other">Mỗi %1$d phút</item>
+    </plurals>
+    <plurals name="snooze_duration_summary">
+        <item quantity="other">Báo thức sẽ kêu %2$s lần (mỗi lần %1$s phút)</item>
+    </plurals>
+    <plurals name="snooze_duration_time">
+        <item quantity="one">Hết giờ %1$d lần</item>
+        <item quantity="other">Hết giờ %1$d lần</item>
+    </plurals>
+    <plurals name="snooze_message">
+        <item quantity="one">Báo thức lại trong %d phút</item>
+        <item quantity="other">Báo thức lại trong %d phút</item>
+    </plurals>
+    <plurals name="stopwatch_running_notification_day">
+        <item quantity="one">Đồng hồ bấm giờ đã chạy trong %s ngày. Chạm để xem.</item>
+        <item quantity="other">Đồng hồ bấm giờ đã chạy trong %s ngày. Chạm để xem.</item>
+    </plurals>
+    <plurals name="stopwatch_running_notification_hour">
+        <item quantity="one">Đồng hồ bấm giờ đã chạy trong %s giờ. Chạm để xem.</item>
+        <item quantity="other">Đồng hồ bấm giờ đã chạy trong %s giờ. Chạm để xem.</item>
+    </plurals>
+    <plurals name="timer_item_duration_display_minutes">
+        <item quantity="other">%1$d phút</item>
+        <item quantity="one">%1$d phút</item>
+    </plurals>
+    <plurals name="timer_item_duration_display_seconds">
+        <item quantity="other">%1$d giây</item>
+        <item quantity="one">%1$d giây</item>
+    </plurals>
+    <plurals name="timer_message_hour">
+        <item quantity="one">"%1$d giờ "</item>
+        <item quantity="other">"%1$d giờ "</item>
+    </plurals>
+    <plurals name="timer_message_minute">
+        <item quantity="one">"%1$d phút "</item>
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="timer_message_second">
+        <item quantity="one">%1$d giây</item>
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <plurals name="timezone_search_hour">
+        <item quantity="other">%1$d</item>
+    </plurals>
+    <plurals name="timezone_search_min">
+        <item quantity="other">%1$d</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_fast">
+        <item quantity="one">+%s giờ</item>
+        <item quantity="other">+%s giờ</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_fast_new">
+        <item quantity="one">+%1$s giờ</item>
+        <item quantity="other">+%1$s giờ</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_slow">
+        <item quantity="one">-%s giờ</item>
+        <item quantity="other">-%s giờ</item>
+    </plurals>
+    <plurals name="worldcolock_timezone_gap_slow_new">
+        <item quantity="one">-%1$s giờ</item>
+        <item quantity="other">-%1$s giờ</item>
+    </plurals>
+</resources>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="acc_category_color_description">
+        <item>Trắng</item>
+        <item>Xanh đậm</item>
+        <item>Xanh nhạt</item>
+        <item>Đỏ</item>
+        <item>Xanh lá</item>
+        <item>Hồng</item>
+        <item>Nâu</item>
+        <item>Xám</item>
+    </string-array>
+    <string-array name="acc_magic_matting_background_description">
+        <item>Nhập hình ảnh</item>
+        <item>Nền trong suốt</item>
+    </string-array>
+    <string-array name="magic_effects_audio_titles">
+        <item></item>
+        <item></item>
+        <item>Thư giãn</item>
+        <item>Gió nhẹ</item>
+        <item>Giấc mơ</item>
+        <item>Mây</item>
+        <item>Suy tư</item>
+        <item>Bông hoa</item>
+        <item>Biến đổi</item>
+        <item>Chiều sâu</item>
+        <item>Phản chiếu</item>
+        <item>Tối giản</item>
+        <item>Bí ẩn</item>
+        <item>Sương mù</item>
+    </string-array>
+    <string-array name="magic_effects_description">
+        <item>Nền hình học tương lai</item>
+        <item>Bầu không khí của các bản in bậc thầy cổ điển</item>
+        <item>Chuyển nền thành phác thảo</item>
+        <item>Nền phong cách tranh nước</item>
+        <item>Cyberpunk hoài cổ</item>
+        <item>Đoạn dọc lệch vị trí</item>
+        <item>Mờ ảo</item>
+        <item>Cảm giác tương lai</item>
+    </string-array>
+    <string-array name="magic_effects_title">
+        <item>Đa giác thấp</item>
+        <item>Khắc gỗ</item>
+        <item>Phác thảo</item>
+        <item>Tranh nước</item>
+        <item>RGB</item>
+        <item>Rèm sáo</item>
+        <item>Cửa sổ sương mù</item>
+        <item>Công nghệ</item>
+    </string-array>
+    <string-array name="magic_effects_video_titles">
+        <item></item>
+        <item>Viền màu</item>
+        <item>Viền nét đứt</item>
+        <item>Viền huỳnh quang</item>
+        <item>Bóng đổ màu</item>
+        <item>Sóng điện</item>
+        <item>Dòng điện</item>
+        <item>Sóng</item>
+        <item>Hạt</item>
+        <item>Văn bản</item>
+        <item>Cánh</item>
+        <item>Thiên thần</item>
+    </string-array>
+    <string-array name="magic_idp_size_category">
+        <item>Chung</item>
+        <item>Du lịch</item>
+        <item>Công việc</item>
+        <item>Tài liệu</item>
+        <item>Giáo dục</item>
+        <item>Thi cử</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_certificates">
+        <item>An sinh xã hội</item>
+        <item>Giấy chứng nhận sức khỏe</item>
+        <item>Bảo hiểm y tế</item>
+        <item>Chứng minh nhân dân</item>
+        <item>Giấy phép cư trú</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_common">
+        <item></item>
+        <item>Một cun</item>
+        <item>Hai cun</item>
+        <item>Một cun nhỏ</item>
+        <item>Hai cun nhỏ</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_education">
+        <item>Đơn xin nhập học</item>
+        <item>Mạng lưới sinh viên</item>
+        <item>Mạng lưới sinh viên tiểu học</item>
+        <item>Hồ sơ mạng lưới sinh viên</item>
+        <item>Tuyển sinh đại học</item>
+        <item>Kỳ thi tuyển sinh trung học phổ thông quốc gia</item>
+        <item>Sơ yếu lý lịch</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_examination">
+        <item>Kỳ thi tiếng Anh đại học 1</item>
+        <item>Kỳ thi tiếng Anh đại học 2</item>
+        <item>Kỳ thi tiếng Anh đại học 3</item>
+        <item>Kỳ thi năng lực tiếng Phổ thông 1</item>
+        <item>Kỳ thi năng lực tiếng Quan thoại 2</item>
+        <item>Kỳ thi tiếng Anh trình độ</item>
+        <item>PET cho sinh viên đại học</item>
+        <item>PETS Cấp 3</item>
+        <item>Kỳ thi cấp bậc máy tính quốc gia 1</item>
+        <item>Kỳ thi cấp bậc máy tính quốc gia 2</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_profession">
+        <item>Chứng chỉ giáo viên phổ thông</item>
+        <item>Chứng chỉ giáo viên</item>
+        <item>"Giấy phép lái xe"</item>
+        <item>Giấy phép hướng dẫn viên</item>
+        <item>Giấy phép hướng dẫn viên điện tử</item>
+        <item>Kỳ thi tư pháp quốc gia</item>
+        <item>Chứng chỉ kỹ sư hạng nhất điện tử</item>
+        <item>Chứng chỉ kỹ sư hạng hai</item>
+        <item>Kỳ thi chức danh kế toán viên sơ cấp</item>
+        <item>Kế toán viên công chứng</item>
+        <item>Giấy phép hướng dẫn viên Bắc Kinh</item>
+        <item>Kỳ thi chức danh kế toán viên trung cấp</item>
+        <item>Kỳ thi chức danh kế toán viên cao cấp</item>
+        <item>Chứng chỉ nghiệp vụ kế toán</item>
+        <item>Kỳ thi kế toán viên công chứng</item>
+    </string-array>
+    <string-array name="magic_idp_size_category_visa">
+        <item>Hoa Kỳ</item>
+        <item>Việt Nam</item>
+        <item>Nhật Bản</item>
+        <item>Hồng Kông và Ma Cao</item>
+        <item>Hàn Quốc</item>
+        <item>Thái Lan (du lịch)</item>
+        <item>Thái Lan (khi đến)</item>
+        <item>Ấn Độ</item>
+        <item>Israel</item>
+        <item>Đài Loan</item>
+        <item>Malaysia</item>
+        <item>New Zealand</item>
+        <item>Ý</item>
+        <item>Argentina</item>
+        <item>Brazil</item>
+        <item>Iceland</item>
+        <item>Kenya</item>
+    </string-array>
+</resources>

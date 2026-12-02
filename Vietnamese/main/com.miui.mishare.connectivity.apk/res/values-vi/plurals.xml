@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="file_received_successfully">
+        <item quantity="one">Đã nhận %2$d tệp từ %1$s thành công</item>
+        <item quantity="other">Đã nhận %2$d tệp từ %1$s thành công</item>
+    </plurals>
+    <plurals name="file_type_detail_count">
+        <item quantity="one">%1$d tệp</item>
+        <item quantity="other">%1$d tệp</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="image_received_successfully">
+        <item quantity="one">Đã nhận %2$d hình ảnh từ %1$s thành công</item>
+        <item quantity="other">Đã nhận %2$d hình ảnh từ %1$s thành công</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Sau 1 phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_file">
+        <item quantity="one">Nhận %1$d tệp</item>
+        <item quantity="other">Nhận %1$d tệp</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_image">
+        <item quantity="one">Nhận %1$d ảnh</item>
+        <item quantity="other">Nhận %1$d ảnh</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_live_image">
+        <item quantity="one">Nhận %1$d ảnh động</item>
+        <item quantity="other">Nhận %1$d ảnh động</item>
+    </plurals>
+    <plurals name="onehop_receive_describe_video">
+        <item quantity="one">Nhận %1$d video</item>
+        <item quantity="other">Nhận %1$d video</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_file">
+        <item quantity="one">Đang nhận %1$d tệp</item>
+        <item quantity="other">Đang nhận %1$d tệp</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_image">
+        <item quantity="one">Đang nhận %1$d ảnh</item>
+        <item quantity="other">Đang nhận %1$d ảnh</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_live_image">
+        <item quantity="one">Đang nhận %1$d ảnh động…</item>
+        <item quantity="other">Đang nhận %1$d ảnh động…</item>
+    </plurals>
+    <plurals name="onehop_receiving_describe_video">
+        <item quantity="one">Đang nhận %1$d video</item>
+        <item quantity="other">Đang nhận %1$d video</item>
+    </plurals>
+    <plurals name="onehop_send_describe_file">
+        <item quantity="one">Tổng cộng %1$d tệp</item>
+        <item quantity="other">Tổng cộng %1$d tệp</item>
+    </plurals>
+    <plurals name="onehop_send_describe_image">
+        <item quantity="one">Tổng cộng %1$d ảnh</item>
+        <item quantity="other">Tổng cộng %1$d ảnh</item>
+    </plurals>
+    <plurals name="onehop_send_describe_live_image">
+        <item quantity="one">%1$d ảnh động</item>
+        <item quantity="other">%1$d ảnh động</item>
+    </plurals>
+    <plurals name="onehop_send_describe_video">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_file">
+        <item quantity="one">Đang gửi %1$d tệp…</item>
+        <item quantity="other">Đang gửi %1$d tệp…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_image">
+        <item quantity="one">Đang gửi %1$d ảnh…</item>
+        <item quantity="other">Đang gửi %1$d ảnh…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_live_image">
+        <item quantity="one">Đang gửi %1$d ảnh động…</item>
+        <item quantity="other">Đang gửi %1$d ảnh động…</item>
+    </plurals>
+    <plurals name="onehop_sending_describe_video">
+        <item quantity="one">Đang gửi %1$d video…</item>
+        <item quantity="other">Đang gửi %1$d video…</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc">
+        <item quantity="one">%2$d tệp cài đặt (%3$s) từ %1$s</item>
+        <item quantity="other">%2$d tệp cài đặt (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d tệp cài đặt (%3$s) từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d tệp cài đặt (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_apk_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d tệp cài đặt (%3$s) từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d tệp cài đặt (%3$s) từ %1$s…</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc">
+        <item quantity="one">%2$d tệp âm thanh (%3$s) từ %1$s</item>
+        <item quantity="other">%2$d tệp âm thanh (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d tệp âm thanh (%3$s) từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d tệp âm thanh (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_audio_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d tệp âm thanh (%3$s) từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d tệp âm thanh (%3$s) từ %1$s…</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc">
+        <item quantity="one">%2$d tệp %3$s (%4$s) từ %1$s</item>
+        <item quantity="other">%2$d %3$s tệp (%4$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d %3$s tệp (%4$s) từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d %3$s tệp (%4$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_file_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d %3$s tệp (%4$s) từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d %3$s tệp (%4$s) từ %1$s…</item>
+    </plurals>
+    <plurals name="send_file_success_detail_files">
+        <item quantity="one">Đã gửi %1$s tệp thành công</item>
+        <item quantity="other">Đã gửi %1$s tệp thành công</item>
+    </plurals>
+    <plurals name="send_file_success_detail_files_content">
+        <item quantity="one">Đã chuyển %1$d tệp đến %2$s</item>
+        <item quantity="other">Đã chuyển %1$d tệp đến %2$s</item>
+    </plurals>
+    <plurals name="send_file_success_detail_images">
+        <item quantity="one">Đã gửi %1$s hình ảnh thành công</item>
+        <item quantity="other">Đã gửi %1$s hình ảnh thành công</item>
+    </plurals>
+    <plurals name="send_file_success_detail_images_content">
+        <item quantity="one">Đã chuyển %1$d hình ảnh đến %2$s</item>
+        <item quantity="other">Đã chuyển %1$d hình ảnh đến %2$s</item>
+    </plurals>
+    <plurals name="send_file_success_detail_live_photos_content">
+        <item quantity="one">Đã gửi %1$d Ảnh động đến %2$s</item>
+        <item quantity="other">Đã gửi %1$d Ảnh động đến %2$s</item>
+    </plurals>
+    <plurals name="send_files_to_device_files">
+        <item quantity="one">Đang chuẩn bị gửi %2$d tệp đến %1$s…</item>
+        <item quantity="other">Đang chuẩn bị gửi %2$d tệp đến %1$s…</item>
+    </plurals>
+    <plurals name="send_files_to_device_images">
+        <item quantity="one">Đang chuẩn bị gửi %2$d hình ảnh đến %1$s…</item>
+        <item quantity="other">Đang chuẩn bị gửi %2$d hình ảnh đến %1$s…</item>
+    </plurals>
+    <plurals name="send_files_to_device_live_photos">
+        <item quantity="one">Đang chuẩn bị gửi %2$d Ảnh động đến %1$s…</item>
+        <item quantity="other">Đang chuẩn bị gửi %2$d Ảnh động đến %1$s…</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc">
+        <item quantity="one">%2$d hình ảnh từ %1$s</item>
+        <item quantity="other">%2$d hình ảnh từ %1$s</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d hình ảnh từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d hình ảnh từ %1$s</item>
+    </plurals>
+    <plurals name="send_image_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d hình ảnh từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d hình ảnh từ %1$s…</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc">
+        <item quantity="one">%2$d hình ảnh hoặc video từ %1$s</item>
+        <item quantity="other">%2$d hình ảnh và video từ %1$s</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d hình ảnh hoặc video từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d hình ảnh và video từ %1$s</item>
+    </plurals>
+    <plurals name="send_image_video_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d hình ảnh hoặc video từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d hình ảnh và video từ %1$s…</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc">
+        <item quantity="one">%1$s đã gửi cho bạn %2$d Ảnh động</item>
+        <item quantity="other">%1$s đã gửi cho bạn %2$d Ảnh động</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d Ảnh động từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d Ảnh động từ %1$s</item>
+    </plurals>
+    <plurals name="send_live_photo_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d Ảnh động từ %1$s</item>
+        <item quantity="other">Đang nhận %2$d Ảnh động từ %1$s</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc">
+        <item quantity="one">%2$d tệp từ %1$s</item>
+        <item quantity="other">%2$d tệp từ %1$s</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d tệp từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d tệp từ %1$s</item>
+    </plurals>
+    <plurals name="send_more_type_file_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d tệp từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d tệp từ %1$s…</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc">
+        <item quantity="one">%2$d video từ %1$s</item>
+        <item quantity="other">%2$d video từ %1$s</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d video từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d video từ %1$s</item>
+    </plurals>
+    <plurals name="send_video_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d video từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d video từ %1$s…</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc">
+        <item quantity="one">%2$d tệp lưu trữ (%3$s) từ %1$s</item>
+        <item quantity="other">%2$d tệp lưu trữ (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc_received">
+        <item quantity="one">Đã nhận %2$d tệp lưu trữ (%3$s) từ %1$s</item>
+        <item quantity="other">Đã nhận %2$d tệp lưu trữ (%3$s) từ %1$s</item>
+    </plurals>
+    <plurals name="send_zip_dialog_desc_receiving">
+        <item quantity="one">Đang nhận %2$d tệp lưu trữ (%3$s) từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d tệp lưu trữ (%3$s) từ %1$s…</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_file">
+        <item quantity="one">Đã nhận %1$d tệp</item>
+        <item quantity="other">Đã nhận %1$d tệp</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_image">
+        <item quantity="one">Đã nhận %1$d ảnh</item>
+        <item quantity="other">Đã nhận %1$d ảnh</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_live_photo">
+        <item quantity="one">Nhận %1$d Ảnh động</item>
+        <item quantity="other">Nhận %1$d Ảnh động</item>
+    </plurals>
+    <plurals name="share_notification_receive_confirm_title_video">
+        <item quantity="one">Đã nhận %1$d video</item>
+        <item quantity="other">Đã nhận %1$d video</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_file">
+        <item quantity="one">Đang nhận %1$d tệp</item>
+        <item quantity="other">Đang nhận %1$d tệp</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_image">
+        <item quantity="one">Đang nhận %1$d ảnh</item>
+        <item quantity="other">Đang nhận %1$d ảnh</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_live_photo">
+        <item quantity="one">Đang nhận %1$d Ảnh động</item>
+        <item quantity="other">Đang nhận %1$d Ảnh động</item>
+    </plurals>
+    <plurals name="share_notification_receiving_title_video">
+        <item quantity="one">Đang nhận %1$d video</item>
+        <item quantity="other">Đang nhận %1$d video</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_file">
+        <item quantity="one">Đang gửi %1$d tệp</item>
+        <item quantity="other">Đang gửi %1$d tệp</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_image">
+        <item quantity="one">Đang gửi %1$d ảnh</item>
+        <item quantity="other">Đang gửi %1$d ảnh</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_live_photo">
+        <item quantity="one">Đang gửi %1$d ảnh động</item>
+        <item quantity="other">Đang gửi %1$d ảnh động</item>
+    </plurals>
+    <plurals name="share_notification_sending_title_video">
+        <item quantity="one">Đang gửi %1$d video</item>
+        <item quantity="other">Đang gửi %1$d video</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_file">
+        <item quantity="one">Đã nhận %1$d tệp</item>
+        <item quantity="other">Đã nhận %1$d tệp</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_image">
+        <item quantity="one">Đã nhận %1$d ảnh</item>
+        <item quantity="other">Đã nhận %1$d ảnh</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_live_photo">
+        <item quantity="one">Đã nhận %1$d ảnh động</item>
+        <item quantity="other">Đã nhận %1$d ảnh động</item>
+    </plurals>
+    <plurals name="share_received_describe_for_aod_status_bar_video">
+        <item quantity="one">Đã nhận %1$d video</item>
+        <item quantity="other">Đã nhận %1$d video</item>
+    </plurals>
+    <plurals name="share_receiving_describe_file">
+        <item quantity="one">%1$d tệp</item>
+        <item quantity="other">%1$d tệp</item>
+    </plurals>
+    <plurals name="share_receiving_describe_image">
+        <item quantity="one">%1$d ảnh</item>
+        <item quantity="other">%1$d ảnh</item>
+    </plurals>
+    <plurals name="share_receiving_describe_live_photo">
+        <item quantity="one">%1$d ảnh động</item>
+        <item quantity="other">%1$d ảnh động</item>
+    </plurals>
+    <plurals name="share_receiving_describe_video">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="someone_send_file_to_you_files">
+        <item quantity="one">%1$s đang gửi %2$d tệp cho bạn…</item>
+        <item quantity="other">%1$s đang gửi %2$d tệp cho bạn…</item>
+    </plurals>
+    <plurals name="someone_send_file_to_you_images">
+        <item quantity="one">%1$s đang gửi %2$d hình ảnh cho bạn…</item>
+        <item quantity="other">%1$s đang gửi %2$d hình ảnh cho bạn…</item>
+    </plurals>
+    <plurals name="someone_send_somefile_files">
+        <item quantity="one">%1$s đang gửi %2$d tệp cho bạn…</item>
+        <item quantity="other">%1$s đang gửi %2$d tệp cho bạn…</item>
+    </plurals>
+    <plurals name="someone_send_somefile_images">
+        <item quantity="one">%1$s đang gửi %2$d hình ảnh cho bạn…</item>
+        <item quantity="other">%1$s đang gửi %2$d hình ảnh cho bạn…</item>
+    </plurals>
+    <plurals name="start_receive_files_files">
+        <item quantity="one">Đang nhận %2$d tệp từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d tệp từ %1$s…</item>
+    </plurals>
+    <plurals name="start_receive_files_images">
+        <item quantity="one">Đang nhận %2$d hình ảnh từ %1$s…</item>
+        <item quantity="other">Đang nhận %2$d hình ảnh từ %1$s…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_files">
+        <item quantity="one">Đang gửi %2$d tệp cho %1$s…</item>
+        <item quantity="other">Đang gửi %2$d tệp cho %1$s…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_images">
+        <item quantity="one">Đang gửi %2$d hình ảnh cho %1$s…</item>
+        <item quantity="other">Đang gửi %2$d hình ảnh cho %1$s…</item>
+    </plurals>
+    <plurals name="start_send_files_to_device_live_photos">
+        <item quantity="one">Đang gửi %2$d Ảnh động cho %1$s…</item>
+        <item quantity="other">Đang gửi %2$d Ảnh động cho %1$s…</item>
+    </plurals>
+    <plurals name="success_receive_file_files">
+        <item quantity="one">Đã nhận %2$d tệp từ %1$s. Chạm để xem.</item>
+        <item quantity="other">Đã nhận %2$d tệp từ %1$s. Chạm để xem.</item>
+    </plurals>
+    <plurals name="success_receive_file_images">
+        <item quantity="one">Đã nhận %2$d hình ảnh từ %1$s. Chạm để xem.</item>
+        <item quantity="other">Đã nhận %2$d hình ảnh từ %1$s. Chạm để xem.</item>
+    </plurals>
+    <plurals name="successfully_sent_files">
+        <item quantity="one">Đã gửi %2$d tệp cho %1$s thành công</item>
+        <item quantity="other">Đã gửi %2$d tệp cho %1$s thành công</item>
+    </plurals>
+    <plurals name="successfully_sent_images">
+        <item quantity="one">Đã gửi %2$d hình ảnh cho %1$s thành công</item>
+        <item quantity="other">Đã gửi %2$d hình ảnh cho %1$s thành công</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_contact">
+        <item quantity="one">%1$d liên hệ</item>
+        <item quantity="other">%1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_note">
+        <item quantity="one">%1$d ghi chú</item>
+        <item quantity="other">%1$d ghi chú</item>
+    </plurals>
+    <plurals name="tapshare_activity_send_describe_soundrecord">
+        <item quantity="one">%1$d bản ghi âm</item>
+        <item quantity="other">%1$d bản ghi âm</item>
+    </plurals>
+    <plurals name="tapshare_describe_contact">
+        <item quantity="one">%1$d liên hệ</item>
+        <item quantity="other">%1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_describe_link">
+        <item quantity="one">%1$d liên kết</item>
+        <item quantity="other">%1$d liên kết</item>
+    </plurals>
+    <plurals name="tapshare_describe_note">
+        <item quantity="one">%1$d ghi chú</item>
+        <item quantity="other">%1$d ghi chú</item>
+    </plurals>
+    <plurals name="tapshare_describe_soundrecord">
+        <item quantity="one">%1$d bản ghi âm</item>
+        <item quantity="other">%1$d bản ghi âm</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_contact">
+        <item quantity="one">Nhận %1$d liên hệ</item>
+        <item quantity="other">Nhận %1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_link">
+        <item quantity="one">Nhận %1$d liên kết</item>
+        <item quantity="other">Nhận %1$d liên kết</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_note">
+        <item quantity="one">Nhận %1$d ghi chú</item>
+        <item quantity="other">Nhận %1$d ghi chú</item>
+    </plurals>
+    <plurals name="tapshare_receive_describe_soundrecord">
+        <item quantity="one">Nhận %1$d bản ghi âm</item>
+        <item quantity="other">Nhận %1$d bản ghi âm</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_contact">
+        <item quantity="one">Đang nhận %1$d liên hệ</item>
+        <item quantity="other">Đang nhận %1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_link">
+        <item quantity="one">Đang nhận %1$d liên kết</item>
+        <item quantity="other">Đang nhận %1$d liên kết</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_note">
+        <item quantity="one">Đang nhận %1$d ghi chú…</item>
+        <item quantity="other">Đang nhận %1$d ghi chú…</item>
+    </plurals>
+    <plurals name="tapshare_receiving_describe_soundrecord">
+        <item quantity="one">Đang nhận %1$d bản ghi âm…</item>
+        <item quantity="other">Đang nhận %1$d bản ghi âm…</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_contact">
+        <item quantity="one">Gửi %1$d liên hệ</item>
+        <item quantity="other">Gửi %1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_file">
+        <item quantity="one">Gửi %1$d tệp</item>
+        <item quantity="other">Gửi %1$d tệp</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_image">
+        <item quantity="one">Gửi %1$d ảnh</item>
+        <item quantity="other">Gửi %1$d ảnh</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_link">
+        <item quantity="one">Gửi %1$d liên kết</item>
+        <item quantity="other">Gửi %1$d liên kết</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_live_image">
+        <item quantity="one">Gửi %1$d ảnh động</item>
+        <item quantity="other">Gửi %1$d ảnh động</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_note">
+        <item quantity="one">Gửi %1$d ghi chú</item>
+        <item quantity="other">Gửi %1$d ghi chú</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_soundrecord">
+        <item quantity="one">Gửi %1$d bản ghi âm</item>
+        <item quantity="other">Gửi %1$d bản ghi âm</item>
+    </plurals>
+    <plurals name="tapshare_send_describe_video">
+        <item quantity="one">Gửi %1$d video</item>
+        <item quantity="other">Gửi %1$d video</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_contact">
+        <item quantity="one">Đang gửi %1$d liên hệ</item>
+        <item quantity="other">Đang gửi %1$d liên hệ</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_link">
+        <item quantity="one">Đang gửi %1$d liên kết</item>
+        <item quantity="other">Đang gửi %1$d liên kết</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_note">
+        <item quantity="one">Đang gửi %1$d ghi chú…</item>
+        <item quantity="other">Đang gửi %1$d ghi chú…</item>
+    </plurals>
+    <plurals name="tapshare_sending_describe_soundrecord">
+        <item quantity="one">Đang gửi %1$d bản ghi…</item>
+        <item quantity="other">Đang gửi %1$d bản ghi…</item>
+    </plurals>
+</resources>

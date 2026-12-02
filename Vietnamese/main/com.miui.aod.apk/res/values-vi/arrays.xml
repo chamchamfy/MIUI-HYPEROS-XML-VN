@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="big_time_clock_title_array">
+        <item>Phông chữ hệ thống</item>
+        <item>Vuông rộng</item>
+        <item>Đen đơn giản</item>
+        <item>Hai lớp</item>
+    </string-array>
+    <string-array name="kg_glass_filters">
+        <item>Gốc</item>
+        <item>Mờ</item>
+        <item>Rãnh răng cưa</item>
+        <item>Rãnh dọc</item>
+        <item>Lăng kính</item>
+        <item>Rãnh</item>
+        <item>Sóng</item>
+        <item>Hình vuông</item>
+    </string-array>
+</resources>

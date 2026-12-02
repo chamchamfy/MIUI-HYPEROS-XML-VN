@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aqi_detail_title">
+        <item>Tốt</item>
+        <item>Khá</item>
+        <item>Vừa</item>
+        <item>Có hại</item>
+        <item>Nặng</item>
+        <item>Rủi ro</item>
+    </string-array>
+    <string-array name="aqi_title_prefix">
+        <item>Chỉ số AQI %1$s</item>
+        <item>Chỉ số AQI %1$s</item>
+        <item>AQI %1$s</item>
+        <item>AQI %1$s</item>
+        <item>AQI %1$s</item>
+        <item>AQI %1$s</item>
+    </string-array>
+    <string-array name="aqi_value">
+        <item>Tốt</item>
+        <item>Khá</item>
+        <item>Vừa</item>
+        <item>Không lành mạnh</item>
+        <item>Cao nguy hiểm</item>
+        <item>Rủi ro cao</item>
+        <item>Vượt quá chỉ số</item>
+    </string-array>
+    <string-array name="minute_rain_array">
+        <item>Nặng</item>
+        <item>Trung bình</item>
+        <item>Nhẹ</item>
+    </string-array>
+    <string-array name="typhoon_uv_level">
+        <item>Suy thịnh nhiệt đới</item>
+        <item>Sấm nhiệt đới</item>
+        <item>Sấm nhiệt đới nặng</item>
+        <item>Bão</item>
+        <item>Bão mạnh</item>
+        <item>Bão siêu mạnh</item>
+    </string-array>
+    <string-array name="weather_type">
+        <item>Trong lành</item>
+        <item>Mây nhiều</item>
+        <item>Mây che phủ</item>
+        <item>Sương mù</item>
+        <item>Mưa lớn</item>
+        <item>Mưa to</item>
+        <item>Mưa</item>
+        <item>Sấm mưa</item>
+        <item>Mưa rào</item>
+        <item>Mưa lớn</item>
+        <item>Mưa vừa</item>
+        <item>Mưa nhẹ</item>
+        <item>Mưa rào</item>
+        <item>Cơn bão tuyết</item>
+        <item>Cơn mưa tuyết</item>
+        <item>Tuyết dày</item>
+        <item>Tuyết vừa</item>
+        <item>Tuyết nhẹ</item>
+        <item>Cơn bão cát mạnh</item>
+        <item>Cơn bão cát</item>
+        <item>Cơn bão cát nhẹ</item>
+        <item>Cơn bão bụi</item>
+        <item>Đá tuyết</item>
+        <item>Bụi</item>
+        <item>Sương mù</item>
+        <item>Mưa đóng băng</item>
+        <item></item>
+    </string-array>
+    <string-array name="wind_direction">
+        <item>Bắc</item>
+        <item>Đông Bắc</item>
+        <item>Đông</item>
+        <item>Đông Nam</item>
+        <item>Nam</item>
+        <item>Tây Nam</item>
+        <item>Tây</item>
+        <item>Tây bắc</item>
+    </string-array>
+    <string-array name="wind_direction_simple">
+        <item>Bắc</item>
+        <item>Đông Bắc</item>
+        <item>Đông</item>
+        <item>Đông Nam</item>
+        <item>Nam</item>
+        <item>Tây Nam</item>
+        <item>Tây</item>
+        <item>Tây Bắc</item>
+    </string-array>
+</resources>

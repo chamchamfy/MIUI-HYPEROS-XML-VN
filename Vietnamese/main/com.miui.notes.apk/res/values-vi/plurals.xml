@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="ai_cannot_add_content_toast_text">
+        <item quantity="one">"Mỗi ghi chú không được vượt quá %1$s ký tự. Không thể thêm nội dung."</item>
+        <item quantity="other">"Mỗi ghi chú không được vượt quá %1$s ký tự. Không thể thêm nội dung."</item>
+    </plurals>
+    <plurals name="ai_cannot_useAI_toast_text">
+        <item quantity="one">"Không thể sử dụng Viết bằng AI cho ghi chú dài hơn %1$s ký tự"</item>
+        <item quantity="other">"Không thể sử dụng Viết bằng AI cho ghi chú dài hơn %1$s ký tự"</item>
+    </plurals>
+    <plurals name="ai_content_exceeded_warn">
+        <item quantity="one">"Nội dung ghi chú này vượt quá giới hạn xử lý của AI. Vui lòng nhập tối đa %1$s ký tự và thử lại."</item>
+        <item quantity="other">"Nội dung ghi chú này vượt quá giới hạn xử lý của AI. Vui lòng nhập tối đa %1$s ký tự và thử lại."</item>
+    </plurals>
+    <plurals name="ai_correct_mistakes">
+        <item quantity="one">Đã sửa %1$s lỗi</item>
+        <item quantity="other">Đã sửa %1$s lỗi</item>
+    </plurals>
+    <plurals name="ai_tag_words_more_than">
+        <item quantity="one">%1$s+ ký tự</item>
+        <item quantity="other">%1$s+ ký tự</item>
+    </plurals>
+    <plurals name="ai_word_count_exceed_title">
+        <item quantity="one">"Không thể tạo nội dung dài hơn %1$s ký tự"</item>
+        <item quantity="other">"Không thể tạo nội dung dài hơn %1$s ký tự"</item>
+    </plurals>
+    <plurals name="alert_message_delete">
+        <item quantity="one">Xóa %1$s mục?</item>
+        <item quantity="other">Xóa %1$s mục?</item>
+    </plurals>
+    <plurals name="cloud_state_synced_folders">
+        <item quantity="one">Đã đồng bộ thư mục %1$s</item>
+        <item quantity="other">Đã đồng bộ %1$s thư mục</item>
+    </plurals>
+    <plurals name="cloud_state_synced_items">
+        <item quantity="one">Đã đồng bộ %1$s mục</item>
+        <item quantity="other">Đã đồng bộ %1$s mục</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_count">
+        <item quantity="one">"Mục %1$s chưa được đồng bộ"</item>
+        <item quantity="other">"%1$s mục chưa được đồng bộ"</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_folders">
+        <item quantity="one">"Thư mục %1$s chưa được đồng bộ"</item>
+        <item quantity="other">"%1$s thư mục chưa được đồng bộ"</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_items">
+        <item quantity="one">"Mục %1$s chưa được đồng bộ"</item>
+        <item quantity="other">"%1$s mục chưa được đồng bộ"</item>
+    </plurals>
+    <plurals name="corrected_title">
+        <item quantity="one">%1$s chỉnh sửa</item>
+        <item quantity="other">%1$s chỉnh sửa</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_mm">
+        <item quantity="one">"Chiều cao không được vượt quá %d milimét. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều cao không được vượt quá %d milimét. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_px">
+        <item quantity="one">"Chiều cao không được vượt quá %d pixel. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều cao không được vượt quá %d pixel. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_toast_mm">
+        <item quantity="one">Chiều cao vượt quá giới hạn %d milimét. Vui lòng nhập lại.</item>
+        <item quantity="other">Chiều cao vượt quá giới hạn %d milimét. Vui lòng nhập lại.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_toast_px">
+        <item quantity="one">Chiều cao vượt quá giới hạn %d pixel. Vui lòng nhập lại.</item>
+        <item quantity="other">Chiều cao vượt quá giới hạn %d pixel. Vui lòng nhập lại.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_mm">
+        <item quantity="one">"Chiều cao không được thấp hơn %d milimét. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều cao không được thấp hơn %d milimét. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_px">
+        <item quantity="one">"Chiều cao không được thấp hơn %d pixel. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều cao không được thấp hơn %d pixel. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_toast_mm">
+        <item quantity="one">Tăng chiều cao ít nhất %d milimét</item>
+        <item quantity="other">Tăng chiều cao lên ít nhất %d milimét</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_toast_px">
+        <item quantity="one">Tăng chiều cao lên ít nhất %d điểm ảnh</item>
+        <item quantity="other">Tăng chiều cao lên ít nhất %d điểm ảnh</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_mm">
+        <item quantity="one">"Chiều rộng không được vượt quá %d milimét. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều rộng không được vượt quá %d milimét. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_px">
+        <item quantity="one">"Chiều rộng không được vượt quá %d điểm ảnh. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều rộng không được vượt quá %d điểm ảnh. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_toast_mm">
+        <item quantity="one">Vượt quá giới hạn chiều rộng %d milimét. Vui lòng nhập lại.</item>
+        <item quantity="other">Vượt quá giới hạn chiều rộng %d milimét. Vui lòng nhập lại.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_toast_px">
+        <item quantity="one">Vượt quá giới hạn chiều rộng %d điểm ảnh. Vui lòng nhập lại.</item>
+        <item quantity="other">Vượt quá giới hạn chiều rộng %d điểm ảnh. Vui lòng nhập lại.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_mm">
+        <item quantity="one">"Chiều rộng không được nhỏ hơn %d milimét. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều rộng không được nhỏ hơn %d milimét. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_px">
+        <item quantity="one">"Chiều rộng không được nhỏ hơn %d điểm ảnh. Vui lòng nhập lại."</item>
+        <item quantity="other">"Chiều rộng không được nhỏ hơn %d điểm ảnh. Vui lòng nhập lại."</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_toast_mm">
+        <item quantity="one">Tăng chiều rộng lên ít nhất %d milimét</item>
+        <item quantity="other">Tăng chiều rộng lên ít nhất %d milimét</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_toast_px">
+        <item quantity="one">Tăng chiều rộng lên ít nhất %d điểm ảnh</item>
+        <item quantity="other">Tăng chiều rộng lên ít nhất %d điểm ảnh</item>
+    </plurals>
+    <plurals name="creation_terms">
+        <item quantity="one">%1$s mục</item>
+        <item quantity="other">%1$s mục</item>
+    </plurals>
+    <plurals name="date_calculate_days_after">
+        <item quantity="one">Sau %1$d ngày</item>
+        <item quantity="other">Sau %1$d ngày</item>
+    </plurals>
+    <plurals name="date_calculate_days_ago">
+        <item quantity="one">Trước %1$d ngày</item>
+        <item quantity="other">Trước %1$d ngày</item>
+    </plurals>
+    <plurals name="folder_terms">
+        <item quantity="one">Thư mục %1$s</item>
+        <item quantity="other">Các thư mục %1$s</item>
+    </plurals>
+    <plurals name="format_move_notes_out_folder">
+        <item quantity="one">Đã xóa %1$s ghi chú khỏi thư mục</item>
+        <item quantity="other">Đã xóa %1$s ghi chú khỏi thư mục</item>
+    </plurals>
+    <plurals name="format_move_notes_to_folder">
+        <item quantity="one">Đã di chuyển %1$s ghi chú đến %2$s</item>
+        <item quantity="other">Đã di chuyển %1$s ghi chú đến %2$s</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="item_terms">
+        <item quantity="other">%1$s mục</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="note_count_in_folder">
+        <item quantity="other">%1$s ghi chú</item>
+        <item quantity="one">1 ghi chú</item>
+    </plurals>
+    <plurals name="note_terms">
+        <item quantity="one">%1$s ghi chú</item>
+        <item quantity="other">%1$s ghi chú</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="pc_notes_search_result">
+        <item quantity="one">Đã tìm thấy %1$s ghi chú</item>
+        <item quantity="other">Đã tìm thấy %1$s ghi chú</item>
+    </plurals>
+    <plurals name="pc_todo_search_result">
+        <item quantity="one">Đã tìm thấy %1$s tác vụ</item>
+        <item quantity="other">Đã tìm thấy %1$s tác vụ</item>
+    </plurals>
+    <plurals name="record_last_ten_seconds_reminder">
+        <item quantity="one">Còn %d giây</item>
+        <item quantity="other">Còn %d giây</item>
+    </plurals>
+    <plurals name="search_results_title">
+        <item quantity="other">%1$s kết quả cho \"%2$s\"</item>
+        <item quantity="one">%1$s kết quả cho \"%2$s\"</item>
+    </plurals>
+    <plurals name="toast_notes_hidden_count">
+        <item quantity="other">Ẩn thành công %1$s ghi chú</item>
+    </plurals>
+    <plurals name="toast_notes_unhidden_count">
+        <item quantity="one">Đã bỏ ẩn %1$s ghi chú thành công</item>
+        <item quantity="other">Đã bỏ ẩn %1$s ghi chú thành công</item>
+    </plurals>
+    <plurals name="todo_N_days_after">
+        <item quantity="one">Sau %1$d ngày</item>
+        <item quantity="other">Sau %1$d ngày</item>
+    </plurals>
+    <plurals name="todo_N_days_ago">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <plurals name="todo_alert_message_delete">
+        <item quantity="one">Xóa %1$s tác vụ?</item>
+        <item quantity="other">Xóa %1$s tác vụ?</item>
+    </plurals>
+    <plurals name="todo_event_description_days_ago">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <plurals name="todo_event_description_days_later">
+        <item quantity="one">Sau %1$d ngày</item>
+        <item quantity="other">Sau %1$d ngày</item>
+    </plurals>
+    <plurals name="todo_terms">
+        <item quantity="one">%1$s tác vụ</item>
+        <item quantity="other">%1$s tác vụ</item>
+    </plurals>
+    <plurals name="word_count">
+        <item quantity="one">%d ký tự</item>
+        <item quantity="other">%d ký tự</item>
+    </plurals>
+</resources>

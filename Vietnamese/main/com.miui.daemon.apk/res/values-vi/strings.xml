@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="action_settings">Cài đặt</string>
+    <string name="app_name">Tiến trình hệ thống</string>
+    <string name="console_running_notification_content">Vui lòng chạm vào thông báo này, tắt bảng điều khiển nối tiếp và khởi động lại điện thoại của bạn.</string>
+    <string name="console_running_notification_title">Đã bật bảng điều khiển nối tiếp</string>
+    <string name="dialog_title">Thông báo quan trọng</string>
+    <string name="lower_level_reboot">Nhân hệ thống khởi động lại bất thường</string>
+    <string name="lower_prompt_capturelog">"\nVui lòng quay lại nhật ký 284, tải lên tệp kếtump và gửi lên JIRA"</string>
+    <string name="not_show_again">Tự động tải lên vào lần sau</string>
+    <string name="size_byte">B</string>
+    <string name="size_giga_byte">GB</string>
+    <string name="size_kilo_byte">KB</string>
+    <string name="size_mega_byte">MB</string>
+    <string name="size_peta_byte">PB</string>
+    <string name="size_tera_byte">TB</string>
+    <string name="submit_dialog_cancel">Hủy</string>
+    <string name="submit_dialog_confirm">Tải lên</string>
+    <string name="submit_dialog_content"><Data>Hãy đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách quyền riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận người dùng&lt;/a&gt; của chúng tôi trước khi gửi phản hồi. Các sự cố bạn báo cáo cùng với các mục bạn đính kèm (bao gồm cả nhật ký có thể chứa thông tin cá nhân, cũng như thông tin về thiết bị và mạng của bạn) sẽ được tải lên máy chủ của chúng tôi. Điều này sẽ giúp chúng tôi xác định và giải quyết các sự cố bạn báo cáo. Nếu bạn báo cáo các sự cố liên quan đến nhiều thiết bị, nhật ký từ các thiết bị khác nơi Tài khoản Xiaomi của bạn được sử dụng cũng sẽ được tải lên.</Data></string>
+    <string name="submit_dialog_title">Đã xảy ra lỗi</string>
+    <string name="upper_level_reboot">Máy chủ hệ thống khởi động lại bất thường</string>
+    <string name="upper_prompt_capturelog">"\nVui lòng quay lại nhật ký 284, nhật ký ngoại tuyến và gửi lên JIRA"</string>
+</resources>

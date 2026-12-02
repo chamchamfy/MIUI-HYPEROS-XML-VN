@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Trong %d phút</item>
+        <item quantity="other">Trong %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">Thêm mục này vào album riêng?</item>
+        <item quantity="other">Thêm các mục này vào album riêng?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">Đã thêm %d ảnh đám mây, tắt "Chỉ hiển thị album cục bộ" để xem.</item>
+        <item quantity="other">Đã thêm %d ảnh đám mây, tắt "Chỉ hiển thị album cục bộ" để xem.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d mục không thể được thêm vào album. %1$s."</item>
+        <item quantity="other">" %2$d mục không thể được thêm vào album. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">"%2$d mục không thể được thêm vào album riêng. %1$s."</item>
+        <item quantity="other">"%2$d mục không thể được thêm vào album riêng. %1$s."</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d ngày</item>
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d tháng</item>
+        <item quantity="other">%d tháng</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d năm</item>
+        <item quantity="other">%d năm</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d bộ nhớ</item>
+        <item quantity="other">%d kỷ niệm</item>
+    </plurals>
+    <plurals name="aqi_all_city_cur_num">
+        <item quantity="one">Trung bình của trạm %1$s</item>
+        <item quantity="other">Trung bình của các trạm %1$s</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d ảnh</item>
+        <item quantity="other">%d ảnh</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">Không thể đồng bộ %d mục do không đủ dung lượng đám mây</item>
+        <item quantity="other">Không thể đồng bộ %d mục do không đủ dung lượng đám mây</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">Collages có thể chứa %1$d-%2$d ảnh</item>
+        <item quantity="other">Collages có thể chứa %1$d-%2$d ảnh</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d mục đã chọn</item>
+        <item quantity="other">%d mục đã chọn</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">Xóa %d bức ảnh chớp nhanh?</item>
+        <item quantity="other">Xóa %d bức ảnh chớp nhanh?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">Xóa %d bức ảnh chớp nhanh?</item>
+        <item quantity="other">Xóa %d bức ảnh chớp nhanh?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">Xóa (%ds)</item>
+        <item quantity="other">Xóa (%ds)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d mục đã xóa</item>
+        <item quantity="other">%d mục đã xóa</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">Xóa %d mục khỏi tất cả thiết bị và Xiaomi Cloud?</item>
+        <item quantity="other">Xóa %d mục khỏi tất cả thiết bị và Xiaomi Cloud?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">Xóa %d mục?</item>
+        <item quantity="other">Xóa %d mục?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">Xóa %d mục?</item>
+        <item quantity="other">Xóa %d mục?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">Xóa %d ảnh chụp nhanh khỏi thiết bị của bạn?</item>
+        <item quantity="other">Xóa %d ảnh chụp nhanh khỏi thiết bị của bạn?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">"Không thể tải xuống %1$d tập tin"</item>
+        <item quantity="other">"Không thể tải xuống %1$d tập tin"</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">"Không thể tải xuống %1$d tập tin, kiểm tra kết nối mạng và thử lại"</item>
+        <item quantity="other">"Không thể tải xuống %1$d tập tin, kiểm tra kết nối mạng và thử lại"</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">Đang tải mục từ đám mây (%2$d/%1$d)</item>
+        <item quantity="other">Đang tải mục từ đám mây (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">"Không thể lưu. %d tập tin với tên này đã tồn tại."</item>
+        <item quantity="other">"Không thể lưu. %d tập tin với tên này đã tồn tại."</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">Tổng cộng %d ảnh</item>
+        <item quantity="other">Tổng cộng %d ảnh</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Đang xử lý ảnh…</item>
+        <item quantity="other">Đang xử lý ảnh…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">"Bỏ qua %1$d ảnh không thể hiển thị."</item>
+        <item quantity="other">"Bỏ qua %1$d ảnh không thể hiển thị."</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">"Không thể sao lưu %d mục do không đủ dung lượng đám mây"</item>
+        <item quantity="other">"Không thể sao lưu %d mục do không đủ dung lượng đám mây"</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">"Chưa sao lưu %d mục"</item>
+        <item quantity="other">"Chưa sao lưu %d mục"</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">Đang sao lưu %d mục bằng dữ liệu di động…</item>
+        <item quantity="other">Đang sao lưu %d mục bằng dữ liệu di động…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">Đang sao lưu %d mục…</item>
+        <item quantity="other">Đang sao lưu %d mục…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">sau 1 phút</item>
+        <item quantity="other">sau %d phút</item>
+    </plurals>
+    <plurals name="items_selected">
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d mục đang chờ đồng bộ</item>
+        <item quantity="other">%1$d mục đang chờ đồng bộ</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d ảnh</item>
+        <item quantity="other">%1$d ảnh</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d ảnh đang chờ đồng bộ</item>
+        <item quantity="other">%1$d ảnh đang chờ đồng bộ</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">Đang đồng bộ %1$d ảnh…</item>
+        <item quantity="other">Đang đồng bộ %1$d ảnh…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">Đang đồng bộ %1$d mục…</item>
+        <item quantity="other">Đang đồng bộ %1$d mục…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">Đang đồng bộ %1$d video…</item>
+        <item quantity="other">Đang đồng bộ %1$d video…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d video chờ đồng bộ</item>
+        <item quantity="other">%1$d video chờ đồng bộ</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s và %2$d người khác</item>
+        <item quantity="other">%1$s và %2$d người khác</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Nhập thêm tối đa %d ký tự</item>
+        <item quantity="other">Nhập thêm tối đa %d ký tự</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">Tìm thấy %1$d ảnh mới</item>
+        <item quantity="other">Tìm thấy %1$d ảnh mới</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">Tổng cộng %d ảnh</item>
+        <item quantity="other">Tổng cộng %d ảnh</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">"%2$d mục không thể xóa khỏi album riêng tư. %1$s."</item>
+        <item quantity="other">"%2$d mục không thể xóa khỏi album riêng tư. %1$s."</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">Đã thêm %1$d ảnh vào "%2$s" và thêm vào cơ sở dữ liệu.</item>
+        <item quantity="other">Đã thêm %1$d ảnh vào "%2$s" và thêm vào cơ sở dữ liệu.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">Đã xóa %1$d ảnh khỏi "%2$s" và thêm vào cơ sở dữ liệu.</item>
+        <item quantity="other">Đã xóa %1$d ảnh khỏi "%2$s" và thêm vào cơ sở dữ liệu.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">Đã thêm %1$d ảnh vào "%2$s".</item>
+        <item quantity="other">Đã thêm %1$d ảnh vào "%2$s".</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">Đã xóa %1$d ảnh khỏi "%2$s".</item>
+        <item quantity="other">Đã xóa %1$d ảnh khỏi "%2$s".</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">Tìm thấy %d mục</item>
+        <item quantity="other">Tìm thấy %d mục</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">Tìm thấy %d mục</item>
+        <item quantity="other">Tìm thấy %d mục</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">"Không thể chia sẻ. Đang xử lý %d ảnh…"</item>
+        <item quantity="other">"Không thể chia sẻ. Đang xử lý %d ảnh…"</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Chọn tối đa %d mục để gửi</item>
+        <item quantity="other">Chọn tối đa %d mục để gửi</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">Đã tải lên %d ảnh</item>
+        <item quantity="other">Đã tải lên %d ảnh</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d phòng</item>
+        <item quantity="other">%1$d phòng</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d màn hình</item>
+        <item quantity="other">%1$d màn hình</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d màn hình</item>
+        <item quantity="other">%1$d màn hình</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d màn hình được chia sẻ</item>
+        <item quantity="other">%1$d màn hình được chia sẻ</item>
+    </plurals>
+    <plurals name="share_album_home_pref_unshare_home_summary">
+        <item quantity="one">%1$d môi trường nhà thông minh khả dụng</item>
+        <item quantity="other">%1$d môi trường nhà thông minh khả dụng</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">%d mục quá lớn để đồng bộ hóa</item>
+        <item quantity="other">%d mục quá lớn để đồng bộ hóa</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">Không thể đồng bộ %d mục. Nâng cấp gói lưu trữ của bạn.</item>
+        <item quantity="other">Không thể đồng bộ %d mục. Nâng cấp gói lưu trữ của bạn.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">Không thể đồng bộ %d mục. Hãy thử lại.</item>
+        <item quantity="other">Không thể đồng bộ %d mục. Hãy thử lại.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">Không thể đồng bộ %d mục. Chủ sở hữu album này đã hết dung lượng lưu trữ đám mây.</item>
+        <item quantity="other">Không thể đồng bộ %d mục. Chủ sở hữu album này đã hết dung lượng lưu trữ đám mây.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d giây</item>
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">Đã tối ưu %d ảnh</item>
+        <item quantity="other">Đã tối ưu %d ảnh</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">Đã tối ưu %d ảnh</item>
+        <item quantity="other">Đã tối ưu %d ảnh</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">Đã tối ưu %d video</item>
+        <item quantity="other">Đã tối ưu %d video</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d ảnh chưa được tối ưu. Dừng ngay bây giờ?</item>
+        <item quantity="other">%d ảnh chưa được tối ưu. Dừng ngay bây giờ?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d ảnh</item>
+        <item quantity="other">%d ảnh</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">Còn %d ảnh</item>
+        <item quantity="other">Còn %d ảnh</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">Còn %d mục cần tối ưu</item>
+        <item quantity="other">Còn %d mục cần tối ưu</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d mục chưa được đồng bộ</item>
+        <item quantity="other">%d mục chưa được đồng bộ</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d mục quá lớn để sao lưu</item>
+        <item quantity="other">%d mục quá lớn để sao lưu</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">Đã đồng bộ %d ảnh</item>
+        <item quantity="other">Đã đồng bộ %d ảnh</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">Đã đồng bộ %d video</item>
+        <item quantity="other">Đã đồng bộ %d video</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">Đang đồng bộ %d mục bằng dữ liệu di động</item>
+        <item quantity="other">Đang đồng bộ %d mục bằng dữ liệu di động</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">Đang đồng bộ %d mục</item>
+        <item quantity="other">Đang đồng bộ %d mục</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, %2$s mục</item>
+        <item quantity="other">%1$s, %2$s mục</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d ngày</item>
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d tháng</item>
+        <item quantity="other">%d tháng</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d năm</item>
+        <item quantity="other">%d năm</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d tệp</item>
+        <item quantity="other">%1$d tệp</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">Thêm %1$d đoạn (%2$d/%3$d)</item>
+        <item quantity="other">Thêm %1$d đoạn (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">Khe %1$d: Thêm một đoạn không ngắn hơn %2$s giây</item>
+        <item quantity="other">Khe %1$d: Thêm một đoạn không ngắn hơn %2$s giây</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Thêm %d đoạn nữa để tiếp tục</item>
+        <item quantity="other">Thêm %d đoạn nữa để tiếp tục</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <plurals name="view_realtime_clear">
+        <item quantity="one">Xóa</item>
+        <item quantity="other">Xóa</item>
+    </plurals>
+</resources>

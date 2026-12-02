@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="permissions_desc">
+        <item>Để truy cập và lưu ảnh, ứng dụng, và các tệp khác, cũng như chuyển các tệp đó</item>
+        <item>Để truyền tệp qua Bluetooth và Wi-Fi</item>
+    </string-array>
+    <string-array name="permissions_desc_china">
+        <item>Để truy cập và lưu trữ hình ảnh, ứng dụng và các tệp khác, cũng như để chuyển chúng</item>
+        <item>Để chuyển tệp bằng Bluetooth và WLAN</item>
+    </string-array>
+    <string-array name="permissions_desc_v12">
+        <item>Để gửi và nhận tệp tin</item>
+        <item>Để truyền tệp tin qua Bluetooth và Wi-Fi</item>
+        <item>Để tìm thiết bị khả dụng gần đó qua Bluetooth</item>
+        <item>Để tìm thiết bị khả dụng gần đó và truyền tệp qua Wi-Fi</item>
+    </string-array>
+    <string-array name="permissions_desc_v12_china">
+        <item>Để gửi và nhận tệp</item>
+        <item>Để chuyển tệp bằng Bluetooth và WLAN</item>
+        <item>Để tìm các thiết bị khả dụng gần đó bằng Bluetooth</item>
+        <item>Để tìm các thiết bị khả dụng gần đó và chuyển tệp bằng WLAN</item>
+        <item>Để kiểm tra xem ứng dụng đã được cài đặt chưa để mở chúng sau khi nhận dữ liệu</item>
+    </string-array>
+</resources>

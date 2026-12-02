@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="auxiliay_instruction_settings_summary">
+        <item>Hiển thị số</item>
+        <item>Luôn hiển thị số</item>
+        <item>Ẩn số</item>
+    </string-array>
+    <string-array name="auxiliay_instruction_settings_title">
+        <item>Hiển thị số (một lần)</item>
+        <item>Luôn hiển thị số</item>
+        <item>Ẩn số</item>
+    </string-array>
+    <string-array name="basic_navigation_settings_summary">
+        <item>Tác vụ gần đây, mở tác vụ gần đây</item>
+        <item>Về màn hình chính, quay lại màn hình chính</item>
+        <item>Quay lại</item>
+        <item>Mở trung tâm điều khiển, kéo xuống trung tâm điều khiển</item>
+        <item>Mở trung tâm thông báo, kéo xuống trung tâm thông báo</item>
+        <item>打开&lt;应用名称&gt;</item>
+        <item>选择&lt;标签&gt;</item>
+        <item>Tôi có thể nói gì</item>
+        <item>Xem tất cả lệnh</item>
+        <item>Tạm dừng điều khiển bằng giọng nói, ngủ điều khiển bằng giọng nói</item>
+        <item>Đánh thức điều khiển bằng giọng nói, bật điều khiển bằng giọng nói, bắt đầu điều khiển bằng giọng nói</item>
+        <item>Thoát điều khiển bằng giọng nói, dừng điều khiển bằng giọng nói</item>
+        <item>Cuộn xuống dưới cùng</item>
+        <item>Cuộn lên trên cùng</item>
+        <item>Chụp màn hình</item>
+    </string-array>
+    <string-array name="basic_navigation_settings_title">
+        <item>Tác vụ gần đây</item>
+        <item>Về màn hình chính</item>
+        <item>Quay lại</item>
+        <item>Mở trung tâm điều khiển</item>
+        <item>Mở trung tâm thông báo</item>
+        <item>Mở &lt;ứng dụng&gt; (chỉ có hiệu lực trên màn hình chính)</item>
+        <item>Chọn &lt;nhãn&gt;</item>
+        <item>Xem các lệnh khả dụng</item>
+        <item>Xem tất cả lệnh</item>
+        <item>Tạm dừng điều khiển bằng giọng nói</item>
+        <item>Đánh thức điều khiển bằng giọng nói</item>
+        <item>Thoát điều khiển bằng giọng nói</item>
+        <item>Cuộn xuống cuối (trang)</item>
+        <item>Cuộn lên đầu (trang)</item>
+        <item>Chụp màn hình</item>
+    </string-array>
+    <string-array name="equipment_operation_settings_summary">
+        <item>Tăng âm lượng, tăng âm lượng, nhấn phím tăng âm lượng</item>
+        <item>Giảm âm lượng, giảm âm lượng, nhấn phím giảm âm lượng</item>
+        <item>Nhấn giữ phím nguồn</item>
+        <item>Khóa màn hình, khóa màn hình</item>
+    </string-array>
+    <string-array name="equipment_operation_settings_title">
+        <item>Nhấn phím tăng âm lượng</item>
+        <item>Nhấn phím giảm âm lượng</item>
+        <item>Nhấn giữ phím nguồn</item>
+        <item>Khóa màn hình</item>
+    </string-array>
+    <string-array name="gesture_simulation_settings_summary">
+        <item>Vuốt lên, trượt lên trên</item>
+        <item>Vuốt xuống, trượt xuống dưới</item>
+        <item>Vuốt sang trái, trượt sang trái</item>
+        <item>Vuốt sang phải, trượt sang phải</item>
+        <item>Phóng to, cử chỉ phóng to, chụm hai ngón tay mở ra</item>
+        <item>Thu nhỏ, cử chỉ thu nhỏ, chụm hai ngón tay lại</item>
+        <item>Chạm, nhấn</item>
+        <item>Nhấn đúp, nhấn hai lần</item>
+        <item>Nhấn giữ</item>
+    </string-array>
+    <string-array name="gesture_simulation_settings_title">
+        <item>Vuốt lên</item>
+        <item>Vuốt xuống</item>
+        <item>Vuốt sang trái</item>
+        <item>Vuốt sang phải</item>
+        <item>Chụm hai ngón tay để phóng to</item>
+        <item>Chụm hai ngón tay để thu nhỏ</item>
+        <item>Chạm</item>
+        <item>Nhấn đúp</item>
+        <item>Nhấn giữ</item>
+    </string-array>
+    <string-array name="language_full_name">
+        <item>Tiếng Trung</item>
+        <item>Tiếng Anh</item>
+        <item>Tiếng Đức</item>
+        <item>Tiếng Nga</item>
+        <item>Tiếng Pháp</item>
+        <item>Tiếng Hàn</item>
+        <item>Tiếng Bồ Đào Nha</item>
+        <item>Tiếng Nhật</item>
+        <item>Tiếng Tây Ban Nha</item>
+        <item>Tiếng Ý</item>
+        <item>Tiếng Hindi</item>
+        <item>Tiếng Indonesia</item>
+    </string-array>
+    <string-array name="language_full_name_global">
+        <item>Tiếng Đức</item>
+        <item>Tiếng Anh</item>
+        <item>Tiếng Tây Ban Nha</item>
+        <item>Tiếng Pháp</item>
+        <item>Tiếng Indonesia</item>
+        <item>Tiếng Ý</item>
+        <item>Tiếng Bồ Đào Nha</item>
+        <item>Tiếng Nga</item>
+        <item>Tiếng Hindi</item>
+        <item>Tiếng Hàn</item>
+        <item>Tiếng Nhật</item>
+        <item>Tiếng Trung</item>
+    </string-array>
+    <string-array name="preference_key">
+        <item>gõ</item>
+        <item>home_alarm</item>
+        <item>baby_crying</item>
+        <item>Nước</item>
+        <item>cat_meow</item>
+        <item>sủa</item>
+        <item>còi báo động</item>
+        <item>chuông cửa</item>
+        <item>fire_alarm</item>
+        <item>hét lên</item>
+        <item>thủy tinh</item>
+        <item>còi báo</item>
+        <item>sôi</item>
+        <item>ho</item>
+    </string-array>
+    <string-array name="quit_time">
+        <item>Sau 1 phút không hoạt động</item>
+        <item>Sau 3 phút không hoạt động</item>
+        <item>Sau 5 phút không hoạt động</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="sound_key">
+        <item>Gõ cửa</item>
+        <item>Báo động khói</item>
+        <item>Em bé khóc</item>
+        <item>Nước</item>
+        <item>Con mèo</item>
+        <item>Chó</item>
+        <item>Còi báo động</item>
+        <item>Chuông cửa</item>
+        <item>Chuông báo cháy</item>
+        <item>Hét lên</item>
+        <item>Thủy tinh</item>
+        <item>Còi báo</item>
+        <item>Sôi</item>
+        <item>Ho</item>
+    </string-array>
+    <string-array name="sound_source_entries">
+        <item>Micrô</item>
+        <item>Âm thanh hệ thống</item>
+    </string-array>
+    <string-array name="text_control_settings_summary">
+        <item>&lt;Văn bản nhập bằng giọng nói&gt;</item>
+        <item>Xuống dòng</item>
+        <item>Xóa</item>
+        <item>Xóa &lt;số lượng&gt; ký tự</item>
+        <item>Xóa &lt;số lượng&gt; dòng</item>
+        <item>Di chuyển con trỏ về phía trước</item>
+        <item>Di chuyển con trỏ về phía trước &lt;số lượng&gt; vị trí</item>
+        <item>Di chuyển con trỏ về phía sau</item>
+        <item>向后移动&lt;个数&gt;光标</item>
+        <item>Di chuyển con trỏ đến cuối</item>
+        <item>Di chuyển con trỏ về đầu</item>
+        <item>Chọn</item>
+    </string-array>
+    <string-array name="text_control_settings_title">
+        <item>&lt;语音输入的文本&gt;</item>
+        <item>Xuống dòng</item>
+        <item>Xóa</item>
+        <item>删除&lt;字数&gt;个</item>
+        <item>删除&lt;行数&gt;行</item>
+        <item>Di chuyển con trỏ về phía trước</item>
+        <item>向前移动&lt;个数&gt;光标</item>
+        <item>Di chuyển con trỏ về phía sau</item>
+        <item>Di chuyển con trỏ lùi lại &lt;số lượng&gt; vị trí</item>
+        <item>Di chuyển con trỏ đến cuối</item>
+        <item>Di chuyển con trỏ về đầu</item>
+        <item>Chọn</item>
+    </string-array>
+    <string-array name="tts_vendor_entries">
+        <item>Melissa</item>
+        <item>Matt</item>
+        <item>Molly</item>
+        <item>Mia</item>
+    </string-array>
+</resources>

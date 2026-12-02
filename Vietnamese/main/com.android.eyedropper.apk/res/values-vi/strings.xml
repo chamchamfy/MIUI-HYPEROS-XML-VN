@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bút lấy màu</string>
+    <string name="color_picker_apply_button_text">Xác nhận</string>
+    <string name="color_picker_cancel_button_text">Hủy</string>
+    <string name="color_picker_description">Bộ chọn màu</string>
+    <string name="color_picker_move_down_button_text">Di chuyển xuống một pixel</string>
+    <string name="color_picker_move_left_button_text">Di chuyển sang trái một pixel</string>
+    <string name="color_picker_move_right_button_text">Di chuyển sang phải một pixel</string>
+    <string name="color_picker_move_up_button_text">Di chuyển lên một pixel</string>
+    <string name="color_picker_selected_color_description">Màu %1$s</string>
+    <string name="in_progress">Đang thực hiện</string>
+    <string name="indeterminate">Đã đánh dấu một phần</string>
+    <string name="not_selected">Chưa chọn</string>
+    <string name="selected">Đã chọn</string>
+    <string name="state_empty">Trống</string>
+    <string name="state_off">Tắt</string>
+    <string name="state_on">Bật</string>
+    <string name="switch_role">Chuyển đổi</string>
+    <string name="tab">Thẻ</string>
+    <string name="template_percent">%1$d phần trăm.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="action_bar_label">Đăng nhập vào mạng di động</string>
+	<string name="app_name">Thông báo của nhà mạng</string>
+	<string name="mobile_data_status_notification_channel_name">Trạng thái dữ liệu di động</string>
+	<string name="no_data_notification_detail">Vui lòng liên hệ với nhà cung cấp dịch vụ của bạn (%s)</string>
+	<string name="no_data_notification_id">Dữ liệu di động của bạn bị vô hiệu hóa</string>
+	<string name="no_mobile_data_connection">Thêm dữ liệu hoặc gói chuyển vùng qua %s</string>
+	<string name="no_mobile_data_connection_title">Không có kết nối dữ liệu di động</string>
+	<string name="performance_boost_notification_button_manage">quản lý</string>
+	<string name="performance_boost_notification_button_not_now">Nói về nó sau</string>
+	<string name="performance_boost_notification_channel">Kế hoạch cải thiện hiệu suất</string>
+	<string name="performance_boost_notification_detail">Truy cập trang web của %s để xem các tùy chọn trải nghiệm ứng dụng của bạn</string>
+	<string name="performance_boost_notification_title">Tùy chọn 5G từ nhà cung cấp dịch vụ của bạn</string>
+	<string name="portal_notification_detail">Nhấp để truy cập trang web %s</string>
+	<string name="portal_notification_id">Đã sử dụng hết dữ liệu di động</string>
+	<string name="slice_purchase_app_label">Mua một kế hoạch nâng cao hiệu suất.</string>
+	<string name="ssl_error_continue">Vẫn tiếp tục qua trình duyệt</string>
+	<string name="ssl_error_example">Ví dụ: trang đăng nhập có thể không thuộc về tổ chức được hiển thị trên trang.</string>
+	<string name="ssl_error_warning">Có vấn đề về bảo mật với mạng mà bạn đang cố gắng tham gia.</string>
+</resources>

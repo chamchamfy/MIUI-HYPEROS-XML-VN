@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="call_notification_answer_action">Trả lời</string>
+    <string name="call_notification_answer_video_action">Cuộc gọi video</string>
+    <string name="call_notification_decline_action">Từ chối</string>
+    <string name="call_notification_hang_up_action">Cúp máy</string>
+    <string name="call_notification_incoming_text">Cuộc gọi đến</string>
+    <string name="call_notification_ongoing_text">Cuộc gọi đi</string>
+    <string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

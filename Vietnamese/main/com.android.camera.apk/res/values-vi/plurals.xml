@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Tức thì</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="other">trong %d phút</item>
+        <item quantity="one">trong 1 phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="other">%d phút trước</item>
+        <item quantity="one">1 phút trước</item>
+    </plurals>
+    <plurals name="accessibility_focus_face_detect">
+        <item quantity="other">Đã lấy nét. %d khuôn mặt đã nhận diện</item>
+        <item quantity="one">Đã lấy nét. %d khuôn mặt đã nhận diện</item>
+    </plurals>
+    <plurals name="accessibility_timer_burst_count">
+        <item quantity="other">%d ảnh trong một lần chụp liên tiếp</item>
+        <item quantity="one">%d ảnh trong một lần chụp liên tiếp</item>
+    </plurals>
+    <plurals name="accessibility_timer_burst_interval">
+        <item quantity="other">Đếm ngược: %d giây</item>
+        <item quantity="one">Đếm ngược: %d giây</item>
+    </plurals>
+    <plurals name="accessibility_vv_duartion">
+        <item quantity="other">Thời lượng: %d giây</item>
+        <item quantity="one">Thời lượng: %d giây</item>
+    </plurals>
+    <plurals name="clone_guide_tip2">
+        <item quantity="other">Bạn có thể tạo đến %d bản sao một lúc.</item>
+        <item quantity="one">Bạn có thể tạo đến %d bản sao một lúc.</item>
+    </plurals>
+    <plurals name="etk">
+        <item quantity="other">Đã lấy nét. Phát hiện %d khuôn mặt</item>
+    </plurals>
+    <plurals name="etl">
+        <item quantity="other">%d ảnh trong một lần chụp liên tiếp</item>
+    </plurals>
+    <plurals name="etm">
+        <item quantity="other">Khoảng thời gian: %d giây</item>
+    </plurals>
+    <plurals name="etn">
+        <item quantity="other">Thời lượng: %d phút</item>
+    </plurals>
+    <plurals name="eto">
+        <item quantity="other">Tốc độ: %dX</item>
+    </plurals>
+    <plurals name="etp">
+        <item quantity="other">Thời lượng: %d giây</item>
+    </plurals>
+    <plurals name="etq">
+        <item quantity="other">Đã nhập %d ký tự.</item>
+    </plurals>
+    <plurals name="etr">
+        <item quantity="other">Nhập tối đa %d ký tự.</item>
+    </plurals>
+    <plurals name="ets">
+        <item quantity="other">Bạn có thể kết nối tối đa %d camera với cùng một mạng</item>
+    </plurals>
+    <plurals name="ett">
+        <item quantity="other">Bạn có thể kết nối tối đa %d màn hình với cùng một mạng</item>
+    </plurals>
+    <plurals name="etu">
+        <item quantity="other">Bạn có thể tạo tối đa %d phân thân tại một thời điểm.</item>
+    </plurals>
+    <plurals name="etv">
+        <item quantity="other"><Data>Không thể kết nối camera.&lt;br&gt;Ứng dụng này sẽ đóng sau &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d giây&lt;/b&gt;&lt;/font&gt;. Sau đó, chờ một hoặc hai phút và thử lại</Data>.</item>
+    </plurals>
+    <plurals name="etw">
+        <item quantity="other"><Data>Thiết bị này hiện quá nóng.&lt;br&gt;Ứng dụng sẽ đóng sau &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d giây&lt;/b&gt;&lt;/font&gt;. Tiến trình hiện tại đã được lưu tự động</Data>.</item>
+    </plurals>
+    <plurals name="etx">
+        <item quantity="other"><Data>Phiên bản Camera mà bạn đang sử dụng không tương thích với mẫu thiết bị của bạn&lt;br&gt;Ứng dụng sẽ đóng sau &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d giây&lt;/b&gt;&lt;/font&gt;. Gỡ cài đặt cập nhật Camera và thử lại</Data>.</item>
+    </plurals>
+    <plurals name="ety">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="etz">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="eu0">
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="eu1">
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <plurals name="eu2">
+        <item quantity="other">Đã bật hẹn giờ (%1$d giây). Ảnh sẽ được chuyển đến thiết bị này.</item>
+    </plurals>
+    <plurals name="eu3">
+        <item quantity="other">Xóa %1$d thư nháp?</item>
+    </plurals>
+    <plurals name="eu4">
+        <item quantity="other">Thêm đến %d đặt trước</item>
+    </plurals>
+    <plurals name="eu5">
+        <item quantity="other">Xóa %d cài đặt sẵn ngay?</item>
+    </plurals>
+    <plurals name="eu6">
+        <item quantity="other">Xóa %d cài đặt sẵn</item>
+    </plurals>
+    <plurals name="eu7">
+        <item quantity="other">Đã nhập %d cài đặt sẵn</item>
+    </plurals>
+    <plurals name="eu8">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="eu9">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="eu_">
+        <item quantity="other">%1$s phút</item>
+    </plurals>
+    <plurals name="eua">
+        <item quantity="other">Quay %d giây</item>
+    </plurals>
+    <plurals name="eub">
+        <item quantity="other">Bạn có thể quay video đóng băng thời gian với tối đa %d đối tượng.</item>
+    </plurals>
+    <plurals name="euc">
+        <item quantity="other">%1$s ảnh</item>
+    </plurals>
+    <plurals name="exit_camera_hint">
+        <item quantity="other">&lt;Data&gt;Không thể kết nối với máy ảnh.&lt;br>Ứng dụng này sẽ bị đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Sau đó, đợi một hoặc hai phút và thử lại.&lt;/Data&gt;</item>
+        <item quantity="one">&lt;Data&gt;Không thể kết nối với máy ảnh.&lt;br>Ứng dụng này sẽ bị đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Sau đó, đợi một hoặc hai phút và thử lại.&lt;/Data&gt;</item>
+    </plurals>
+    <plurals name="exit_thermal_hint">
+        <item quantity="other">&lt;Data&gt;Thiết bị quá nóng.&lt;br>Ứng dụng sẽ đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Tiến trình hiện tại đã được lưu tự động.&lt;/Data&gt;</item>
+        <item quantity="one">&lt;Data&gt;Thiết bị quá nóng.&lt;br>Ứng dụng sẽ đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Tiến trình hiện tại đã được lưu tự động.&lt;/Data&gt;</item>
+    </plurals>
+    <plurals name="exit_version_hint">
+        <item quantity="other">&lt;Data&gt;Phiên bản Máy ảnh bạn đang sử dụng không tương thích với thiết bị của bạn.&lt;br>Ứng dụng này sẽ bị đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Gỡ cài đặt bản cập nhật Máy ảnh và thử lại.&lt;/Data&gt;</item>
+        <item quantity="one">&lt;Data&gt;Phiên bản Máy ảnh bạn đang sử dụng không tương thích với thiết bị của bạn.&lt;br>Ứng dụng này sẽ bị đóng sau &lt;font color=#FFCE16>&lt;b>%1$d giây&lt;/b>&lt;/font>. Gỡ cài đặt bản cập nhật Máy ảnh và thử lại.&lt;/Data&gt;</item>
+    </plurals>
+    <plurals name="fastmotion_pro_min_unit">
+        <item quantity="other">%1$d phút</item>
+        <item quantity="one">%1$d phút</item>
+    </plurals>
+    <plurals name="fastmotion_pro_sec_unit">
+        <item quantity="other">%1$d giây</item>
+        <item quantity="one">%1$d giây</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ trước</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nữa giờ trước</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Tức thì</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">trong %d phút</item>
+        <item quantity="one">trong 1 phút</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="live_workspace_delete_dialog_title">
+        <item quantity="other">Xóa %1$d bản nháp?</item>
+        <item quantity="one">Xóa %1$d bản nháp?</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="other">%d mục đã chọn</item>
+        <item quantity="one">%d mục đã chọn</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d phút trước</item>
+        <item quantity="one">1 phút trước</item>
+    </plurals>
+    <plurals name="pad_ccc_temperature_warning_msg">
+        <item quantity="other">Thiết bị của bạn quá nóng. Máy ảnh sẽ đóng sau %d giây. Ảnh hoặc video của bạn sẽ được lưu tự động.</item>
+        <item quantity="one">Thiết bị của bạn quá nóng. Máy ảnh sẽ đóng sau %d giây. Ảnh hoặc video của bạn sẽ được lưu tự động.</item>
+    </plurals>
+    <plurals name="pref_camera_fastmotion_duration_unit">
+        <item quantity="other">%1$s phút</item>
+        <item quantity="one">%1$s phút</item>
+    </plurals>
+    <plurals name="pref_live_duration_prompt">
+        <item quantity="other">Ghi hình %d giây</item>
+        <item quantity="one">Ghi hình %d giây</item>
+    </plurals>
+    <plurals name="timefreeze_guide_tip1">
+        <item quantity="other">Bạn có thể quay video cố định thời gian với tối đa %d đối tượng.</item>
+        <item quantity="one">Bạn có thể quay video cố định thời gian với %d đối tượng.</item>
+    </plurals>
+    <plurals name="timer_burst_setting_total_count">
+        <item quantity="other">%1$s ảnh</item>
+        <item quantity="one">%1$s ảnh</item>
+    </plurals>
+    <plurals name="toast_burst_snap_finished_summary">
+        <item quantity="other">Đã chụp liên tục, %1$s ảnh được chụp</item>
+        <item quantity="one">Đã chụp liên tục, %1$s ảnh được chụp</item>
+    </plurals>
+</resources>

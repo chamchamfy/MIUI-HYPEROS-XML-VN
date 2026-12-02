@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Bạn có thể thêm tối đa %d thư mục</item>
+        <item quantity="other">Bạn có thể thêm tối đa %d thư mục</item>
+    </plurals>
+    <plurals name="backup_message_wechat_video">
+        <item quantity="other">%1$d video hội thoại WeChat sắp hết hạn. Sao lưu chúng đến bộ nhớ trong thiết bị?</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="other">Đã check in %1$s ngày liên tục, hãy tiếp tục phấn đấu!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="other">Đã check in %1$s ngày liên tục</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="other">Bạn nhận được &lt;font color=#faea47&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; điểm</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">"Xóa %1$d mục đã chọn khỏi tất cả các thiết bị, đám mây và Xiaomi SmartStorage? Bạn có thể khôi phục các mục vừa xóa trong Xiaomi Cloud và ứng dụng Xiaomi SmartStorage."</item>
+        <item quantity="other">"Xóa %1$d mục đã chọn khỏi tất cả các thiết bị, đám mây và Xiaomi SmartStorage? Bạn có thể khôi phục các mục vừa xóa trong Xiaomi Cloud và ứng dụng Xiaomi SmartStorage."</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Xóa %1$d tệp khỏi tất cả thiết bị và đám mây của bạn? Các tệp Mi Drive có thể được khôi phục từ mục vừa xóa.</item>
+        <item quantity="other">Xóa %1$d tệp khỏi tất cả thiết bị và đám mây của bạn? Các tệp Mi Drive có thể được khôi phục từ mục vừa xóa.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Xóa %1$d tệp?</item>
+        <item quantity="other">Xóa %1$d tệp?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Xóa %1$d tệp</item>
+        <item quantity="other">Xóa %1$d tệp</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Xóa %1$d thư mục?</item>
+        <item quantity="other">Xóa %1$d thư mục?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" và %1$d thư mục?"</item>
+        <item quantity="other">và %1$d thư mục?</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Xóa %1$d mục đã chọn khỏi tất cả các thiết bị và Xiaomi SmartStorage? Bạn có thể khôi phục các mục vừa xóa trong ứng dụng Xiaomi SmartStorage.</item>
+        <item quantity="other">Xóa %1$d mục đã chọn khỏi tất cả các thiết bị và Xiaomi SmartStorage? Bạn có thể khôi phục các mục vừa xóa trong ứng dụng Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Xóa vĩnh viễn %2$d tệp từ %1$s ngay bây giờ?</item>
+        <item quantity="other">Xóa vĩnh viễn %2$d tệp từ %1$s ngay bây giờ?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d mục</item>
+        <item quantity="other">%1$d mục</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Không thể chuyển %s mục</item>
+        <item quantity="other">Không thể chuyển %s mục</item>
+    </plurals>
+    <plurals name="file_notify_title">
+        <item quantity="other">Đã nhận %1$d tập tin từ %2$s</item>
+    </plurals>
+    <plurals name="file_notify_title_wechat_sticker">
+        <item quantity="other">%1$d biểu tượng WeChat mới hôm nay</item>
+    </plurals>
+    <plurals name="file_notify_title_wechat_video">
+        <item quantity="other">Đã nhận %1$d tập tin từ WeChat</item>
+    </plurals>
+    <plurals name="file_notify_title_wechat_video_auto_backup">
+        <item quantity="other">Đã sao lưu %1$d video WeChat.</item>
+    </plurals>
+    <plurals name="file_notify_title_wechat_video_expire">
+        <item quantity="other">%1$d video WeChat sắp hết hạn</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d tệp bao gồm %1$s</item>
+        <item quantity="other">%2$d tệp bao gồm %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Đã chuyển %s mục</item>
+        <item quantity="other">Đã chuyển %s mục</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">&lt;font color=#fc7050&gt;%d&lt;/font&gt; người theo dõi</item>
+        <item quantity="other">&lt;font color=#fc7050&gt;%d&lt;/font&gt; người theo dõi</item>
+    </plurals>
+    <plurals name="follower_num">
+        <item quantity="other">người theo dõi</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Tìm thấy %1$d tệp mới</item>
+        <item quantity="other">Tìm thấy %1$d tệp mới</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s gem</item>
+        <item quantity="other">%1$s gem</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="other">%1$d giờ trước</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">trong %d phút</item>
+    </plurals>
+    <plurals name="items_file">
+        <item quantity="other">(%1$d mục)</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one">(%1$d mục)</item>
+        <item quantity="other">(%1$d mục)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Ngay bây giờ</item>
+    </plurals>
+    <plurals name="mins">
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d phút trước</item>
+        <item quantity="other">%1$d phút trước</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Thu thập thêm &lt;font color=#fc7050&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; viên ngọc để tham gia quay số may mắn.</item>
+        <item quantity="other">Thu thập thêm &lt;font color=#fc7050&gt;&lt;b&gt;%d&lt;/b&gt;&lt;/font&gt; viên ngọc để tham gia quay số may mắn.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">"Không thể đồng bộ tệp %1$s"</item>
+        <item quantity="other">"Không thể đồng bộ các tệp %1$s"</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Đã đồng bộ tệp %1$s | "</item>
+        <item quantity="other">"Đã đồng bộ các tệp %1$s | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Đang chờ kết nối mạng. Còn %1$s tệp.</item>
+        <item quantity="other">Đang chờ kết nối mạng. Còn %1$s tệp.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="number_of_comment">
+        <item quantity="other">%1$s bình luận</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s bình luận</item>
+        <item quantity="other">%1$s bình luận</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050&gt;%1$d&lt;/font&gt; ngày"</item>
+        <item quantity="other">" • &lt;font color=#fc7050&gt;%1$d&lt;/font&gt; ngày"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Bạn đã có &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; người theo dõi!"</item>
+        <item quantity="other">" • Bạn đã có &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; người theo dõi!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Bạn đã tải lên &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; video. "</item>
+        <item quantity="other">" • Bạn đã tải lên &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; video. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Bạn đã làm &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; người vui vẻ!</item>
+        <item quantity="other">Bạn đã làm &lt;font color=#fc7050&gt;%1$s&lt;/font&gt; người vui vẻ!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">"Không thể chọn nhiều hơn %1$s mục"</item>
+        <item quantity="other">"Không thể chọn nhiều hơn %1$s mục"</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Xem trước (%1$s/%2$s)</item>
+        <item quantity="other">Xem trước (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Rút tiền (%d)</item>
+        <item quantity="other">Rút tiền (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Tìm thấy %1$s video mới</item>
+        <item quantity="other">Tìm thấy %1$s video mới</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Kết quả (%1$d trang)</item>
+        <item quantity="other">Kết quả (%1$d trang)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Tệp liên quan đến ứng dụng %1$s (%2$d mục)</item>
+        <item quantity="other">Tệp liên quan đến ứng dụng %1$s (%2$d mục)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Tệp chứa \"%1$s\" (%2$d mục)</item>
+        <item quantity="other">Tệp chứa \"%1$s\" (%2$d mục)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Tệp liên quan đến thẻ %1$s (%2$d mục)</item>
+        <item quantity="other">Tệp liên quan đến thẻ %1$s (%2$d mục)</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Không thể gửi. Đã chọn quá %d mục.</item>
+        <item quantity="other">Không thể gửi. Đã chọn quá %d mục.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">Chủ đề %1$s</item>
+        <item quantity="other">Chủ đề %1$s</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s người</item>
+        <item quantity="other">%1$s người</item>
+    </plurals>
+    <plurals name="ui_bar_txt_download_progress">
+        <item quantity="other">%1$d tập tin còn lại cần tải xuống</item>
+    </plurals>
+    <plurals name="ui_bar_txt_transport_progress">
+        <item quantity="other">Còn lại %1$d tập tin cần chuyển</item>
+    </plurals>
+    <plurals name="ui_bar_txt_upload_progress">
+        <item quantity="other">%1$d tập tin còn lại cần tải lên</item>
+    </plurals>
+    <plurals name="user_follow_me_items">
+        <item quantity="other">người theo dõi</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Bạn có thể nhập %d ký tự</item>
+        <item quantity="other">Bạn có thể nhập %d ký tự</item>
+    </plurals>
+    <plurals name="user_upload_items">
+        <item quantity="other">video</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one">Tải xuống</item>
+        <item quantity="other">Đã tải xuống</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050&gt;%d&lt;/font&gt; video</item>
+        <item quantity="other">&lt;font color=#fc7050&gt;%d&lt;/font&gt; video</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one">%1$d mục</item>
+        <item quantity="other">%1$d mục</item>
+    </plurals>
+    <plurals name="video_like_num">
+        <item quantity="other">%1$s thích</item>
+    </plurals>
+    <plurals name="video_num">
+        <item quantity="other">%1$s video</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s lượt xem</item>
+        <item quantity="other">%1$s lượt xem</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Thu hút thêm %1$d người theo dõi để nâng cấp trạng thái của bạn</item>
+        <item quantity="other">Thu hút thêm %1$d người theo dõi để nâng cấp trạng thái của bạn</item>
+    </plurals>
+</resources>

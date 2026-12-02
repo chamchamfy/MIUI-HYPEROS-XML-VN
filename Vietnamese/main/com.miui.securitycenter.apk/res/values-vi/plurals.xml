@@ -1,0 +1,1526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sau %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Sau 30 phút</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Sau %d phút</item>
+        <item quantity="other">Sau %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="add_game_notification_title">
+        <item quantity="other">Đã thêm %d trò chơi</item>
+        <item quantity="one">Đã thêm %d trò chơi</item>
+    </plurals>
+    <plurals name="added_apps_count">
+        <item quantity="one">Đã thêm %d ứng dụng</item>
+        <item quantity="other">Đã thêm %d ứng dụng</item>
+    </plurals>
+    <plurals name="app_behavior_dashboard_title_desc">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="app_behavior_dashboard_total_usage_item">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="app_behavior_desc_allow">
+        <item quantity="other">Được phép %3$d lần trong khoảng thời gian từ %1$s đến %2$s</item>
+        <item quantity="one">Được phép %3$d lần trong khoảng thời gian từ %1$s đến %2$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_allow_minute">
+        <item quantity="other">Được phép %2$d lần tại %1$s</item>
+        <item quantity="one">Được phép %2$d lần tại %1$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_deny">
+        <item quantity="other">Bị giới hạn %3$d lần trong khoảng thời gian từ %1$s đến %2$s</item>
+        <item quantity="one">Đã giới hạn %3$d lần trong khoảng thời gian từ %1$s đến %2$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_deny_minute">
+        <item quantity="other">Đã từ chối %2$d lần vào lúc %1$s</item>
+        <item quantity="one">Đã từ chối %2$d lần vào lúc %1$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_duration_usage">
+        <item quantity="one">Cho phép %3$d lần giữa %1$s và %2$s</item>
+        <item quantity="other">Cho phép %3$d lần giữa %1$s và %2$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_duration_usage_time">
+        <item quantity="one">Đã sử dụng trong %1$d phút</item>
+        <item quantity="other">Đã sử dụng trong %1$d phút</item>
+    </plurals>
+    <plurals name="app_behavior_desc_duration_usage_time_end">
+        <item quantity="one">Đã sử dụng trong %1$d phút cho đến %2$s</item>
+        <item quantity="other">Đã sử dụng trong %1$d phút cho đến %2$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_virtual">
+        <item quantity="other">Đã trả về %3$d tin nhắn trống giữa %1$s và %2$s</item>
+        <item quantity="one">Đã trả về %3$d tin nhắn trống giữa %1$s và %2$s</item>
+    </plurals>
+    <plurals name="app_behavior_desc_virtual_minute">
+        <item quantity="other">Đã trả về %2$d tin nhắn trống tại %1$s</item>
+        <item quantity="one">Đã trả về %2$d tin nhắn trống tại %1$s</item>
+    </plurals>
+    <plurals name="app_behavior_notification_audio_more">
+        <item quantity="other">%1$s và %2$d ứng dụng khác đang ghi âm thanh</item>
+        <item quantity="one">%1$s và %2$d ứng dụng khác đang ghi âm thanh</item>
+    </plurals>
+    <plurals name="app_behavior_notification_camera_more">
+        <item quantity="other">%1$s và %2$d ứng dụng khác đang chụp ảnh</item>
+        <item quantity="one">%1$s và %2$d ứng dụng khác đang chụp ảnh</item>
+    </plurals>
+    <plurals name="app_behavior_notification_location_more">
+        <item quantity="other">%1$s và %2$d ứng dụng khác đang truy cập vị trí của bạn</item>
+        <item quantity="one">%1$s và %2$d ứng dụng khác đang truy cập vị trí của bạn</item>
+    </plurals>
+    <plurals name="app_behavior_privacy_manager_off">
+        <item quantity="other">Bạn sẽ không được thông báo về các hành động nhạy cảm do ứng dụng %1$d thực hiện</item>
+        <item quantity="one">Bạn sẽ không được thông báo về các hành động nhạy cảm do ứng dụng %1$d thực hiện</item>
+    </plurals>
+    <plurals name="app_behavior_privacy_manager_on">
+        <item quantity="other">Bạn sẽ được thông báo về các hành động nhạy cảm do ứng dụng %1$d thực hiện</item>
+        <item quantity="one">Bạn sẽ được thông báo về các hành động nhạy cảm do ứng dụng %1$d thực hiện</item>
+    </plurals>
+    <plurals name="app_behavior_record_close_content_text">
+        <item quantity="one">"Bản ghi hành vi ứng dụng sẽ được lưu trên thiết bị này trong %d ngày. Tắt tính năng này sẽ xóa tất cả bản ghi hành vi ứng dụng và không được khuyến nghị."</item>
+        <item quantity="other">"Bản ghi hành vi ứng dụng sẽ được lưu trên thiết bị này trong %d ngày. Tắt tính năng này sẽ xóa tất cả bản ghi hành vi ứng dụng và không được khuyến nghị."</item>
+    </plurals>
+    <plurals name="app_behavior_wakepath_multiple">
+        <item quantity="other">%1$1s đã khởi chạy %2$d ứng dụng</item>
+        <item quantity="one">%1$1s đã khởi chạy %2$d ứng dụng</item>
+    </plurals>
+    <plurals name="app_behavior_wakepath_multiple_single">
+        <item quantity="other">Ứng dụng này đã khởi chạy %1$d ứng dụng khác</item>
+        <item quantity="one">Ứng dụng này đã khởi chạy %1$d ứng dụng khác</item>
+    </plurals>
+    <plurals name="app_manager_permission_summary_accept">
+        <item quantity="one">Đã cho phép %d quyền</item>
+        <item quantity="other">Đã cho phép %d quyền</item>
+    </plurals>
+    <plurals name="app_manager_permission_summary_ask">
+        <item quantity="one">Yêu cầu %d quyền</item>
+        <item quantity="other">Yêu cầu %d quyền</item>
+    </plurals>
+    <plurals name="app_manager_start_count">
+        <item quantity="one">%d lần</item>
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="app_manager_uninstall_notify_summary">
+        <item quantity="one">Gỡ cài đặt %d ứng dụng</item>
+        <item quantity="other">Gỡ cài đặt %d ứng dụng</item>
+    </plurals>
+    <plurals name="app_manager_updater_notify_title">
+        <item quantity="other">Cập nhật khả dụng cho %d ứng dụng</item>
+    </plurals>
+    <plurals name="app_manager_updater_title">
+        <item quantity="one">Cập nhật %d ứng dụng</item>
+        <item quantity="other">Cập nhật %d ứng dụng</item>
+    </plurals>
+    <plurals name="app_usage_day">
+        <item quantity="one">Đã dùng cách đây %d ngày</item>
+        <item quantity="other">Đã dùng cách đây %d ngày</item>
+    </plurals>
+    <plurals name="app_usage_month">
+        <item quantity="one">Đã dùng cách đây %d tháng</item>
+        <item quantity="other">Đã dùng cách đây %d tháng</item>
+    </plurals>
+    <plurals name="app_usage_year">
+        <item quantity="one">Đã dùng cách đây %d năm</item>
+        <item quantity="other">Đã dùng cách đây %d năm</item>
+    </plurals>
+    <plurals name="applock_app_suggest_lock">
+        <item quantity="one">Bạn có thể sử dụng Khóa ứng dụng với %1$s ứng dụng</item>
+        <item quantity="other">Bạn có thể sử dụng Khóa ứng dụng với %1$s ứng dụng</item>
+    </plurals>
+    <plurals name="applock_guide_app_count_tips">
+        <item quantity="one">Bạn có thể bảo vệ ít nhất %s ứng dụng</item>
+        <item quantity="other">Bạn có thể bảo vệ ít nhất %s ứng dụng</item>
+    </plurals>
+    <plurals name="applock_one_key_lock">
+        <item quantity="one">%s ứng dụng sẽ được bảo vệ bằng Khóa ứng dụng</item>
+        <item quantity="other">%s ứng dụng sẽ được bảo vệ bằng Khóa ứng dụng</item>
+    </plurals>
+    <plurals name="behavior_widget_app_text">
+        <item quantity="one">%2$d ứng dụng bao gồm %1$s</item>
+        <item quantity="other">%2$d ứng dụng bao gồm %1$s</item>
+    </plurals>
+    <plurals name="behavior_widget_perm_counts">
+        <item quantity="one">%d lần</item>
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="bg_network_allow_count">
+        <item quantity="one">%d ứng dụng có thể kết nối mạng ở chế độ nền</item>
+        <item quantity="other">%d ứng dụng có thể kết nối mạng ở chế độ nền</item>
+    </plurals>
+    <plurals name="bg_network_restrict_count">
+        <item quantity="one">"%d ứng dụng không thể kết nối mạng ở chế độ nền"</item>
+        <item quantity="other">"%d ứng dụng không thể kết nối mạng ở chế độ nền"</item>
+    </plurals>
+    <plurals name="biometric_too_many_failed_confirmation_attempts_footer">
+        <item quantity="one">Thử lại sau %d giây</item>
+        <item quantity="other">Thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="cache_check_content">
+        <item quantity="one">Đang bảo vệ %d ứng dụng</item>
+        <item quantity="other">Đang bảo vệ %d ứng dụng</item>
+    </plurals>
+    <plurals name="card_uninstall_title">
+        <item quantity="one"><Data>Bạn có thể gỡ cài đặt &lt;font color=#F22424&gt;%d&lt;/font&gt; ứng dụng</Data></item>
+        <item quantity="other"><Data>Bạn có thể gỡ cài đặt &lt;font color=#F22424&gt;%d&lt;/font&gt; ứng dụng</Data></item>
+    </plurals>
+    <plurals name="daily_sim_over_limit_dialog_message">
+        <item quantity="one">"Bạn đã sử dụng hết hạn mức dữ liệu hàng ngày %s.\n\nNếu bạn bật lại dữ liệu di động, nhà mạng có thể tính phí cho dữ liệu bổ sung."</item>
+        <item quantity="other">"Bạn đã sử dụng hết các hạn mức dữ liệu hàng ngày %s.\n\nNếu bạn bật lại dữ liệu di động, nhà mạng có thể tính phí cho dữ liệu bổ sung."</item>
+    </plurals>
+    <plurals name="daily_sim_over_limit_notify_title">
+        <item quantity="one">"Bạn đã sử dụng hết hạn mức dữ liệu hàng ngày %s."</item>
+        <item quantity="other">"Bạn đã sử dụng hết các hạn mức dữ liệu hàng ngày %s."</item>
+    </plurals>
+    <plurals name="deep_clean_auto_memory_clean">
+        <item quantity="one">Sau %1$d phút</item>
+        <item quantity="other">Sau %1$d phút</item>
+    </plurals>
+    <plurals name="ew_alert_second_after">
+        <item quantity="one">Sau %d giây</item>
+        <item quantity="other">Sau %d giây</item>
+    </plurals>
+    <plurals name="ew_concern_date">
+        <item quantity="one">%d ngày trước</item>
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="exit_dialog_scan_message_new">
+        <item quantity="one">"Điểm hiệu năng của thiết bị của bạn thấp hơn %d điểm. Tối ưu ngay?"</item>
+        <item quantity="other">"Điểm hiệu năng của thiết bị của bạn thấp hơn %d điểm. Tối ưu ngay?"</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="extreme_mode_runtime_hour">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="extreme_mode_runtime_minute">
+        <item quantity="one">%s phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="fast_open_list_not_open_title">
+        <item quantity="one">"Chế độ mở nhanh không thể ngắt ứng dụng %s"</item>
+        <item quantity="other">"Chế độ mở nhanh không thể ngắt các ứng dụng %s"</item>
+    </plurals>
+    <plurals name="fast_open_list_open_title">
+        <item quantity="one">Chế độ mở nhanh có thể ngắt ứng dụng %s</item>
+        <item quantity="other">Chế độ mở nhanh có thể ngắt các ứng dụng %s</item>
+    </plurals>
+    <plurals name="find_applications">
+        <item quantity="one">Tìm kiếm trong %d ứng dụng</item>
+        <item quantity="other">Tìm kiếm trong %d ứng dụng</item>
+    </plurals>
+    <plurals name="find_leak_risk">
+        <item quantity="one">%d rủi ro liên quan đến quyền riêng tư</item>
+        <item quantity="other">%d rủi ro liên quan đến quyền riêng tư</item>
+    </plurals>
+    <plurals name="first_aid_card_float_window_summary">
+        <item quantity="other">%d ứng dụng có thể hiển thị sai. Giới hạn thông báo nổi.</item>
+    </plurals>
+    <plurals name="first_aid_result_summary_exception">
+        <item quantity="one">%1$d vấn đề cần tối ưu</item>
+        <item quantity="other">%1$d vấn đề cần tối ưu</item>
+    </plurals>
+    <plurals name="found_apps_title">
+        <item quantity="one">Tìm thấy %d ứng dụng</item>
+        <item quantity="other">Tìm thấy %d ứng dụng</item>
+    </plurals>
+    <plurals name="function_shield_num">
+        <item quantity="one">%d tính năng</item>
+        <item quantity="other">%d tính năng</item>
+    </plurals>
+    <plurals name="fw_blocked_count_call">
+        <item quantity="one">%1$d cuộc gọi từ %2$s</item>
+        <item quantity="other">%1$d cuộc gọi từ %2$s và người khác</item>
+    </plurals>
+    <plurals name="fw_blocked_count_call_one">
+        <item quantity="one">%1$d cuộc gọi từ %2$s</item>
+        <item quantity="other">%1$d cuộc gọi từ %2$s và người khác</item>
+    </plurals>
+    <plurals name="fw_blocked_count_sms">
+        <item quantity="one">%d tin nhắn</item>
+        <item quantity="other">%d tin nhắn</item>
+    </plurals>
+    <plurals name="game_booster_incoming_call_duration_p1">
+        <item quantity="one">%1$s:</item>
+        <item quantity="other">%1$s:</item>
+    </plurals>
+    <plurals name="game_booster_incoming_call_duration_p2">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="gamebooster_push_expiring_soon_link_message">
+        <item quantity="one">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày.</item>
+        <item quantity="other">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày.</item>
+    </plurals>
+    <plurals name="gamebooster_push_expiring_soon_message">
+        <item quantity="one">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày. Gia hạn ngay để tận hưởng trải nghiệm chơi game liền mạch.</item>
+        <item quantity="other">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày. Gia hạn ngay để tận hưởng trải nghiệm chơi game liền mạch.</item>
+    </plurals>
+    <plurals name="gamebox_time_elapsed_time_minute_talkback">
+        <item quantity="one">%1$d phút</item>
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="gamebox_time_elapsed_time_second_talkback">
+        <item quantity="one">%1$d giây</item>
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <plurals name="gb_ad_people_play">
+        <item quantity="one">%1$d người đang chơi</item>
+        <item quantity="other">%1$d người đang chơi</item>
+    </plurals>
+    <plurals name="gb_ad_ten_thousand_people_play">
+        <item quantity="one">%1$d người đang chơi</item>
+        <item quantity="other">%1$d người đang chơi</item>
+    </plurals>
+    <plurals name="gb_dialog_game_uninstall_multi_tips_title">
+        <item quantity="one">Gỡ cài đặt %2$d trò chơi (bao gồm %1$s)</item>
+        <item quantity="other">Gỡ cài đặt %2$d trò chơi (bao gồm %1$s)</item>
+    </plurals>
+    <plurals name="gb_dialog_record_way_ai_desc">
+        <item quantity="one">Tự động ghi lại các khoảnh khắc quan trọng và tạo video với những điểm nhấn của phiên chơi. Bạn có thể chọn lưu vĩnh viễn sau mỗi phiên chơi. Video chưa được lưu sẽ bị xóa tự động sau %1$d ngày.</item>
+        <item quantity="other">Tự động ghi lại các khoảnh khắc quan trọng và tạo video với những điểm nhấn của phiên chơi. Bạn có thể chọn lưu vĩnh viễn sau mỗi phiên chơi. Video chưa được lưu sẽ bị xóa tự động sau %1$d ngày.</item>
+    </plurals>
+    <plurals name="gb_game_video_ai_record_finish_tips">
+        <item quantity="one">Đã lưu %d bản ghi AI vào Game Turbo</item>
+        <item quantity="other">Đã lưu %d bản ghi AI vào Game Turbo</item>
+    </plurals>
+    <plurals name="gb_record_time_title">
+        <item quantity="one">%d giây</item>
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="gb_signed_days_sum">
+        <item quantity="one">Đã điểm danh %d lần</item>
+        <item quantity="other">Đã điểm danh %d ngày liên tiếp</item>
+    </plurals>
+    <plurals name="gb_smart_battery_hrs">
+        <item quantity="one">%d giờ</item>
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="gb_smart_battery_min">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="gb_toolbox_guide_known">
+        <item quantity="one">Đã hiểu (%ds)</item>
+        <item quantity="other">Đã hiểu (%ds)</item>
+    </plurals>
+    <plurals name="gb_vision_enhance_desc_detail">
+        <item quantity="one">"Lưu ý:\n·Hiệu ứng hình ảnh nâng cao sẽ không khả dụng khi Tiết kiệm pin đang bật hoặc thiết bị của bạn bị quá nhiệt.\n·Tần số khung hình thông minh cho kết quả tốt nhất khi trò chơi của bạn được cài đặt hiển thị ít nhất %d khung hình mỗi giây."</item>
+        <item quantity="other">"Lưu ý:\n·Hiệu ứng hình ảnh nâng cao sẽ không khả dụng khi Tiết kiệm pin đang bật hoặc thiết bị của bạn bị quá nhiệt.\n·Tần số khung hình thông minh cho kết quả tốt nhất khi trò chơi của bạn được cài đặt hiển thị ít nhất %d khung hình mỗi giây."</item>
+    </plurals>
+    <plurals name="gb_vision_enhance_desc_detail_new">
+        <item quantity="one">"Lưu ý:\n· Hiệu ứng hình ảnh nâng cao sẽ không khả dụng khi Tiết kiệm pin đang bật hoặc thiết bị của bạn bị quá nhiệt.\n·Tần số khung hình nâng cao cho kết quả tốt nhất khi trò chơi của bạn được cài đặt hiển thị ít nhất %d khung hình mỗi giây."</item>
+        <item quantity="other">"Lưu ý:\n· Hiệu ứng hình ảnh nâng cao sẽ không khả dụng khi Tiết kiệm pin đang bật hoặc thiết bị của bạn bị quá nhiệt.\n·Tần số khung hình nâng cao cho kết quả tốt nhất khi trò chơi của bạn được cài đặt hiển thị ít nhất %d khung hình mỗi giây."</item>
+    </plurals>
+    <plurals name="gb_voice_changer_toast_tips_window_bubble">
+        <item quantity="other">"Thử ngay Bộ đổi giọng nói\nđể nhận dùng thử miễn phí %d ngày!"</item>
+    </plurals>
+    <plurals name="gb_voice_changer_trial_gain_fail">
+        <item quantity="one">"Không thể nhận dùng thử miễn phí %d ngày"</item>
+        <item quantity="other">"Không thể nhận dùng thử miễn phí %d ngày"</item>
+    </plurals>
+    <plurals name="gb_voice_changer_trial_gain_success">
+        <item quantity="one">Đã nhận dùng thử miễn phí %d ngày thành công</item>
+        <item quantity="other">Đã nhận dùng thử miễn phí %d ngày thành công</item>
+    </plurals>
+    <plurals name="gb_voice_changer_user_status_get_trial_card">
+        <item quantity="one">Nhận dùng thử miễn phí %d ngày</item>
+        <item quantity="other">Nhận dùng thử miễn phí %d ngày</item>
+    </plurals>
+    <plurals name="gb_voice_changer_user_status_get_twice_trial_card_dialog">
+        <item quantity="one">"Gói đăng ký của bạn đã hết hạn.\nBạn có thể nhận dùng thử miễn phí %d ngày ngay bây giờ!"</item>
+        <item quantity="other">"Gói đăng ký của bạn đã hết hạn.\nBạn có thể nhận dùng thử miễn phí %d ngày ngay bây giờ!"</item>
+    </plurals>
+    <plurals name="gb_voice_changer_user_tips_info">
+        <item quantity="one">Nhận dùng thử miễn phí %d ngày</item>
+        <item quantity="other">Nhận dùng thử miễn phí %d ngày</item>
+    </plurals>
+    <plurals name="gd_app_edit_desc_new">
+        <item quantity="one">Thêm tối đa %d ứng dụng. Nhấn giữ để sắp xếp lại.</item>
+        <item quantity="other">Thêm tối đa %d ứng dụng. Nhấn giữ để sắp xếp lại.</item>
+    </plurals>
+    <plurals name="group_have_hongbao">
+        <item quantity="one">%2$d lì xì từ %1$s</item>
+        <item quantity="other">%2$d lì xì từ %1$s</item>
+    </plurals>
+    <plurals name="gtb_brightness_dialog_message">
+        <item quantity="one">Tính năng này tự động giảm độ sáng màn hình sau %d phút không hoạt động để tiết kiệm pin. Giữ tính năng này bật?</item>
+        <item quantity="other">Tính năng này tự động giảm độ sáng màn hình sau %d phút không hoạt động để tiết kiệm pin. Giữ tính năng này bật?</item>
+    </plurals>
+    <plurals name="gtb_setting_item_summary_brightness">
+        <item quantity="one">Tự động giảm độ sáng màn hình để tiết kiệm pin sau %d phút không hoạt động</item>
+        <item quantity="other">Tự động giảm độ sáng màn hình để tiết kiệm pin sau %d phút không hoạt động</item>
+    </plurals>
+    <plurals name="gtb_spring_festival_colored_egg">
+        <item quantity="one">"Chúc mừng! Bạn đã mở khóa %s quả trứng Phục sinh."</item>
+        <item quantity="other">"Chúc mừng! Bạn đã mở khóa %s quả trứng Phục sinh."</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">30 phút trước</item>
+    </plurals>
+    <plurals name="hide_txt_hint_with_blank_2">
+        <item quantity="one">+%1$d ký tự khác</item>
+        <item quantity="other">+%1$d ký tự khác</item>
+    </plurals>
+    <plurals name="hints_apps_perm_count">
+        <item quantity="one">%d quyền</item>
+        <item quantity="other">%d quyền</item>
+    </plurals>
+    <plurals name="hints_auto_start_disable_title">
+        <item quantity="one">"%d ứng dụng không được phép tự động khởi động"</item>
+        <item quantity="other">"%d ứng dụng không được phép tự động khởi động"</item>
+    </plurals>
+    <plurals name="hints_auto_start_disable_title_global">
+        <item quantity="one">"%d ứng dụng không được phép khởi động ở chế độ nền"</item>
+        <item quantity="other">"%d ứng dụng không được phép khởi động ở chế độ nền"</item>
+    </plurals>
+    <plurals name="hints_auto_start_enable_title">
+        <item quantity="one">%d ứng dụng có thể tự động khởi động</item>
+        <item quantity="other">%d ứng dụng có thể tự động khởi động</item>
+    </plurals>
+    <plurals name="hints_auto_start_enable_title_global">
+        <item quantity="one">%d ứng dụng có thể khởi động ở chế độ nền</item>
+        <item quantity="other">%d ứng dụng có thể khởi động ở chế độ nền</item>
+    </plurals>
+    <plurals name="hints_get_root_disable_title">
+        <item quantity="one">"%d ứng dụng không có quyền root"</item>
+        <item quantity="other">"%d ứng dụng không có quyền root"</item>
+    </plurals>
+    <plurals name="hints_get_root_enable_title">
+        <item quantity="one">%d ứng dụng có quyền root</item>
+        <item quantity="other">%d ứng dụng có quyền root</item>
+    </plurals>
+    <plurals name="hints_handle_item_text_risk_number">
+        <item quantity="one">%d rủi ro,</item>
+        <item quantity="other">%d rủi ro,</item>
+    </plurals>
+    <plurals name="hints_handle_item_text_virus_number">
+        <item quantity="one">%d mã độc</item>
+        <item quantity="other">%d mã độc</item>
+    </plurals>
+    <plurals name="hints_permission_apps_count">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="hints_roaming_disable_title">
+        <item quantity="one">"%d ứng dụng không thể sử dụng dữ liệu di động"</item>
+        <item quantity="other">"%d ứng dụng không thể sử dụng dữ liệu di động"</item>
+    </plurals>
+    <plurals name="hints_roaming_enable_title">
+        <item quantity="one">%d ứng dụng có thể sử dụng dữ liệu di động</item>
+        <item quantity="other">%d ứng dụng có thể sử dụng dữ liệu di động</item>
+    </plurals>
+    <plurals name="hints_roaming_found_app_count_title">
+        <item quantity="one">Tìm thấy %d ứng dụng</item>
+        <item quantity="other">Tìm thấy %d ứng dụng</item>
+    </plurals>
+    <plurals name="hints_scan_danger_result_with_number">
+        <item quantity="one">Phát hiện %d rủi ro</item>
+        <item quantity="other">Phát hiện %d rủi ro</item>
+    </plurals>
+    <plurals name="hints_traffic_disable_title">
+        <item quantity="one">Đang theo dõi mức sử dụng dữ liệu của %d ứng dụng</item>
+        <item quantity="other">Đang theo dõi mức sử dụng dữ liệu của %d ứng dụng</item>
+    </plurals>
+    <plurals name="hints_traffic_enable_title">
+        <item quantity="one">Không theo dõi mức sử dụng dữ liệu của %d ứng dụng</item>
+        <item quantity="other">Không theo dõi mức sử dụng dữ liệu của %d ứng dụng</item>
+    </plurals>
+    <plurals name="image_protect_del_tips">
+        <item quantity="one">Xóa vĩnh viễn %d hình ảnh?</item>
+        <item quantity="other">Xóa vĩnh viễn %d hình ảnh?</item>
+    </plurals>
+    <plurals name="image_protect_exit_del_tips">
+        <item quantity="one">%d hình ảnh sẽ bị xóa vĩnh viễn sau khi bạn rời khỏi trang này. Vẫn xóa?</item>
+        <item quantity="other">%d hình ảnh sẽ bị xóa vĩnh viễn sau khi bạn rời khỏi trang này. Vẫn xóa?</item>
+    </plurals>
+    <plurals name="image_protect_try_del_tips">
+        <item quantity="one">Xóa %d hình ảnh</item>
+        <item quantity="other">Xóa %d hình ảnh</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sau 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Sau nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">trong %d phút</item>
+    </plurals>
+    <plurals name="install_game_count_title">
+        <item quantity="one">Đã thêm %d trò chơi</item>
+        <item quantity="other">Đã thêm %d trò chơi</item>
+    </plurals>
+    <plurals name="intl_perm_privacy_control_message_count">
+        <item quantity="one">Bạn có thể bảo vệ %d mục</item>
+        <item quantity="other">Bạn có thể bảo vệ %d mục</item>
+    </plurals>
+    <plurals name="keyguard_charging_info_drained_hour_time_format">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="keyguard_charging_info_drained_min_time_format">
+        <item quantity="one">%s phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa xong</item>
+    </plurals>
+    <plurals name="lockpattern_recording_incorrect_too_short">
+        <item quantity="one">Nối ít nhất %d điểm</item>
+        <item quantity="other">Nối ít nhất %d điểm</item>
+    </plurals>
+    <plurals name="lockpattern_recording_intro_header_new">
+        <item quantity="one">Nối ít nhất %s điểm</item>
+        <item quantity="other">Nối ít nhất %s điểm</item>
+    </plurals>
+    <plurals name="lockpattern_too_many_failed_confirmation_attempts_footer">
+        <item quantity="one">"Hãy đợi %d giây và thử lại. "</item>
+        <item quantity="other">"Hãy đợi %d giây và thử lại. "</item>
+    </plurals>
+    <plurals name="main_minutes">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="manual_white_list_header">
+        <item quantity="one">%d ngoại lệ</item>
+        <item quantity="other">%d ngoại lệ</item>
+    </plurals>
+    <plurals name="mark_call_intercept_threshold_dialog_title">
+        <item quantity="one">Ngưỡng: %d</item>
+        <item quantity="other">Ngưỡng: %d</item>
+    </plurals>
+    <plurals name="marked_by_others">
+        <item quantity="one">%d người dùng khác đã đánh dấu là</item>
+        <item quantity="other">%d người dùng khác đã đánh dấu là</item>
+    </plurals>
+    <plurals name="medical_info_person_age">
+        <item quantity="one">%d tuổi</item>
+        <item quantity="other">%d tuổi</item>
+    </plurals>
+    <plurals name="medical_info_sp_text_height">
+        <item quantity="one">%d cm</item>
+        <item quantity="other">%d cm</item>
+    </plurals>
+    <plurals name="medical_info_sp_text_weight">
+        <item quantity="one">%d kg</item>
+        <item quantity="other">%d kg</item>
+    </plurals>
+    <plurals name="medical_sp_emergency_contact_text">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="menu_text_antispam_2">
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="menu_text_antispam_ex">
+        <item quantity="one">Đã chặn %d tin nhắn hoặc cuộc gọi</item>
+        <item quantity="other">Đã chặn %d tin nhắn và cuộc gọi</item>
+    </plurals>
+    <plurals name="menu_text_antivirus_2">
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="menu_text_antivirus_3">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="menu_text_antivirus_day_ex">
+        <item quantity="one">"Chưa quét thiết bị trong %d ngày"</item>
+        <item quantity="other">"Chưa quét thiết bị trong %d ngày"</item>
+    </plurals>
+    <plurals name="menu_text_antivirus_virus_ex">
+        <item quantity="one">%d ứng dụng chứa virus hoặc phần mềm độc hại</item>
+        <item quantity="other">%d ứng dụng chứa virus hoặc phần mềm độc hại</item>
+    </plurals>
+    <plurals name="menu_text_app_manager_2">
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="menu_text_app_manager_ex">
+        <item quantity="one">Có %d bản cập nhật khả dụng</item>
+        <item quantity="other">Có %d bản cập nhật khả dụng</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Đã chọn %d mục</item>
+        <item quantity="other">Đã chọn %d mục</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mixed_recording_incorrect_too_short">
+        <item quantity="one">Nhập ít nhất %d ký tự</item>
+        <item quantity="other">Nhập ít nhất %d ký tự</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="net_booster_expire_notification_tip">
+        <item quantity="one">Phiên tăng tốc mạng của bạn sẽ kết thúc sau %d ngày. Bạn có thể bắt đầu gặp phải độ trễ mạng. Gia hạn phiên ngay bây giờ?</item>
+        <item quantity="other">Phiên tăng tốc mạng của bạn sẽ kết thúc sau %d ngày. Bạn có thể bắt đầu gặp tình trạng mạng chậm. Làm mới phiên ngay bây giờ?</item>
+    </plurals>
+    <plurals name="network_restrict_count">
+        <item quantity="one">"Truy cập mạng bị hạn chế cho &lt;font color='#ff0000'&gt;%d&lt;/font&gt; ứng dụng"</item>
+        <item quantity="other">"Truy cập mạng bị hạn chế cho &lt;font color='#ff0000'&gt;%d&lt;/font&gt; ứng dụng"</item>
+    </plurals>
+    <plurals name="not_added_apps_count">
+        <item quantity="one">Chưa thêm %d ứng dụng</item>
+        <item quantity="other">Chưa thêm %d ứng dụng</item>
+    </plurals>
+    <plurals name="notification_antivirus_title">
+        <item quantity="one">%d ngày không quét bảo mật</item>
+        <item quantity="other">%d ngày không quét bảo mật</item>
+    </plurals>
+    <plurals name="notification_battery_consume_abnormal_summary">
+        <item quantity="one">Tốn %2$d%% pin trong %1$d phút qua</item>
+        <item quantity="other">Tốn %2$d%% pin trong %1$d phút qua</item>
+    </plurals>
+    <plurals name="notification_battery_scan_consume_abnormal_title_split">
+        <item quantity="one">%2$d ứng dụng, bao gồm %1$s, đang hao pin</item>
+        <item quantity="other">%2$d ứng dụng, bao gồm %1$s, đang hao pin</item>
+    </plurals>
+    <plurals name="notification_checker_installed_apk_text">
+        <item quantity="one">Xóa %d gói cài đặt</item>
+        <item quantity="other">Xóa %d gói cài đặt</item>
+    </plurals>
+    <plurals name="notification_link_cleaner_2006">
+        <item quantity="one">Xóa %d tệp APK còn sót lại</item>
+        <item quantity="other">Xóa %d tệp APK còn sót lại</item>
+    </plurals>
+    <plurals name="notification_power_consume_issue">
+        <item quantity="one">%d mục tiêu thụ điện cao</item>
+        <item quantity="other">%d mục tiêu thụ điện cao</item>
+    </plurals>
+    <plurals name="notification_power_consume_suggest">
+        <item quantity="one">Tối ưu %d mục để tiết kiệm pin</item>
+        <item quantity="other">Tối ưu %d mục để tiết kiệm pin</item>
+    </plurals>
+    <plurals name="notification_title_cmcc_app_check">
+        <item quantity="one">%d ngày kể từ lần kiểm tra cuối</item>
+        <item quantity="other">%d ngày kể từ lần kiểm tra cuối</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="number_locked">
+        <item quantity="one">%d ứng dụng đã khóa</item>
+        <item quantity="other">%d ứng dụng đã khóa</item>
+    </plurals>
+    <plurals name="number_masked">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="number_masked_text">
+        <item quantity="one">%d thông báo đã bị ẩn</item>
+        <item quantity="other">%d thông báo đã bị ẩn</item>
+    </plurals>
+    <plurals name="number_to_lock">
+        <item quantity="one">%d ứng dụng không bị khóa</item>
+        <item quantity="other">%d ứng dụng không bị khóa</item>
+    </plurals>
+    <plurals name="number_to_mask_text">
+        <item quantity="one">%d thông báo đang hiển thị</item>
+        <item quantity="other">%d thông báo đang hiển thị</item>
+    </plurals>
+    <plurals name="numeric_recording_incorrect_too_short">
+        <item quantity="one">Nhập ít nhất %d chữ số</item>
+        <item quantity="other">Nhập ít nhất %d chữ số</item>
+    </plurals>
+    <plurals name="om_ill_proc_multi_app_title">
+        <item quantity="other">%d ứng dụng không hoạt động bình thường và hao pin</item>
+    </plurals>
+    <plurals name="om_locked_apps_title">
+        <item quantity="one">%d ứng dụng đã khóa</item>
+        <item quantity="other">%d ứng dụng đã khóa</item>
+    </plurals>
+    <plurals name="om_running_apps_num">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="opt_antivirus_scan_multi_antivirus_notification_title">
+        <item quantity="one">%2$d ứng dụng, bao gồm %1$s, có thể chứa mã độc</item>
+        <item quantity="other">%2$d ứng dụng, bao gồm %1$s, có thể chứa mã độc</item>
+    </plurals>
+    <plurals name="optimize_result_button_add_score">
+        <item quantity="one">+%d</item>
+        <item quantity="other">+%d</item>
+    </plurals>
+    <plurals name="pc_abnormal_scan_result_model_result_title">
+        <item quantity="one">%d ứng dụng đang hao pin</item>
+        <item quantity="other">%d ứng dụng đang hao pin</item>
+    </plurals>
+    <plurals name="pc_battery_history_accessibility_hour">
+        <item quantity="one">%d giờ</item>
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="pc_battery_history_accessibility_minute">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="pc_battery_history_hour">
+        <item quantity="one">" giờ"</item>
+        <item quantity="other">giờ</item>
+    </plurals>
+    <plurals name="pc_battery_history_minute">
+        <item quantity="one">phút</item>
+        <item quantity="other">phút</item>
+    </plurals>
+    <plurals name="pc_battery_replacement_service_day">
+        <item quantity="one">%d ngày</item>
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="pc_can_be_optimize_numbers">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="pc_extreme_mode_count_down_title">
+        <item quantity="one">Thiết bị của bạn đã hết pin. Đang chuyển sang chế độ Ngủ đông sau %1$d giây.</item>
+        <item quantity="other">Thiết bị của bạn đã hết pin. Đang chuyển sang chế độ Ngủ đông sau %1$d giây.</item>
+    </plurals>
+    <plurals name="pc_extreme_mode_count_down_title_new">
+        <item quantity="one">Pin yếu. Thiết bị của bạn sẽ chuyển sang chế độ Ngủ đông sau %1$d giây. Hiệu suất và cường độ tín hiệu có thể bị giảm nhẹ.</item>
+        <item quantity="other">Pin yếu. Thiết bị của bạn sẽ chuyển sang chế độ Ngủ đông sau %1$d giây. Hiệu suất và cường độ tín hiệu có thể bị giảm nhẹ.</item>
+    </plurals>
+    <plurals name="pc_main_power_center_battery_day">
+        <item quantity="one">%s ngày</item>
+        <item quantity="other">%s ngày</item>
+    </plurals>
+    <plurals name="pc_main_power_center_battery_hour">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="pc_main_power_center_battery_minute">
+        <item quantity="one">%s phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="pc_main_power_manager_day">
+        <item quantity="one">%s ngày nữa để sạc đầy</item>
+        <item quantity="other">%s ngày nữa để sạc đầy</item>
+    </plurals>
+    <plurals name="pc_main_power_manager_hour">
+        <item quantity="one">%s giờ nữa để sạc đầy</item>
+        <item quantity="other">%s giờ nữa để sạc đầy</item>
+    </plurals>
+    <plurals name="pc_main_power_manager_minute">
+        <item quantity="one">%s phút nữa để sạc đầy</item>
+        <item quantity="other">%s phút nữa để sạc đầy</item>
+    </plurals>
+    <plurals name="pc_main_sub_battery_text_day">
+        <item quantity="one">Còn %s ngày</item>
+        <item quantity="other">Còn %s ngày</item>
+    </plurals>
+    <plurals name="pc_main_sub_battery_text_hour">
+        <item quantity="one">Còn %s giờ</item>
+        <item quantity="other">Còn %s giờ</item>
+    </plurals>
+    <plurals name="pc_main_sub_battery_text_minute">
+        <item quantity="one">Còn %s phút</item>
+        <item quantity="other">Còn %s phút</item>
+    </plurals>
+    <plurals name="pc_statistics_battery_last_hour">
+        <item quantity="one">Còn %d giờ</item>
+        <item quantity="other">Còn %d giờ</item>
+    </plurals>
+    <plurals name="pc_statistics_battery_last_minute">
+        <item quantity="one">Còn %d phút</item>
+        <item quantity="other">Còn %d phút</item>
+    </plurals>
+    <plurals name="pc_statistics_battery_use_minute">
+        <item quantity="one">%d phút kể từ lần sạc cuối</item>
+        <item quantity="other">%d phút kể từ lần sạc cuối</item>
+    </plurals>
+    <plurals name="pc_statistics_battery_use_second">
+        <item quantity="one">%d giây kể từ lần sạc cuối</item>
+        <item quantity="other">%d giây kể từ lần sạc cuối</item>
+    </plurals>
+    <plurals name="people">
+        <item quantity="one">Đã được %1$d người tải xuống</item>
+        <item quantity="other">Đã được %1$d người tải xuống</item>
+    </plurals>
+    <plurals name="people_million">
+        <item quantity="one">Đã được %1$d người tải xuống</item>
+        <item quantity="other">Đã được %1$d người tải xuống</item>
+    </plurals>
+    <plurals name="permission_usage_allow_activity_recognization">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập thông tin tập luyện của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập thông tin tập luyện của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_autostart">
+        <item quantity="one">%1$s | Ứng dụng này đã tự động khởi động %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã tự động khởi động %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_body_sensor">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập cảm biến cơ thể %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập cảm biến cơ thể %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_call_phone">
+        <item quantity="one">%1$s | Ứng dụng này đã thực hiện cuộc gọi %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã thực hiện cuộc gọi %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_camera">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập camera %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập camera %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_clipboard">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập bộ nhớ tạm %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập bộ nhớ tạm %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_delete_pic">
+        <item quantity="one">%1$s | Ứng dụng này đã xóa ảnh từ Thư viện %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã xóa ảnh từ Thư viện %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_device_sensor">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập chuyển động và hướng thiết bị %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập chuyển động và hướng thiết bị %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_files">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập tệp tin và tài liệu %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập tệp tin và tài liệu %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_get_installed">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập danh sách ứng dụng đã cài đặt trên thiết bị này %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập danh sách ứng dụng đã cài đặt trên thiết bị này %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_get_number">
+        <item quantity="one">%1$s | Đã truy cập thông tin điện thoại %2$d lần</item>
+        <item quantity="other">%1$s | Đã truy cập thông tin điện thoại %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_get_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã đọc tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã đọc tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_location">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập vị trí của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập vị trí của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_media_aural">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập nhạc và âm thanh %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập nhạc và âm thanh %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_media_visual">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập ảnh và video %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập ảnh và video %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_media_volume">
+        <item quantity="one">%1$s | Ứng dụng này đã điều chỉnh âm lượng phương tiện %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã điều chỉnh âm lượng phương tiện %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_mic">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập micro %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập micro %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_nearby_device">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập danh sách thiết bị lân cận %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập danh sách thiết bị lân cận %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_perm">
+        <item quantity="one">%1$s | Đã truy cập %2$d lần</item>
+        <item quantity="other">%1$s | Đã truy cập %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_phone_state">
+        <item quantity="one">%1$s| Ứng dụng này đã truy cập trạng thái cuộc gọi của thiết bị này %2$d lần</item>
+        <item quantity="other">%1$s| Ứng dụng này đã truy cập trạng thái cuộc gọi của thiết bị này %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_r_calendar">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập lịch %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập lịch %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_r_calllog">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập lịch sử cuộc gọi của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập lịch sử cuộc gọi của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_r_contacts">
+        <item quantity="one">%1$s | Ứng dụng này đã truy cập danh bạ của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã truy cập danh bạ của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_receive_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã nhận tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã nhận tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_send_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã gửi tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã gửi tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_storage">
+        <item quantity="one">%1$s｜Đã truy cập ảnh, video, âm thanh và tệp %2$d lần</item>
+        <item quantity="other">%1$s｜Đã truy cập ảnh, video, âm thanh và tệp %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_w_calendar">
+        <item quantity="one">%1$s | Ứng dụng này đã chỉnh sửa lịch %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã chỉnh sửa lịch %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_w_calllog">
+        <item quantity="one">%1$s| Ứng dụng này đã chỉnh sửa lịch sử cuộc gọi của bạn %2$d lần</item>
+        <item quantity="other">%1$s| Ứng dụng này đã chỉnh sửa lịch sử cuộc gọi của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_w_contacts">
+        <item quantity="one">%1$s | Ứng dụng này đã chỉnh sửa danh bạ của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã chỉnh sửa danh bạ của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_wake_path">
+        <item quantity="one">%1$s | Ứng dụng này đã tự động khởi chạy %2$s %3$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã tự động khởi động %2$s %3$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_allow_wakepath">
+        <item quantity="one">%1$s | Đã cho phép %2$d lần</item>
+        <item quantity="other">%1$s | Đã cho phép %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_delete_pic_more">
+        <item quantity="one">%1$s | Đã xóa ảnh từ Thư viện %2$d lần</item>
+        <item quantity="other">%1$s | Đã xóa ảnh từ Thư viện %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_activity_recognization">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập thông tin tập luyện của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập thông tin tập luyện của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_autostart">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối tự động khởi động %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối tự động khởi động %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_body_sensor">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập cảm biến cơ thể %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập cảm biến cơ thể %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_call_phone">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối thực hiện cuộc gọi %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối thực hiện cuộc gọi %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_camera">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập camera %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập camera %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_clipboard">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập bộ nhớ tạm %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập bộ nhớ tạm %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_delete_pic">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối xóa ảnh từ Thư viện %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối xóa ảnh từ Thư viện %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_device_sensor">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập chuyển động và hướng thiết bị %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập chuyển động và hướng thiết bị %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_files">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập tệp tin và tài liệu %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập tệp tin và tài liệu %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_get_installed">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập danh sách ứng dụng đã cài đặt trên thiết bị này %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập danh sách ứng dụng đã cài đặt trên thiết bị này %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_get_number">
+        <item quantity="one">%1$s | Từ chối truy cập thông tin điện thoại %2$d lần</item>
+        <item quantity="other">%1$s | Từ chối truy cập thông tin điện thoại %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_get_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối đọc tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối đọc tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_location">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập vị trí của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập vị trí của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_media_aural">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập nhạc và âm thanh %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập nhạc và âm thanh %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_media_visual">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập ảnh và video %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập ảnh và video %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_media_volume">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối điều chỉnh âm lượng phương tiện %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối điều chỉnh âm lượng phương tiện %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_mic">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập micro %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập micro %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_nearby_device">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập danh sách thiết bị lân cận %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập danh sách thiết bị lân cận %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_perm">
+        <item quantity="one">%1$s | Từ chối truy cập %2$d lần</item>
+        <item quantity="other">%1$s | Từ chối truy cập %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_phone_state">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập trạng thái cuộc gọi của thiết bị này %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập trạng thái cuộc gọi của thiết bị này %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_r_calendar">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập lịch %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập lịch %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_r_calllog">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập lịch sử cuộc gọi của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối truy cập lịch sử cuộc gọi của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_r_contacts">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối truy cập danh bạ của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền truy cập danh bạ %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_receive_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền nhận tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền nhận tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_send_sms">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền gửi tin nhắn SMS %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền gửi tin nhắn SMS %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_storage">
+        <item quantity="one">"%1$s｜Không cho phép truy cập ảnh, video, âm thanh và tệp %2$d lần"</item>
+        <item quantity="other">"%1$s｜Không cho phép truy cập ảnh, video, âm thanh và tệp %2$d lần"</item>
+    </plurals>
+    <plurals name="permission_usage_deny_w_calendar">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa lịch %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa lịch %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_w_calllog">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa lịch sử cuộc gọi của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa lịch sử cuộc gọi của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_w_contacts">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa danh bạ của bạn %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền chỉnh sửa danh bạ của bạn %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_wake_path">
+        <item quantity="one">%1$s | Ứng dụng này đã bị từ chối quyền tự động khởi động %2$s %3$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã bị từ chối quyền tự động khởi động %2$s %3$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_deny_wakepath">
+        <item quantity="one">%1$s | Đã bị từ chối %2$d lần</item>
+        <item quantity="other">%1$s | Đã bị từ chối %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_projection_screen">
+        <item quantity="one">%1$s｜Đã truy cập hoặc ghi lại nội dung màn hình %2$d lần</item>
+        <item quantity="other">%1$s｜Đã truy cập hoặc ghi lại nội dung màn hình %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_recent_day">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <plurals name="permission_usage_terminal_camera">
+        <item quantity="one">"%1$s | Ứng dụng này đã sử dụng camera của thiết bị này %2$d lần"</item>
+        <item quantity="other">"%1$s | Ứng dụng này đã sử dụng camera của thiết bị này %2$d lần"</item>
+    </plurals>
+    <plurals name="permission_usage_terminal_file">
+        <item quantity="one">%1$s | Đã truy cập tệp trên thiết bị này %2$d lần</item>
+        <item quantity="other">%1$s | Đã truy cập tệp trên thiết bị này %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_terminal_microphone">
+        <item quantity="one">%1$s | Ứng dụng này đã sử dụng micro của thiết bị %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã sử dụng micro của thiết bị %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_terminal_screen">
+        <item quantity="one">%1$s | Ứng dụng này đã sử dụng màn hình của thiết bị %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã sử dụng màn hình của thiết bị %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_virtual_calllog_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về danh bạ cuộc gọi trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về danh bạ cuộc gọi trống %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_virtual_common_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về tin nhắn trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về tin nhắn trống %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_virtual_contacts_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về danh bạ liên hệ trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về danh bạ liên hệ trống %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_virtual_phone_state_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về trạng thái cuộc gọi trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về trạng thái cuộc gọi trống %2$d lần</item>
+    </plurals>
+    <plurals name="permission_usage_virtual_sms_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về tin nhắn SMS trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về tin nhắn SMS trống %2$d lần</item>
+    </plurals>
+    <plurals name="power_20s_shutdown">
+        <item quantity="one">Thiết bị của bạn sẽ tắt sau %d giây</item>
+        <item quantity="other">Thiết bị của bạn sẽ tắt sau %d giây</item>
+    </plurals>
+    <plurals name="power_battery_hour">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="power_battery_minute">
+        <item quantity="one">%s phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="power_center_battery_charge_number">
+        <item quantity="one">lần</item>
+        <item quantity="other">lần</item>
+    </plurals>
+    <plurals name="power_center_battery_charge_number_new">
+        <item quantity="one">%d lần</item>
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="power_center_battery_consume_prolblem">
+        <item quantity="one">%d mục tiêu thụ điện cao</item>
+        <item quantity="other">%d mục tiêu thụ điện cao</item>
+    </plurals>
+    <plurals name="power_center_battery_day">
+        <item quantity="one">"%d ngày "</item>
+        <item quantity="other">"%d ngày "</item>
+    </plurals>
+    <plurals name="power_center_battery_duration_hour_time_format">
+        <item quantity="one">" giờ"</item>
+        <item quantity="other">" giờ"</item>
+    </plurals>
+    <plurals name="power_center_battery_duration_min_time_format">
+        <item quantity="one">" phút"</item>
+        <item quantity="other">" phút"</item>
+    </plurals>
+    <plurals name="power_center_battery_health_summary">
+        <item quantity="other">Sạc đầy thiết bị ít nhất %2$d lần để nhận thống kê chính xác</item>
+    </plurals>
+    <plurals name="power_center_battery_hour">
+        <item quantity="one">"%d giờ "</item>
+        <item quantity="other">"%d giờ "</item>
+    </plurals>
+    <plurals name="power_center_battery_minute">
+        <item quantity="one">"%d phút "</item>
+        <item quantity="other">"%d phút "</item>
+    </plurals>
+    <plurals name="power_center_battery_optimization">
+        <item quantity="one">Tối ưu hóa pin trong %d kịch bản</item>
+        <item quantity="other">Tối ưu hóa pin trong %d kịch bản</item>
+    </plurals>
+    <plurals name="power_center_battery_problem">
+        <item quantity="one">Sửa %d vấn đề sử dụng pin</item>
+        <item quantity="other">Sửa %d vấn đề sử dụng pin</item>
+    </plurals>
+    <plurals name="power_center_battery_problem_result">
+        <item quantity="one">Bạn có thể tối ưu hóa mức tiêu thụ điện cho %d mục</item>
+        <item quantity="other">Bạn có thể tối ưu hóa mức tiêu thụ điện cho %d mục</item>
+    </plurals>
+    <plurals name="power_center_battery_save_suggest">
+        <item quantity="one">" %d mục có thể được tối ưu hóa"</item>
+        <item quantity="other">" %d mục có thể được tối ưu hóa"</item>
+    </plurals>
+    <plurals name="power_center_battery_suggest">
+        <item quantity="one">Tối ưu hóa %d mục để tiết kiệm pin</item>
+        <item quantity="other">Tối ưu hóa %d mục để tiết kiệm pin</item>
+    </plurals>
+    <plurals name="power_center_battery_suggest_result">
+        <item quantity="one">Bạn có thể tối ưu hóa %d mục để tiết kiệm pin</item>
+        <item quantity="other">Bạn có thể tối ưu hóa %d mục để tiết kiệm pin</item>
+    </plurals>
+    <plurals name="power_center_battery_temperature">
+        <item quantity="one">%d ℃</item>
+        <item quantity="other">%d ℃</item>
+    </plurals>
+    <plurals name="power_center_battery_volume">
+        <item quantity="one">%d mAh</item>
+        <item quantity="other">%d mAh</item>
+    </plurals>
+    <plurals name="power_center_list_item_optimize_button">
+        <item quantity="one">Thêm %d phút</item>
+        <item quantity="other">Thêm %d phút</item>
+    </plurals>
+    <plurals name="power_center_menu_text">
+        <item quantity="one">mục</item>
+        <item quantity="other">mục</item>
+    </plurals>
+    <plurals name="power_center_unoffical_battery_dialog_negative">
+        <item quantity="one">Hủy (%d)</item>
+        <item quantity="other">Hủy (%d)</item>
+    </plurals>
+    <plurals name="power_main_battery_last_day">
+        <item quantity="one">Còn %s ngày</item>
+        <item quantity="other">Còn %s ngày</item>
+    </plurals>
+    <plurals name="power_main_battery_last_hour">
+        <item quantity="one">Còn %s giờ</item>
+        <item quantity="other">Còn %s giờ</item>
+    </plurals>
+    <plurals name="power_main_battery_last_minute">
+        <item quantity="one">Còn %s phút</item>
+        <item quantity="other">Còn %s phút</item>
+    </plurals>
+    <plurals name="power_main_battery_last_minute_screen_on">
+        <item quantity="one">Còn %s phút thời gian sử dụng màn hình</item>
+        <item quantity="other">Còn %s phút thời gian sử dụng màn hình</item>
+    </plurals>
+    <plurals name="power_main_open_last_minute_screen_on">
+        <item quantity="one">Bật để thêm %s phút thời gian sử dụng màn hình</item>
+        <item quantity="other">Bật để thêm %s phút thời gian sử dụng màn hình</item>
+    </plurals>
+    <plurals name="power_ntc_dialog_btn">
+        <item quantity="one">Đã hiểu (%d)</item>
+        <item quantity="other">Đã hiểu (%d)</item>
+    </plurals>
+    <plurals name="power_off_warning_button_ok_time">
+        <item quantity="one">Đã hiểu (%ds)</item>
+        <item quantity="other">Đã hiểu (%ds)</item>
+    </plurals>
+    <plurals name="power_off_warning_notification_message">
+        <item quantity="one">Thiết bị của bạn sẽ tắt sau %d giây. Hãy cắm sạc.</item>
+        <item quantity="other">Thiết bị của bạn sẽ tắt sau %d giây. Hãy cắm sạc.</item>
+    </plurals>
+    <plurals name="power_optimize_app_autostart_summary">
+        <item quantity="one">%d ứng dụng tự động khởi động thường xuyên</item>
+        <item quantity="other">%d ứng dụng tự động khởi động thường xuyên</item>
+    </plurals>
+    <plurals name="power_optimize_close_app_summary">
+        <item quantity="one">%d ứng dụng làm hao pin</item>
+        <item quantity="other">%d ứng dụng làm hao pin</item>
+    </plurals>
+    <plurals name="pp_times">
+        <item quantity="one">%s lần</item>
+        <item quantity="other">%s lần</item>
+    </plurals>
+    <plurals name="ppermission_usage_virtual_calendar_more">
+        <item quantity="one">%1$s | Ứng dụng này đã trả về sự kiện lịch trống %2$d lần</item>
+        <item quantity="other">%1$s | Ứng dụng này đã trả về sự kiện lịch trống %2$d lần</item>
+    </plurals>
+    <plurals name="prem_optimization_app_need_optimize">
+        <item quantity="one">Chạm để tối ưu %d quyền</item>
+        <item quantity="other">Chạm để tối ưu %d quyền</item>
+    </plurals>
+    <plurals name="prem_optimization_app_size_summary">
+        <item quantity="one">Đã chọn %d ứng dụng</item>
+        <item quantity="other">Đã chọn %d ứng dụng</item>
+    </plurals>
+    <plurals name="prem_optimization_app_summary">
+        <item quantity="one">%d quyền có thể được điều chỉnh</item>
+        <item quantity="other">%d quyền có thể được điều chỉnh</item>
+    </plurals>
+    <plurals name="prem_optimization_check_result">
+        <item quantity="one">"Quyền của %d ứng dụng có thể được tối ưu"</item>
+        <item quantity="other">"Quyền của %d ứng dụng có thể được tối ưu"</item>
+    </plurals>
+    <plurals name="prem_optimization_content_size_summary">
+        <item quantity="one">%d quyền</item>
+        <item quantity="other">%d quyền</item>
+    </plurals>
+    <plurals name="prem_optimization_main_page_title">
+        <item quantity="one">"Tối ưu quyền của %d ứng dụng"</item>
+        <item quantity="other">"Tối ưu quyền của %d ứng dụng"</item>
+    </plurals>
+    <plurals name="prem_optimization_notify_total_app_need_optimize">
+        <item quantity="one">"Tối ưu quyền của %d ứng dụng để bảo mật cho bạn"</item>
+        <item quantity="other">"Tối ưu quyền của %d ứng dụng để bảo mật cho bạn"</item>
+    </plurals>
+    <plurals name="prem_optimization_total_app_need_optimize">
+        <item quantity="one">"Chạm để tối ưu quyền của %d ứng dụng"</item>
+        <item quantity="other">"Chạm để tối ưu quyền của %d ứng dụng"</item>
+    </plurals>
+    <plurals name="prem_optimization_total_title">
+        <item quantity="one">"Quyền của %d ứng dụng có thể được điều chỉnh"</item>
+        <item quantity="other">"Quyền của %d ứng dụng có thể được điều chỉnh"</item>
+    </plurals>
+    <plurals name="privacy_apps_disable_header_title">
+        <item quantity="one">Đã ẩn %d biểu tượng ứng dụng</item>
+        <item quantity="other">Đã ẩn %d biểu tượng ứng dụng</item>
+    </plurals>
+    <plurals name="privacy_apps_enable_header_title">
+        <item quantity="one">%d biểu tượng ứng dụng không bị ẩn</item>
+        <item quantity="other">%d biểu tượng ứng dụng không bị ẩn</item>
+    </plurals>
+    <plurals name="privacy_permission_summary">
+        <item quantity="one">Ứng dụng %s có quyền truy cập vĩnh viễn</item>
+        <item quantity="other">Các ứng dụng %s có quyền truy cập vĩnh viễn</item>
+    </plurals>
+    <plurals name="privacy_permission_summary_allow">
+        <item quantity="one">Được phép cho ứng dụng %s</item>
+        <item quantity="other">Được phép cho các ứng dụng %s</item>
+    </plurals>
+    <plurals name="privacy_pop_times">
+        <item quantity="one">%d lần</item>
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="privacy_revoke_dialog_positive_text_numbers_description">
+        <item quantity="one">Bạn có thể thu hồi sự đồng ý trong %d giây</item>
+        <item quantity="other">Bạn có thể thu hồi sự đồng ý trong %d giây</item>
+    </plurals>
+    <plurals name="privacy_risk_app_count">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="privacy_risk_dangerous_permissions_tip">
+        <item quantity="one">Đã cấp %d quyền rủi ro cao</item>
+        <item quantity="other">Đã cấp %d quyền rủi ro cao</item>
+    </plurals>
+    <plurals name="privacy_risk_install_app_tip">
+        <item quantity="one">Phát hiện %d ứng dụng rủi ro</item>
+        <item quantity="other">Phát hiện %d ứng dụng rủi ro</item>
+    </plurals>
+    <plurals name="privacy_risk_photo_location_tip">
+        <item quantity="one">Phát hiện %d rủi ro về việc tiết lộ thông tin vị trí</item>
+        <item quantity="other">Phát hiện %d rủi ro về việc tiết lộ thông tin vị trí</item>
+    </plurals>
+    <plurals name="privacy_risk_result_item_error">
+        <item quantity="one">Phát hiện %d rủi ro</item>
+        <item quantity="other">Phát hiện %d rủi ro</item>
+    </plurals>
+    <plurals name="privacy_risk_result_msg">
+        <item quantity="one">Tìm thấy %d rủi ro tiềm ẩn</item>
+        <item quantity="other">Tìm thấy %d rủi ro tiềm ẩn</item>
+    </plurals>
+    <plurals name="privacy_risk_result_photo_sensitive_msg">
+        <item quantity="one">%d ảnh có thể chứa thông tin riêng tư hoặc nhạy cảm</item>
+        <item quantity="other">%d ảnh có thể chứa thông tin riêng tư hoặc nhạy cảm</item>
+    </plurals>
+    <plurals name="privacy_risk_result_protection_tip">
+        <item quantity="one">%d tính năng bảo vệ quyền riêng tư đã bị tắt</item>
+        <item quantity="other">%d tính năng bảo vệ quyền riêng tư đã bị tắt</item>
+    </plurals>
+    <plurals name="privacy_risk_sensitive_permissions_tip">
+        <item quantity="one">%d quyền nhạy cảm đã được cấp</item>
+        <item quantity="other">%d quyền nhạy cảm đã được cấp</item>
+    </plurals>
+    <plurals name="privacy_risk_uninstall_btn">
+        <item quantity="one">Gỡ cài đặt %d ứng dụng</item>
+        <item quantity="other">Gỡ cài đặt %d ứng dụng</item>
+    </plurals>
+    <plurals name="privacy_risk_work_encryption_msg">
+        <item quantity="one">%d mục cần bảo vệ bổ sung</item>
+        <item quantity="other">%d mục cần bảo vệ bổ sung</item>
+    </plurals>
+    <plurals name="quick_optimize_issue_count">
+        <item quantity="one">%d vấn đề về pin</item>
+        <item quantity="other">%d vấn đề về pin</item>
+    </plurals>
+    <plurals name="quick_optimize_issue_found">
+        <item quantity="one">Phát hiện %d vấn đề về pin</item>
+        <item quantity="other">Phát hiện %d vấn đề về pin</item>
+    </plurals>
+    <plurals name="quick_optimize_suggest_issue_found">
+        <item quantity="one">Phát hiện %d vấn đề về pin, hãy khắc phục</item>
+        <item quantity="other">Phát hiện %d vấn đề về pin, hãy khắc phục</item>
+    </plurals>
+    <plurals name="quick_optimize_summary_text">
+        <item quantity="one">Đã tối ưu hóa %d mục tiêu thụ điện cao</item>
+        <item quantity="other">Đã tối ưu hóa %d mục tiêu thụ điện cao</item>
+    </plurals>
+    <plurals name="reset_data_dialog_ok_tick">
+        <item quantity="one">Đặt lại về mặc định của nhà sản xuất (%ds)</item>
+        <item quantity="other">Đặt lại về mặc định của nhà sản xuất (%ds)</item>
+    </plurals>
+    <plurals name="result_sign_header">
+        <item quantity="one">Phát hiện %d ứng dụng không chính thức</item>
+        <item quantity="other">Phát hiện %d ứng dụng không chính thức</item>
+    </plurals>
+    <plurals name="result_virus_header">
+        <item quantity="one">Phát hiện %d ứng dụng độc hại</item>
+        <item quantity="other">Phát hiện %d ứng dụng độc hại</item>
+    </plurals>
+    <plurals name="search_app_count_txt_na">
+        <item quantity="one">Tìm kiếm %d ứng dụng</item>
+        <item quantity="other">Tìm kiếm %d ứng dụng</item>
+    </plurals>
+    <plurals name="section_clear_acc_item_right_tips">
+        <item quantity="one">%d ứng dụng bị khóa đang chờ được xóa</item>
+        <item quantity="other">%d ứng dụng bị khóa đang chờ được xóa</item>
+    </plurals>
+    <plurals name="section_security_defend_item_right_tips">
+        <item quantity="one">Đã xóa %d virus</item>
+        <item quantity="other">Đã xóa %d virus</item>
+    </plurals>
+    <plurals name="sensitive_permission_authorization_summary">
+        <item quantity="one">Phát hiện %d quyền có thể điều chỉnh</item>
+        <item quantity="other">Phát hiện %d quyền có thể điều chỉnh</item>
+    </plurals>
+    <plurals name="sim_lock_puk_dialog_message">
+        <item quantity="one">Bạn chỉ còn %d lần thử để xác minh PUK SIM. Nếu bạn nhập sai PUK quá số lần cho phép, thẻ SIM của bạn sẽ bị hủy. Tiếp tục?</item>
+        <item quantity="other">Bạn chỉ còn %d lần thử để xác minh PUK SIM. Nếu bạn nhập sai PUK quá số lần cho phép, thẻ SIM của bạn sẽ bị hủy. Tiếp tục?</item>
+    </plurals>
+    <plurals name="simlock_set_pin_error">
+        <item quantity="one">PIN bạn nhập không chính xác. Còn %d lần thử.</item>
+        <item quantity="other">PIN bạn nhập không chính xác. Còn %d lần thử.</item>
+    </plurals>
+    <plurals name="simlock_set_puk_error">
+        <item quantity="one">Nhập PUK SIM. Còn %d lần thử.</item>
+        <item quantity="other">Nhập PUK SIM. Còn %d lần thử.</item>
+    </plurals>
+    <plurals name="sp_monitored_apps_count">
+        <item quantity="one">Ứng dụng thanh toán %s được bảo vệ</item>
+        <item quantity="other">Các ứng dụng thanh toán %s được bảo vệ</item>
+    </plurals>
+    <plurals name="sp_monitored_apps_list_group_disable">
+        <item quantity="one">"Ứng dụng %s không được bảo vệ"</item>
+        <item quantity="other">"Các ứng dụng %s không được bảo vệ"</item>
+    </plurals>
+    <plurals name="sp_monitored_apps_list_group_enable">
+        <item quantity="one">Ứng dụng %s được bảo vệ</item>
+        <item quantity="other">Các ứng dụng %s được bảo vệ</item>
+    </plurals>
+    <plurals name="sp_settings_exception_count">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="st_intercept_number_area_show_number">
+        <item quantity="one">%d mục</item>
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="st_show_num_keyword">
+        <item quantity="one">%d từ khóa</item>
+        <item quantity="other">%d từ khóa</item>
+    </plurals>
+    <plurals name="st_show_num_number">
+        <item quantity="one">%d số</item>
+        <item quantity="other">%d số</item>
+    </plurals>
+    <plurals name="storage_compact_warning">
+        <item quantity="one">Đang chỉnh sửa %1$d quyền</item>
+        <item quantity="other">Đang chỉnh sửa %1$d quyền</item>
+    </plurals>
+    <plurals name="storage_fbo_btn_result_time">
+        <item quantity="one">Còn %1$d phút</item>
+        <item quantity="other">Còn %1$d phút</item>
+    </plurals>
+    <plurals name="storage_fbo_finish_tip">
+        <item quantity="one">Đã hoàn tất phân mảnh. Đã sắp xếp %1$d phân mảnh.</item>
+        <item quantity="other">Đã hoàn tất phân mảnh. Đã sắp xếp %1$d phân mảnh.</item>
+    </plurals>
+    <plurals name="storage_fbo_notification_finish_content">
+        <item quantity="one">Đã sắp xếp %1$d phân mảnh</item>
+        <item quantity="other">Đã sắp xếp %1$d phân mảnh</item>
+    </plurals>
+    <plurals name="storage_fbo_number_unit">
+        <item quantity="one">&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;%s&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt; phân mảnh</item>
+        <item quantity="other">&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;&lt;big&gt;%s&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt;&lt;/big&gt; phân mảnh</item>
+    </plurals>
+    <plurals name="storage_fbo_process_talkback">
+        <item quantity="one">Đã xử lý %2$d phân mảnh trên %1$s</item>
+        <item quantity="other">Đã xử lý %2$d phân mảnh trên %1$s</item>
+    </plurals>
+    <plurals name="storage_ufs_number">
+        <item quantity="one">&lt;big&gt;&lt;big&gt;%s&lt;/big&gt;&lt;/big&gt; GB</item>
+        <item quantity="other">&lt;big&gt;&lt;big&gt;%s&lt;/big&gt;&lt;/big&gt; GB</item>
+    </plurals>
+    <plurals name="summary_absorbed_time_foramt">
+        <item quantity="one">Bật chế độ Tập trung trong %d phút</item>
+        <item quantity="other">Bật chế độ Tập trung trong %d phút</item>
+    </plurals>
+    <plurals name="summary_app_update">
+        <item quantity="one">Có bản cập nhật cho %d ứng dụng.</item>
+        <item quantity="other">Có bản cập nhật cho %d ứng dụng.</item>
+    </plurals>
+    <plurals name="summary_condition_lock_screen_format">
+        <item quantity="one">Sau khi màn hình khóa trong %d phút</item>
+        <item quantity="other">Sau khi màn hình khóa trong %d phút</item>
+    </plurals>
+    <plurals name="summary_flow_verify">
+        <item quantity="one">"Chưa đồng bộ thống kê sử dụng dữ liệu của nhà mạng trong %d ngày"</item>
+        <item quantity="other">"Chưa đồng bộ thống kê sử dụng dữ liệu của nhà mạng trong %d ngày"</item>
+    </plurals>
+    <plurals name="summary_result_absorbed_time_format">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="summary_result_lock_screen_format">
+        <item quantity="one">Khóa màn hình sau %d phút</item>
+        <item quantity="other">Khóa màn hình sau %d phút</item>
+    </plurals>
+    <plurals name="system_anti_fraud_dialog_countdown_unit">
+        <item quantity="one">(%ds)</item>
+        <item quantity="other">(%ds)</item>
+    </plurals>
+    <plurals name="system_check_content">
+        <item quantity="one">%1$d mục được bảo vệ</item>
+        <item quantity="other">%1$d mục được bảo vệ</item>
+    </plurals>
+    <plurals name="title_app_update_cn">
+        <item quantity="one"><Data>Cập nhật &lt;font color=#F22424&gt;%d&lt;/font&gt; ứng dụng</Data></item>
+        <item quantity="other"><Data>Cập nhật &lt;font color=#F22424&gt;%d&lt;/font&gt; ứng dụng</Data></item>
+    </plurals>
+    <plurals name="title_virus_clean">
+        <item quantity="one">Đã xóa %d virus</item>
+        <item quantity="other">Đã xóa %d virus</item>
+    </plurals>
+    <plurals name="title_virus_scan_model">
+        <item quantity="one">%d virus hoặc ứng dụng rủi ro</item>
+        <item quantity="other">%d virus hoặc ứng dụng rủi ro</item>
+    </plurals>
+    <plurals name="traffic_setting_app_count">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="uninstall_game_count_title">
+        <item quantity="one">"Chưa thêm %d trò chơi"</item>
+        <item quantity="other">"Chưa thêm %d trò chơi"</item>
+    </plurals>
+    <plurals name="unlock_set_unlock_pattern_summary_new">
+        <item quantity="one">Nối ít nhất %s điểm</item>
+        <item quantity="other">Nối ít nhất %s điểm</item>
+    </plurals>
+    <plurals name="unlock_set_unlock_pin_summary_new">
+        <item quantity="one">Nhập %s chữ số</item>
+        <item quantity="other">Nhập %s chữ số</item>
+    </plurals>
+    <plurals name="usage_type_power_consumption_ratio_hint_hour">
+        <item quantity="one">%dh</item>
+        <item quantity="other">%dh</item>
+    </plurals>
+    <plurals name="usage_type_power_consumption_ratio_hint_minute">
+        <item quantity="one">%dm</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="videobox_settings_manager_apps_count">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="videobox_settings_timing_bubble">
+        <item quantity="one">"Bạn đã xem video trong %d giờ rồi.\nHãy nghỉ ngơi!"</item>
+        <item quantity="other">Bạn đã xem video trong %d giờ rồi.\nHãy nghỉ ngơi!</item>
+    </plurals>
+    <plurals name="view_num">
+        <item quantity="one">%1$d lượt xem</item>
+        <item quantity="other">%1$d lượt xem</item>
+    </plurals>
+    <plurals name="virus_clear_dialog_content">
+        <item quantity="one">Xóa %d ứng dụng đã chọn?</item>
+        <item quantity="other">Xóa %d ứng dụng đã chọn?</item>
+    </plurals>
+    <plurals name="wakepath_allow_start_app_count">
+        <item quantity="one">Ứng dụng %s</item>
+        <item quantity="other">Các ứng dụng %s</item>
+    </plurals>
+    <plurals name="white_list_risk_app_header">
+        <item quantity="one">Ứng dụng nguy hiểm: %d</item>
+        <item quantity="other">Ứng dụng nguy hiểm: %d</item>
+    </plurals>
+    <plurals name="white_list_trojan_header">
+        <item quantity="one">Mã độc: %d</item>
+        <item quantity="other">Mã độc: %d</item>
+    </plurals>
+</resources>

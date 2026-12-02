@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="calibrate_delay_items">
+        <item>0 giây</item>
+        <item>10 giây</item>
+        <item>20 giây</item>
+        <item>30 giây</item>
+        <item>60 giây</item>
+        <item>120 giây</item>
+        <item>180 giây</item>
+    </string-array>
+    <string-array name="calibrate_sample_num_per_level_items">
+        <item>8 khung hình</item>
+        <item>10 khung hình</item>
+        <item>15 khung hình</item>
+        <item>20 khung hình</item>
+        <item>30 khung hình</item>
+    </string-array>
+    <string-array name="enroll_finger">
+        <item>Ngón cái</item>
+        <item>Ngón trỏ</item>
+        <item>Ngón giữa</item>
+        <item>Ngón áp út</item>
+        <item>Ngón út</item>
+    </string-array>
+    <string-array name="enroll_hand">
+        <item>Tay trái</item>
+        <item>Tay phải</item>
+    </string-array>
+    <string-array name="fingerprint_acquired_vendor">
+        <item>goodix base</item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item>Vùng vân tay trùng lặp</item>
+        <item>Ngón tay trùng lặp</item>
+        <item></item>
+    </string-array>
+    <string-array name="fingerprint_error_vendor">
+        <item>goodix error base</item>
+        <item>Phần cứng vân tay không khả dụng, quá nhiều điểm ảnh dưới mức bão hòa</item>
+        <item>Phần cứng vân tay không khả dụng, quá nhiều điểm ảnh vượt mức bão hòa</item>
+        <item>Phần cứng vân tay không khả dụng, giao tiếp SPI thất bại</item>
+    </string-array>
+    <string-array name="progress_sample_data_type_array">
+        <item>Dữ liệu thô</item>
+        <item>Dữ liệu hình ảnh</item>
+    </string-array>
+    <string-array name="progress_style_array">
+        <item>Phần trăm</item>
+        <item>Điểm số</item>
+    </string-array>
+    <string-array name="security_level_array_for_milan">
+        <item>Cao nhất</item>
+        <item>Khá cao</item>
+        <item>Bình thường</item>
+        <item>Khá thấp</item>
+        <item>Thấp nhất</item>
+    </string-array>
+    <string-array name="security_level_array_for_oswego_m">
+        <item>Cao</item>
+        <item>Trung bình</item>
+        <item>Thấp</item>
+    </string-array>
+</resources>

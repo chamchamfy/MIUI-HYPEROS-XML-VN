@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+	<string name="allow_backup_button_label">Sao lưu dữ liệu của tôi</string>
+	<string name="allow_restore_button_label">Khôi phục dữ liệu của tôi</string>
+	<string name="backup_confirm_text">Hệ thống yêu cầu sao lưu toàn bộ tất cả dữ liệu vào thiết bị máy tính để bàn được kết nối. Cho phép hành động này?\n\nNếu bản thân bạn không yêu cầu sao lưu, hãy chặn hoạt động.</string>
+	<string name="backup_confirm_title">sao lưu đầy đủ</string>
+	<string name="backup_enc_password_optional">Nếu bạn muốn mã hóa toàn bộ dữ liệu sao lưu, vui lòng nhập mật khẩu của bạn bên dưới:</string>
+	<string name="backup_enc_password_text">Vui lòng nhập mật khẩu được sử dụng để mã hóa toàn bộ dữ liệu sao lưu. Nếu để trống, mật khẩu sao lưu hiện tại của bạn sẽ được sử dụng:</string>
+	<string name="call_notification_answer_action">Trả lời</string>
+	<string name="call_notification_answer_video_action">Cuộc gọi video</string>
+	<string name="call_notification_decline_action">Từ chối</string>
+	<string name="call_notification_hang_up_action">Cúp máy</string>
+	<string name="call_notification_incoming_text">Cuộc gọi đến</string>
+	<string name="call_notification_ongoing_text">Cuộc gọi đi</string>
+	<string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
+	<string name="current_password_text">Vui lòng nhập mật khẩu sao lưu hiện tại của bạn bên dưới:</string>
+	<string name="deny_backup_button_label">Không có bản sao lưu</string>
+	<string name="deny_restore_button_label">Không khôi phục</string>
+	<string name="device_encryption_backup_text">Vui lòng nhập mật khẩu mã hóa thiết bị của bạn bên dưới. Mật khẩu này cũng được sử dụng để mã hóa các kho lưu trữ sao lưu.</string>
+	<string name="device_encryption_restore_text">Vui lòng nhập mật khẩu mã hóa thiết bị của bạn bên dưới.</string>
+	<string name="restore_confirm_text">Hệ thống yêu cầu khôi phục hoàn toàn tất cả dữ liệu từ thiết bị máy tính để bàn được kết nối. Cho phép hành động này?\n\nNếu bạn không tự yêu cầu khôi phục, hãy chặn thao tác này. Thao tác này sẽ ghi đè lên toàn bộ dữ liệu hiện có trên thiết bị!</string>
+	<string name="restore_confirm_title">Phục hồi hoàn toàn</string>
+	<string name="restore_enc_password_text">Nếu dữ liệu khôi phục được mã hóa, hãy nhập mật khẩu của bạn bên dưới:</string>
+	<string name="status_bar_notification_info_overflow">999+</string>
+	<string name="toast_backup_ended">Sao lưu hoàn tất</string>
+	<string name="toast_backup_started">Bắt đầu sao lưu...</string>
+	<string name="toast_restore_ended">Quá trình khôi phục đã kết thúc</string>
+	<string name="toast_restore_started">Bắt đầu khôi phục...</string>
+	<string name="toast_timeout">Hết thời gian hoạt động</string>
+</resources>

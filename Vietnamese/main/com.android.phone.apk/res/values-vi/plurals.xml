@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">1 giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Trong %d giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Trong %d phút</item>
+        <item quantity="other">Trong %d phút</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Vừa rồi</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="alert_dialog_exit_ecm">
+        <item quantity="other">Điện thoại sẽ ở chế độ Gọi lại Khẩn cấp khoảng %s phút. Khi ở chế độ này không có ứng dụng sử dụng kết nối dữ liệu nào có thể được sử dụng. Bạn có muốn thoát ra bây giờ?</item>
+        <item quantity="one">Điện thoại sẽ ở chế độ Gọi lại khẩn cấp trong %s phút. Khi ở chế độ này, không thể dùng bất kỳ ứng dụng nào sử dụng kết nối dữ liệu. Bạn có muốn thoát chế độ này ngay bây giờ không?</item>
+    </plurals>
+    <plurals name="alert_dialog_exit_ecm_without_data_restriction_hint">
+        <item quantity="other">"Điện thoại sẽ ở chế độ gọi lại khẩn cấp trong %s phút.
+Bạn có muốn thoát ngay?"</item>
+    </plurals>
+    <plurals name="alert_dialog_not_avaialble_in_ecm">
+        <item quantity="other">Tác vụ đã chọn không sẵn có trong khi ở chế độ Gọi lại Khẩn cấp. Điện thoại sẽ ở chế độ này trong vòng %s phút. Bạn có muốn thoát ngay bây giờ không?</item>
+        <item quantity="one">Tác vụ đã chọn không khả dụng khi ở chế độ Gọi lại khẩn cấp. Điện thoại sẽ ở chế độ này trong %s phút. Bạn có muốn thoát chế độ này ngay bây giờ không?</item>
+    </plurals>
+    <plurals name="auto_answer_summary_delay">
+        <item quantity="one">độ trễ: %d giây</item>
+        <item quantity="other">độ trễ: %d giây</item>
+    </plurals>
+    <plurals name="beidou_receiving">
+        <item quantity="one">Đang nhận (%ds)</item>
+        <item quantity="other">Đang nhận (%ds)</item>
+    </plurals>
+    <plurals name="beidou_sending">
+        <item quantity="one">Đang gửi (%ds)</item>
+        <item quantity="other">Đang gửi (%ds)</item>
+    </plurals>
+    <plurals name="call_record_add_white_list_over_reminder">
+        <item quantity="one">Bạn có thể thêm tối đa %s người, vui lòng chọn lại.</item>
+        <item quantity="other">Bạn có thể thêm tối đa %s người, vui lòng chọn lại.</item>
+    </plurals>
+    <plurals name="call_record_auto_whitelist_summary">
+        <item quantity="one">%d số</item>
+        <item quantity="other">%d số</item>
+    </plurals>
+    <plurals name="call_remove_exception_numbers_confirm">
+        <item quantity="one">%d số sẽ bị xóa.</item>
+        <item quantity="other">%d số sẽ bị xóa.</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">%s ngày</item>
+        <item quantity="other">%s ngày</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Nửa giờ trước</item>
+    </plurals>
+    <plurals name="hour">
+        <item quantity="one">%s giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Trong 1 giờ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Trong nửa giờ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Ngay lập tức</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">trong %d phút</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Vừa rồi</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d mục đã chọn</item>
+        <item quantity="other">%d mục đã chọn</item>
+    </plurals>
+    <plurals name="miuix_indexer_selected">
+        <item quantity="one">Đã chọn %1$d mục</item>
+        <item quantity="other">Đã chọn %1$d mục</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="phone_in_ecm_notification_time">
+        <item quantity="other">Không có kết nối dữ liệu trong %s phút</item>
+        <item quantity="one">Không có kết nối dữ liệu trong %s phút</item>
+    </plurals>
+    <plurals name="pin_attempts">
+        <item quantity="one">"\n%d lần thử còn lại."</item>
+        <item quantity="other">"\n%d lần thử còn lại."</item>
+    </plurals>
+    <plurals name="satellite_low_battery_turn_off_message">
+        <item quantity="one">Pin yếu. Liên lạc vệ tinh Tiantong sẽ tắt trong %ds.</item>
+        <item quantity="other">Pin yếu. Liên lạc vệ tinh Tiantong sẽ tắt trong %ds.</item>
+    </plurals>
+    <plurals name="satellite_pa_megathermal_turn_off_message">
+        <item quantity="one">Thiết bị quá nóng. Liên lạc vệ tinh sẽ tắt trong %d giây.</item>
+        <item quantity="other">Thiết bị quá nóng. Liên lạc vệ tinh sẽ tắt trong %d giây.</item>
+    </plurals>
+    <plurals name="satellite_privacy_withdrawal_dialog_disable_negative">
+        <item quantity="one">Hủy dịch vụ (%ds)</item>
+        <item quantity="other">Hủy dịch vụ (%ds)</item>
+    </plurals>
+    <plurals name="wifi_tether_connected_summary">
+        <item quantity="other">%1$d thiết bị được kết nối</item>
+        <item quantity="one">%1$d thiết bị được kết nối</item>
+    </plurals>
+</resources>

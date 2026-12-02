@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="browser_url_add_pop">
+        <item>Thêm trang web thủ công</item>
+        <item>Chọn từ lịch sử duyệt</item>
+    </string-array>
+    <string-array name="data_net_usage_number">
+        <item>Không đặt giới hạn</item>
+        <item>100M</item>
+        <item>200M</item>
+        <item>500M</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="item_download_limit_drop">
+        <item>Không cho phép tải xuống</item>
+        <item>Chỉ cho phép ứng dụng phù hợp với độ tuổi</item>
+        <item>Không hạn chế</item>
+    </string-array>
+    <string-array name="item_visit_limit_drop">
+        <item>Chỉ nội dung phù hợp với độ tuổi</item>
+        <item>Không hạn chế</item>
+    </string-array>
+    <string-array name="msc_password_types">
+        <item>Mẫu</item>
+        <item>PIN</item>
+        <item>Mật khẩu</item>
+    </string-array>
+    <string-array name="parent_center_item_array">
+        <item>Quản lý ứng dụng</item>
+        <item>Quản lý thời gian</item>
+        <item>Cài đặt mạng</item>
+        <item>Bảo vệ an toàn</item>
+        <item>Chế độ bảo vệ mắt</item>
+        <item>Thêm cài đặt</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string-array name="pwd_questions">
+        <item>"Quyển sách yêu thích của bạn là gì?"</item>
+        <item>Chuyến đi yêu thích của bạn khi còn nhỏ là gì?</item>
+        <item>Giáo viên nào để lại ấn tượng sâu sắc nhất với bạn?</item>
+        <item>Bạn giỏi môn thể thao nào nhất?</item>
+        <item>"Món thủ công yêu thích mà bạn từng làm là gì?"</item>
+        <item>"Món ăn tự nấu yêu thích của bạn là gì?"</item>
+    </string-array>
+</resources>
