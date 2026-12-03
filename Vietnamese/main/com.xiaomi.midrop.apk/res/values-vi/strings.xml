@@ -269,8 +269,6 @@
     <string name="columbus_reward_style_speed_confirm">Tiếp tục</string>
     <string name="columbus_skip_ad">Bỏ qua</string>
     <string name="columbus_skip_ad_time">Bỏ qua (%d)</string>
-    <string name="com.google.firebase.crashlytics.mapping_file_id">285e4b4512dd4aecbc38cd396024a772</string>
-    <string name="com.miapm.build_id">3c958a5a5242485abe043fd80f386ec6</string>
     <string name="common_google_play_services_enable_button">Bật</string>
     <string name="common_google_play_services_enable_text">"%1$s sẽ không hoạt động trừ khi bạn bật dịch vụ của Google Play."</string>
     <string name="common_google_play_services_enable_title">Bật dịch vụ của Google Play</string>
@@ -428,7 +426,6 @@
     <string name="findpage_loading_failed_hint">Đã xảy ra lỗi mạng. Làm mới để thử lại.</string>
     <string name="findpage_loading_hint">Chờ một chút</string>
     <string name="fine_location_request_details">Cho phép ShareMe truy cập vị trí chính xác của bạn để tìm và kết nối với các thiết bị ở gần</string>
-    <string name="firebase_database_url">https://mi-drop-global.firebaseio.com</string>
     <string name="free_flow_update">Cập nhật</string>
     <string name="ftp_account_req_notice">Tên người dùng và mật khẩu phân biệt chữ hoa chữ thường và phải chứa từ %1$d-%2$d ký tự. Bạn có thể kết hợp chữ cái tiếng Anh, ký hiệu đặc biệt và số.</string>
     <string name="ftp_anonymous_login">Đăng nhập ẩn danh</string>
@@ -447,10 +444,6 @@
     <string name="gbk_summary">Mã hóa mặc định Windows tiếng Trung giản thể</string>
     <string name="gbk_title">GBK</string>
     <string name="getting_ready">Đang tối ưu hóa kết nối…</string>
-    <string name="google_api_key">AIzaSyDLS-EnDdm_Lq7Ps1KpO7h3pbLWona6TUQ</string>
-    <string name="google_crash_reporting_api_key">AIzaSyDLS-EnDdm_Lq7Ps1KpO7h3pbLWona6TUQ</string>
-    <string name="google_play_link">https://play.google.com/store/apps/details?id=com.xiaomi.midrop&amp;referrer=utm_source%3Dspeedshare</string>
-    <string name="google_storage_bucket">mi-drop-global.appspot.com</string>
     <string name="gps_prompt_context">Tải xuống bằng mạng di động?</string>
     <string name="gps_prompt_title">Mẹo</string>
     <string name="have_lucky_draw">Bạn vẫn còn một cơ hội!</string>
@@ -1146,7 +1139,6 @@
     <string name="upgrade_package_request_dialog_message">So sánh phiên bản ứng dụng trên thiết bị của bạn trong quá trình truyền này để nhận bản cập nhật mà không cần kết nối internet.</string>
     <string name="upgrade_package_request_dialog_rejected_status">Đã từ chối</string>
     <string name="upgrade_package_request_dialog_waiting_status">Đang đợi người kia chấp nhận</string>
-    <string name="user_agreement_url">http://h5.app.intl.miui.com/midrop/software-license-and-user-agreement-en.html</string>
     <string name="user_experience_agree">Tham gia</string>
     <string name="user_experience_disagree">Không, cảm ơn</string>
     <string name="user_experience_title">Chương trình Trải nghiệm Người dùng</string>

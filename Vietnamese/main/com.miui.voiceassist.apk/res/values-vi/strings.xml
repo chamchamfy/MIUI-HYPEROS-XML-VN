@@ -885,12 +885,10 @@
     <string name="create_training_failed_warning">Tạo thất bại! Vui lòng thử lại sau.</string>
     <string name="create_tts_fail">Không thể huấn luyện</string>
     <string name="cta_grant_optional_permissions_desc">cung cấp dịch vụ tìm kiếm ảnh và video và hỏi đáp; cung cấp dịch vụ tìm kiếm ảnh và video và hỏi đáp; Cung cấp dịch vụ tìm kiếm nội dung SMS và hỏi đáp; Đối với việc cung cấp dịch vụ gửi tin nhắn thoại; cung cấp dịch vụ tìm kiếm nội dung âm thanh và hỏi đáp; Nó được sử dụng để cung cấp các dịch vụ tìm kiếm nội dung ghi chú và hỏi đáp; Để cung cấp các dịch vụ như tạo, sửa đổi, truy vấn và xóa lịch biểu; để cung cấp thời tiết, điều hướng, Bluetooth và các dịch vụ liên quan khác dựa trên vị trí; Nó được sử dụng để cung cấp các dịch vụ như cuộc gọi thoại và yêu cầu liên hệ; Nó được sử dụng để cung cấp các dịch vụ như cuộc gọi thoại; Nó được sử dụng để cung cấp các dịch vụ như cuộc gọi gọi thoại và liên hệ phù hợp</string>
-    <string name="cta_privacy_policy">https://privacy.mi.com/xiaomihyperxiaoai/zh_CN/</string>
     <string name="cta_purpose">Chào mừng đến với Mi AI! Ứng dụng này cho phép bạn sử dụng lệnh giọng nói để truy cập thông tin và dịch vụ.</string>
     <string name="cta_purpose_new">Với Xiaomi Hyper XiaoAi, bạn có thể kiểm tra thông tin và truy cập dịch vụ qua nhập liệu giọng nói, Nhận diện màn hình AI và nhiều hơn nữa.</string>
     <string name="cta_required_permissions_desc">để cung cấp tính năng nhập liệu giọng nói; để hiển thị văn bản trên màn hình và nhận diện hình ảnh</string>
     <string name="cta_required_permissions_desc_new">Để cung cấp dịch vụ nhập liệu giọng nói; Để nhận diện văn bản và hình ảnh trên màn hình</string>
-    <string name="cta_user_agreement">https://cnbj1.fds.api.xiaomi.com/aife/et/land/ipw1scet.html</string>
     <string name="cur_version">Phiên bản hiện tại</string>
     <string name="current_app_no_support_toast">Xiao Ai hiện chưa hỗ trợ hỏi đáp cho ứng dụng này, đang cố gắng hỗ trợ sớm nhất</string>
     <string name="current_location_city">Vị trí hiện tại: %1$s</string>
@@ -4091,7 +4089,6 @@
     <string name="wechat_voice_control_dual_app_unsupported">Chế độ ứng dụng kép không hỗ trợ điều khiển giọng nói WeChat</string>
     <string name="wechat_voice_control_overlay_default_text">Đang xử lý WeChat</string>
     <string name="wechat_voice_control_permission_msg">Cần quyền kiểm soát giọng nói WeChat. Bạn có muốn vào Cài đặt Quyền riêng tư để bật nó không?</string>
-    <string name="wechat_voice_control_terms_url">https://support.weixin.qq.com/cgi-bin/mmsupportacctnodeweb-bin/pages/HBS2pZuIGJqUG0cC</string>
     <string name="wednesday">Thứ Tư</string>
     <string name="wednesday_short">Thứ 4</string>
     <string name="wednesday_shortest">Th 4</string>

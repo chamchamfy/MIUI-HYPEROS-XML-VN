@@ -3195,8 +3195,6 @@
     <string name="notification_safemode_description_exit">"Hãy chắc chắn làm theo các mẹo khắc phục sự cố được cung cấp trong thông báo trước khi thoát Chế độ an toàn. Nếu không, thiết bị của bạn có thể vào Chế độ an toàn một lần nữa."</string>
     <string name="notification_safemode_description_presafemode">Đã xóa dữ liệu giao diện hệ thống và Chủ đề thành công. Bạn có thể sử dụng thiết bị bình thường.</string>
     <string name="notification_safemode_description_safemode">Thiết bị của bạn đang ở Chế độ an toàn. Chạm để xem cách khôi phục giao diện hệ thống.</string>
-    <string name="notification_safemode_reset_url_cn">https://web.vip.miui.com/page/info/mio/mio/detail?postId=46501464</string>
-    <string name="notification_safemode_reset_url_gl">https://new.c.mi.com/global/post/1320600</string>
     <string name="notification_safemode_title_exit">Thoát Chế độ an toàn</string>
     <string name="notification_safemode_title_presafemode">Giao diện hệ thống đã được khôi phục</string>
     <string name="notification_safemode_title_safemode">Thông báo về việc khắc phục sự cố giao diện hệ thống bị lỗi</string>

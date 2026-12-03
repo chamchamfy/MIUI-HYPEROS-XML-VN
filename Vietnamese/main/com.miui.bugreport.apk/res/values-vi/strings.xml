@@ -267,8 +267,6 @@
     <string name="close">Đóng</string>
     <string name="close_feedback_main">Ẩn</string>
     <string name="collect_diagnosis_log">Thu thập nhật ký</string>
-    <string name="com.google.firebase.crashlytics.mapping_file_id">E55f04ed726048fdb755d92ae88f303e</string>
-    <string name="com.google.firebase.crashlytics.version_control_info">"repositories {\n  system: GIT\n  local_root_path: \"$PROJECT_DIR\"\n  revision: \"ee3daf31ef39514001f11be04e268c2127b79ce2\"\n}\n"</string>
     <string name="common_google_play_services_enable_button">Bật</string>
     <string name="common_google_play_services_enable_text">"%1$s sẽ không hoạt động trừ khi bạn bật dịch vụ Google Play."</string>
     <string name="common_google_play_services_enable_title">Bật dịch vụ Google Play</string>
@@ -632,11 +630,7 @@
     <string name="get_phone_bind_exceed_limit">Bạn không thể liên kết 3 Tài khoản Mi bằng một số điện thoại. Không thể thêm tài khoản mới.</string>
     <string name="get_phone_verifycode_exceed_limit">Quá nhiều mã xác minh được gửi đến số điện thoại này. Vui lòng chờ sau 24 giờ và thử lại.</string>
     <string name="getverifycode_seconde">Giây</string>
-    <string name="google_api_key">AIzaSyAieDyd1HJGGzRh8EnQDpvDnU9saCtY3is</string>
-    <string name="google_application_id" />
-    <string name="google_crash_reporting_api_key">AIzaSyAieDyd1HJGGzRh8EnQDpvDnU9saCtY3is</string>
     <string name="google_login_btn_content_description">Đăng nhập bằng Google</string>
-    <string name="google_storage_bucket">Feedback-a76f1.appspot.</string>
     <string name="goon_feedback_main">Tiếp tục</string>
     <string name="goto_sign_up">Tạo tài khoản</string>
     <string name="header_help">Trợ giúp</string>
@@ -961,7 +955,6 @@
     <string name="module_communication">Giao tiếp</string>
     <string name="module_connectivity">Khả năng kết nối</string>
     <string name="module_data">Bộ nhớ &amp; Ứng dụng kép</string>
-    <string name="module_default_json">[{\"packageName\":\"com.miui.device.reboot\",\"problemType\":12,\"isForceShow\":1,\"parentType\":0,\"title\":\"Crashes &amp; reboots\",\"categoryId\":1,\"order\":1},{\"packageName\":\"com.miui.Theraml\",\"problemType\":274,\"isForceShow\":1,\"parentType\":0,\"title\":\"Heating\",\"categoryId\":1,\"order\":2},{\"packageName\":\"com.miui.device.signal\",\"problemType\":14,\"isForceShow\":1,\"parentType\":0,\"title\":\"Mobile networks\",\"categoryId\":2,\"order\":1},{\"packageName\":\"com.miui.device.wifi\",\"problemType\":15,\"isForceShow\":1,\"parentType\":0,\"title\":\"Wi-Fi\",\"categoryId\":2,\"order\":2},{\"packageName\":\"com.miui.device.other\",\"problemType\":17,\"isForceShow\":1,\"parentType\":0,\"title\":\"Other errors\",\"categoryId\":10,\"order\":2}]</string>
     <string name="module_desktop">Màn hình chính &amp; cài đặt</string>
     <string name="module_finance">Tài chính &amp; Mi Wallet</string>
     <string name="module_google_apps">Ứng dụng Google</string>
@@ -1465,7 +1458,7 @@
     <string name="plus_one_submit_dialog_not_show_again">Nhớ tùy chọn</string>
     <string name="pm">Buổi chiều</string>
     <string name="post_miui_bbs_failed">"Không thể đăng lên Diễn đàn MIUI"</string>
-    <string name="preference_copied">Đã sao chép \"%1$s\" vào 클립보드 (bộ nhớ tạm).</string>
+    <string name="preference_copied">Đã sao chép \"%1$s\" vào bộ nhớ tạm.</string>
     <string name="previous">Trước</string>
     <string name="privacy_category_title">Quyền riêng tư</string>
     <string name="privacy_policy_title">Chính sách quyền riêng tư</string>

@@ -1503,7 +1503,6 @@
     <string name="cta_dialog_message_check_3rd">Theo quy định của Trung Quốc về phạm vi thông tin cá nhân cần thiết cho các loại ứng dụng Internet di động phổ biến, các tính năng cơ bản của Mi Browser bao gồm &lt;font color=#787E96&gt;tìm kiếm, duyệt nội dung, tải xuống và tính năng bảo mật&lt;/font&gt;. Nếu bạn nhấn &lt;font color=#787E96&gt;“Đồng ý”&lt;/font&gt; bên dưới, điều này có nghĩa là bạn đồng ý với việc chúng tôi thu thập và xử lý thông tin cá nhân cần thiết để cung cấp các dịch vụ trình duyệt cơ bản.</string>
     <string name="cta_dialog_message_check_3rd_disagree">Theo quy định của Trung Quốc về phạm vi thông tin cá nhân cần thiết cho các loại ứng dụng Internet di động phổ biến, các tính năng cơ bản của Mi Browser bao gồm &lt;font color=#333e64&gt;tìm kiếm, duyệt nội dung, tải xuống và tính năng bảo mật&lt;/font&gt;. Bằng cách nhấn &lt;font color=#333e64&gt;“Đồng ý”&lt;/font&gt; bên dưới, bạn đồng ý với việc chúng tôi thu thập và xử lý thông tin cá nhân cần thiết để cung cấp các dịch vụ trình duyệt cơ bản. Ngoài ra, bạn có thể nhấn “Không đồng ý” để thoát khỏi ứng dụng ngay bây giờ.</string>
     <string name="cta_dialog_message_check_4th">Nếu bạn chọn &lt;font color=#787E96&gt;“Không đồng ý”&lt;/font&gt;, ứng dụng này sẽ chuyển sang &lt;font color=#787E96&gt;Chế độ Cơ bản&lt;/font&gt;, qua đó bạn có thể sử dụng các tính năng tìm kiếm và bảo mật cơ bản. Bạn cũng có thể chọn thoát.</string>
-    <string name="cta_dialog_message_rules_url">http://www.gov.cn/zhengce/zhengceku/2021-03/23/content_5595088.htm</string>
     <string name="cta_dialog_reconfirm_desc">Nếu bạn không đồng ý với hướng dẫn bảo vệ thông tin cá nhân của chúng tôi, bạn sẽ không thể sử dụng tất cả các tính năng và dịch vụ của Mi Browser. Bạn có thể sử dụng Chế độ Cơ bản hoặc thoát Mi Browser.</string>
     <string name="cta_dialog_reconfirm_negative_btn">Sử dụng Chế độ Cơ bản</string>
     <string name="cta_dialog_reconfirm_title">Chú ý</string>
@@ -2401,7 +2400,6 @@
     <string name="general__shared__about_us">Về chúng tôi</string>
     <string name="general__shared__account_change">Tài khoản bất thường, vui lòng đăng nhập lại và thử lại</string>
     <string name="general__shared__acknowledgements">Ghi nhận</string>
-    <string name="general__shared__acknowledgements_url">http://book.duokan.com</string>
     <string name="general__shared__ad">Quảng cáo</string>
     <string name="general__shared__ad_bytedance">Quảng cáo Chuanshanjia</string>
     <string name="general__shared__ad_detail">Nhấn vào thẻ để xem chi tiết</string>

@@ -7045,7 +7045,6 @@
     <string name="keyguard_right_function_title">Bên phải</string>
     <string name="keyguard_security_setting_others">Khác</string>
     <string name="keyguard_security_setting_privacy_policy">Chính sách quyền riêng tư</string>
-    <string name="keyguard_setting_privacy_policy_url">http://www.miui.com/res/doc/privacy.html?region=%1$s&amp;lang=%2$s</string>
     <string name="keyguard_shortcut_summary">Đặt lối tắt cho 2 ứng dụng trên Màn hình khóa</string>
     <string name="keyguard_shortcut_title">Lối tắt Màn hình khóa</string>
     <string name="keyguard_vertical_clock_title">Đồng hồ dọc</string>
@@ -11678,7 +11677,6 @@
     <string name="right_hearing_aid">Máy trợ thính bên phải</string>
     <string name="right_shoulder_key">Phải</string>
     <string name="ring_to_you">Nhạc chuông tùy chỉnh</string>
-    <string name="ring_to_you_address">http://ringtoyou.kt.com</string>
     <string name="ring_to_you_info">Thiết lập nhạc chuông tùy chỉnh mà người khác sẽ nghe thấy trước khi bạn nhấc máy</string>
     <string name="ring_volume_option_title">Nhạc chuông</string>
     <string name="ring_volume_title">Âm lượng chuông</string>

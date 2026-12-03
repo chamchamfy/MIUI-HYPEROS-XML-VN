@@ -505,9 +505,6 @@
     <string name="dock_agree">Đặt</string>
     <string name="dock_content_text">"Đưa biểu tượng màn hình chính của Tin nhắn về vị trí mặc định để tìm kiếm nhanh chóng và dễ dàng. Đặt trên Màn hình chính ngay bây giờ?"</string>
     <string name="dock_disagree">Để sau</string>
-    <string name="domain_id">Https://id-fcm.sms.intl.xiaomi.com/</string>
-    <string name="domain_in">Https://in-fcm.sms.intl.xiaomi.com/</string>
-    <string name="domain_ru">Https://ru-fcm.sms.intl.xiaomi.com/</string>
     <string name="done">Hoàn tất</string>
     <string name="downlink_dialog_illegal_phoneno_tip">Nhập số điện thoại hợp lệ</string>
     <string name="downlink_dialog_input_phoneno_tip">Nhập số điện thoại của bạn</string>
@@ -785,12 +782,10 @@
     <string name="hybrid_try_again">Thử lại</string>
     <string name="i_know">Đã hiểu</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
-    <string name="id_yellow_page_host">https://sgp-api.huangye.intl.miui.com</string>
     <string name="ignore">Để sau</string>
     <string name="imageview_ad">Quảng cáo</string>
     <string name="importing_progress_private_message">Đang nhập…</string>
     <string name="in_sms">Tin nhắn</string>
-    <string name="in_yellow_page_host">https://global.api.huangye.miui.com</string>
     <string name="installed_google_message_promo_content">Xiaomi khuyến nghị sử dụng Tin nhắn của Google. Mở Tin nhắn để chia sẻ ảnh chất lượng cao, trò chuyện trên Wi-Fi, v.v.</string>
     <string name="installed_google_message_promo_title">Mở Message để trò chuyện tốt hơn</string>
     <string name="insufficient_drm_rights">Phát hiện không đủ quyền DRM.</string>

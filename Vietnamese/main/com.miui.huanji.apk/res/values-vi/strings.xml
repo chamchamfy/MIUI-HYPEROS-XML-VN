@@ -255,7 +255,6 @@
     <string name="collect_content">Nội dung đã thu thập</string>
     <string name="collect_situation">Trạng thái bộ sưu tập</string>
     <string name="collected">Đã thu thập</string>
-    <string name="com.google.firebase.crashlytics.mapping_file_id">9a26550f566248ada5ce83e2953dca03</string>
     <string name="com_mi_liveassistant">Trợ lý phát trực tiếp</string>
     <string name="com_miui_calculator">Máy tính</string>
     <string name="com_miui_cleanmaster">Dọn dẹp</string>
@@ -460,9 +459,6 @@
     <string name="friday_short">T6</string>
     <string name="friday_shortest">T6</string>
     <string name="get_known_tip">Thử lại</string>
-    <string name="google_api_key">AIzaSyD6F7XmMed-j-4aOCnRbdD3H2yJJkS8AD8</string>
-    <string name="google_crash_reporting_api_key">AIzaSyD6F7XmMed-j-4aOCnRbdD3H2yJJkS8AD8</string>
-    <string name="google_storage_bucket">Mi-huanji.appspot.com</string>
     <string name="group_info_scanning">Đang tính toán…</string>
     <string name="guest_connect_dialog_ensure_text">Kết nối</string>
     <string name="guest_connect_dialog_fail_message">"Không thể kết nối. Hãy thử lại."</string>

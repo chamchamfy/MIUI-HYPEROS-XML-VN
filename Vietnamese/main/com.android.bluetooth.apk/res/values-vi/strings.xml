@@ -216,7 +216,6 @@
     <string name="clearable_edittext_clear_description">Xóa</string>
     <string name="close">Đóng</string>
     <string name="close_broadcast_audio">Dừng</string>
-    <string name="config_apmLearnMoreLink">https://support.google.com/pixelphone/answer/12639358</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />

@@ -1191,7 +1191,6 @@
     <string name="jump_market_dialog_message">Tính năng này không được hỗ trợ bởi khung hệ thống. Bạn có thể cập nhật nó trong GetApps. Mở GetApps ngay bây giờ?</string>
     <string name="jump_market_dialog_title">Chú ý</string>
     <string name="keyguard_security_setting_privacy_policy">Chính sách quyền riêng tư</string>
-    <string name="keyguard_setting_privacy_policy_url">http://www.miui.com/res/doc/privacy.html?region=%1$s&amp;lang=%2$s</string>
     <string name="km_synergy_error">Kết nối hết thời gian chờ. Hãy đảm bảo Bluetooth và Wi-Fi đã được bật trên cả hai thiết bị và chúng nằm trong phạm vi kết nối.</string>
     <string name="km_synergy_error_china">Kết nối hết thời gian chờ. Hãy đảm bảo Bluetooth và WLAN đã được bật trên cả hai thiết bị và chúng nằm trong phạm vi kết nối.</string>
     <string name="launch_rational">Phải cấp quyền truy cập máy ảnh để mở máy ảnh</string>
@@ -1753,7 +1752,6 @@
     <string name="progress_notification_downloaded">Tải xuống hoàn tất</string>
     <string name="progress_notification_downloading">Tiến độ: %d%%</string>
     <string name="progress_notification_name">Đang tải xuống trình cắm</string>
-    <string name="project_id">Milink-73be7</string>
     <string name="prompt_camera_associate_failed">Không thể kết nối</string>
     <string name="prompt_camera_disassociate">Đã ngắt kết nối</string>
     <string name="prompt_camera_guide">Camera %s khả dụng</string>

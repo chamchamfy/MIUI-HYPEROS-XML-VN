@@ -613,8 +613,6 @@
     <string name="midnight">Đêm</string>
     <string name="miui_autologin_bar_error">"Không thể đăng nhập"</string>
     <string name="miui_autologin_bar_title">Đăng nhập bằng Tài khoản Xiaomi</string>
-    <string name="miui_privacy_policy_url" formatted="false">https://www.miui.com/res/doc/privacy.html?region=%s&amp;lang=%s</string>
-    <string name="miui_user_agreement_url">https://www.miui.com/res/doc/eula/%s.html</string>
     <string name="miuix_access_state_desc">Đã chọn</string>
     <string name="miuix_accessibility_title">Tiêu đề</string>
     <string name="miuix_alphabet_indexer_name">Thanh lựa chọn</string>

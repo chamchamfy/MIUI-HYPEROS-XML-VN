@@ -83,7 +83,6 @@
     <string name="abnormal_consume_type_wakelock">"Hệ thống không thể ngủ"</string>
     <string name="about_autostart">Về tự động khởi động</string>
     <string name="about_autostart_gloabl">Về tự động khởi động nền</string>
-    <string name="about_securitycenter_icp">ICP备案号：京ICP备10046444号-61A，京ICP备10046444号-62A，京ICP备10046444号-63A，京ICP备10046444号-69A，京ICP备10046444号-97A &gt;</string>
     <string name="about_securitycenter_phne">Tổng đài chăm sóc khách hàng: 400–100–5678</string>
     <string name="about_securitycenter_title">Về Bảo mật</string>
     <string name="ac_enter_applock">Mở khóa ứng dụng</string>
@@ -529,7 +528,6 @@
     <string name="app_isolate_func_closing">Đang tắt…</string>
     <string name="app_isolate_func_opening">Đang bật…</string>
     <string name="app_lock_face_error_to_try">Chạm vào biểu tượng khuôn mặt để sử dụng mở khóa bằng khuôn mặt</string>
-    <string name="app_lock_mixed_char">"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890 -@#%^$&amp;*_!.,?;'/~"</string>
     <string name="app_lock_pwd">Nhập mật khẩu để mở khóa</string>
     <string name="app_lock_pwd_forget">Quên mật khẩu</string>
     <string name="app_lock_pwd_or_finger">Mở khóa bằng mật khẩu hoặc vân tay</string>
@@ -1740,17 +1738,6 @@
     <string name="cpu_usage_view_action_btn_text">Nhấn để xem</string>
     <string name="create_gamebooster_destop">Tạo lối tắt màn hình chính thành công</string>
     <string name="create_shortcut">Tạo lối tắt màn hình chính cho Game Turbo</string>
-    <string name="create_table_aaid">TẠO BẢNG AAID( _id SỐ NGUYÊN KHÓA CHÍNH TĂNG TỰ ĐỘNG, package_name VĂN BẢN KHÔNG NULL, aaid VĂN BẢN KHÔNG NULL );</string>
-    <string name="create_table_keyword">TẠO BẢNG keyword( _id SỐ NGUYÊN KHÓA CHÍNH TĂNG TỰ ĐỘNG, data VĂN BẢN MẶC ĐỊNH NULL, type SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 1, cloudUid VĂN BẢN MẶC ĐỊNH NULL, sim_id SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 1 );</string>
-    <string name="create_table_mode">TẠO BẢNG mode( _id SỐ NGUYÊN KHÓA CHÍNH TĂNG TỰ ĐỘNG, name VĂN BẢN MẶC ĐỊNH NULL, state VĂN BẢN MẶC ĐỊNH NULL );</string>
-    <string name="create_table_oaid">TẠO BẢNG OAID( _id SỐ NGUYÊN KHÓA CHÍNH TĂNG TỰ ĐỘNG, oaid VĂN BẢN KHÔNG NULL );</string>
-    <string name="create_table_phonelist">TẠO BẢNG phone_list( _id SỐ NGUYÊN KHÓA CHÍNH TĂNG TỰ ĐỘNG, number VĂN BẢN MẶC ĐỊNH NULL, display_number VĂN BẢN MẶC ĐỊNH NULL, notes VĂN BẢN MẶC ĐỊNH NULL, state SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 0, isdisplay SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 1, type SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 1, cloudUid VĂN BẢN MẶC ĐỊNH NULL, sync_dirty SỐ NGUYÊN MẶC ĐỊNH 0, e_tag VĂN BẢN MẶC ĐỊNH NULL, record_id VĂN BẢN MẶC ĐỊNH NULL, location SỐ NGUYÊN MẶC ĐỊNH 0, sim_id SỐ NGUYÊN KHÔNG NULL MẶC ĐỊNH 1 );</string>
-    <string name="create_table_report_sms">TẠO BẢNG reportSms( id TEXT NOT NULL );</string>
-    <string name="create_table_report_sms_pending">TẠO BẢNG reportSmsPending( id TEXT NOT NULL, address TEXT, body TEXT, date TEXT );</string>
-    <string name="create_table_sim">TẠO BẢNG sim( _id INTEGER PRIMARY KEY AUTOINCREMENT, sim_id TEXT NOT NULL, call_wait TEXT DEFAULT -1, name TEXT DEFAULT NULL, backsound_mode INTEGER DEFAULT 0 );</string>
-    <string name="create_table_thirddesktop">TẠO BẢNG THIRD_DESKTOP( _id INTEGER PRIMARY KEY AUTOINCREMENT, package_name TEXT NOT NULL, application_name TEXT NOT NULL, type INTEGER NOT NULL );</string>
-    <string name="create_table_vaid">TẠO BẢNG VAID( _id INTEGER PRIMARY KEY AUTOINCREMENT, package_name TEXT NOT NULL, vaid TEXT NOT NULL );</string>
-    <string name="create_talbe_fwlog">CREATE TABLE fwlog( _id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT DEFAULT NULL, date INTEGER NOT NULL DEFAULT 0, type INTEGER NOT NULL DEFAULT 0, reason INTEGER NOT NULL DEFAULT 0, data1 TEXT DEFAULT NULL, data2 TEXT DEFAULT NULL, read INTEGER NOT NULL DEFAULT 0, simid TEXT DEFAULT -1, mode INTEGER NOT NULL DEFAULT 0, callType INTEGER NOT NULL DEFAULT 0 );</string>
     <string name="cs_camera_bubble"><annotation value="switchCamera" key="action">Nhấn để chuyển</annotation></string>
     <string name="cs_close_vt_camera_first_tips">"Không thể sử dụng tính năng này khi đang dùng camera đa thiết bị"</string>
     <string name="cs_color_sense">Nhiệt độ màu</string>
@@ -2221,8 +2208,6 @@
     <string name="ew_emergency_title">Thẻ y tế</string>
     <string name="ew_first_start_network_title">Điều khoản và điều kiện</string>
     <string name="ew_get_location">Xác định vị trí</string>
-    <string name="ew_global_default_signature">EEWS BMKG</string>
-    <string name="ew_global_service_scope_external_link">https://embed.sec.miui.com/earthquake-early-warning/support-city</string>
     <string name="ew_global_signature">Thông tin do EEWS BMKG cung cấp\nHỗ trợ kỹ thuật bởi Xiaomi &amp; ICL</string>
     <string name="ew_global_signature_template">Thông tin do %s cung cấp\nHỗ trợ kỹ thuật bởi Xiaomi &amp; ICL</string>
     <string name="ew_guide_law_agree">Đồng ý</string>
@@ -3246,7 +3231,6 @@
     <string name="gb_perf_network_xunyou_load_failed">Tải thất bại, vui lòng thử lại sau</string>
     <string name="gb_perf_network_xunyou_login">Đăng nhập</string>
     <string name="gb_perf_network_xunyou_open">Kích hoạt</string>
-    <string name="gb_perf_network_xunyou_privacy_deeplink">https://xunyou.mobi/article-4557.html</string>
     <string name="gb_perf_network_xunyou_privacy_link">Chính sách bảo mật</string>
     <string name="gb_perf_network_xunyou_renew">Gia hạn</string>
     <string name="gb_perf_network_xunyou_status_active">Đã kích hoạt</string>
@@ -3525,7 +3509,6 @@
     <string name="go_to_send">Gửi</string>
     <string name="go_to_setting">Cài đặt</string>
     <string name="go_to_setting_fingerprint">Cài đặt</string>
-    <string name="google_api_key">AIzaSyCLTk-WlTTx8UwHK2EdapM_Pu-CiQHYaio</string>
     <string name="google_base_app_fail">Không thể tải xuống. Kiểm tra xem Bảo mật đã được cấp quyền kết nối mạng chưa.</string>
     <string name="google_base_app_install_choice">Ứng dụng yêu cầu Google Services Framework để hoạt động bình thường, tải xuống và cài đặt?</string>
     <string name="google_base_app_installed">Cài đặt thành công</string>
@@ -3534,8 +3517,6 @@
     <string name="google_base_app_timeout">Phiên đã hết thời gian. Hãy chờ một phút hoặc hai phút và thử lại.</string>
     <string name="google_base_app_title">Đang cài đặt Google services</string>
     <string name="google_base_app_toast">Google Services Framework đang được cài đặt trong nền. Hãy chờ một phút hoặc hai phút và thử lại.</string>
-    <string name="google_crash_reporting_api_key">AIzaSyCLTk-WlTTx8UwHK2EdapM_Pu-CiQHYaio</string>
-    <string name="google_storage_bucket">security-center-89b35.appspot.com</string>
     <string name="grant_dialog_button_allow_onetime">Một lần</string>
     <string name="grant_dialog_button_deny_and_dont_ask_again">Từ chối và không hỏi lại</string>
     <string name="grant_dialog_button_onetime">Cho phép một lần</string>
@@ -3961,7 +3942,6 @@
     <string name="lucky_max_chat_title">Từ QQ</string>
     <string name="lucky_money_close">Đóng</string>
     <string name="lucky_money_group_summary">Chỉ nhận nhắc khi phong bao đỏ được gửi trong nhóm. Đề nghị giảm số lượng thông báo.</string>
-    <string name="lucky_money_help_link">https://embed.sec.miui.com/red-envelopes-tips</string>
     <string name="lucky_my_luckymoney">Hồ sơ lì xì của tôi</string>
     <string name="lucky_sound_mode_gold">Tiền vàng</string>
     <string name="lucky_sound_mode_lucky">May mắn</string>
@@ -6203,7 +6183,7 @@
     <string name="preference_key_module_antipam">module_antipam| Chống thư rác</string>
     <string name="preference_key_module_antivirus">key_module_antivirus| Diệt virus</string>
     <string name="preference_key_module_garbage_cleanup">key_garbage_cleanup| Dọn dẹp rác</string>
-    <string name="preference_key_module_network_assistant">key_network_assistant| Trợช่วย mạng</string>
+    <string name="preference_key_module_network_assistant">key_network_assistant| Trợ lý mạng</string>
     <string name="preference_key_module_power_center">module_power_center| Trung tâm tiết kiệm pin</string>
     <string name="preference_key_online_service">key_online_service| Dịch vụ trực tuyến</string>
     <string name="preference_key_open_virus_cloud_scan">key_open_virus_cloud_scan| Bật quét đám mây virus</string>
@@ -6577,7 +6557,6 @@
     <string name="process_kernel_label">Android</string>
     <string name="process_mediaserver_label">Máy chủ đa phương tiện</string>
     <string name="process_vpnsdkmanager_label">Game Turbo</string>
-    <string name="project_id">security-center-89b35</string>
     <string name="promotion">Quảng cáo</string>
     <string name="prompt_all">Hỏi tất cả</string>
     <string name="prompt_danger">Nguy hiểm</string>
@@ -8625,7 +8604,6 @@
     <string name="warningcenter_disaster_senlinhuozai">Cháy rừng nội địa</string>
     <string name="warningcenter_disaster_service_area">Phạm vi dịch vụ</string>
     <string name="warningcenter_disaster_shanhong">Sự kiện thiên tai lũ quét</string>
-    <string name="warningcenter_disaster_supprot_link">https://embed.sec.miui.com/disaster/support-city</string>
     <string name="warningcenter_disaster_taifeng">Bão</string>
     <string name="warningcenter_disaster_title">Cảnh báo thảm họa</string>
     <string name="warningcenter_disaster_type_all">Tất cả các loại</string>

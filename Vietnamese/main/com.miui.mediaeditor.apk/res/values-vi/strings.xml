@@ -1135,9 +1135,6 @@
     <string name="gallery_frame_default_model_format">%s</string>
     <string name="gallery_frame_default_param_format" formatted="false">%s  f/%s  %s  ISO%s</string>
     <string name="gallery_frame_default_time_format">yyyy.MM.dd  HH:mm:ss</string>
-    <string name="google_api_key">AIzaSyBlSmBDgpTG0Ty0UGBX7ZB_2BasH72BWGA</string>
-    <string name="google_crash_reporting_api_key">AIzaSyBlSmBDgpTG0Ty0UGBX7ZB_2BasH72BWGA</string>
-    <string name="google_storage_bucket">Gallery-editor-test.firebasestorage.app</string>
     <string name="grant_permission_go_and_set">Đặt</string>
     <string name="grant_permission_go_and_set_2">Cài đặt</string>
     <string name="grant_permission_go_and_set_3">Cài đặt</string>
