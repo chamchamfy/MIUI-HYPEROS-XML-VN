@@ -545,7 +545,7 @@
     <string name="menu_title_more">Thêm</string>
     <string name="menu_title_pick_rom_file">Chọn gói cập nhật</string>
     <string name="menu_title_privacy">Chính sách bảo mật</string>
-    <string name="menu_title_recovery">Khởi động lại trong chế độ khôi phục</string>
+    <string name="menu_title_recovery">Khởi động vào chế độ khôi phục</string>
     <string name="menu_title_recovery_mode">Cập nhật ở Recovery</string>
     <string name="menu_title_report">Cung cấp phản hồi</string>
     <string name="menu_title_show_notifications">Hiển thị thông báo</string>
