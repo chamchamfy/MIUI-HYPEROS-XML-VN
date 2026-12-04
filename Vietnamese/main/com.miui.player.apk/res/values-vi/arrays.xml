@@ -42,17 +42,17 @@
         <item>Shaanxi</item>
     </string-array>
     <string-array name="karaoke_descriptions">
-        <item>Có bài hát nào cho phép bạn nhẹ nhàng theo dõi không...</item>
-        <item>Tôi hát cô ấy say sưa... Tôi hát cô ấy đau lòng...</item>
-        <item>Bất kể niềm vui hay nỗi buồn...Kara vẫn cứ là ok...</item>
-        <item>Cái micro làm tôi muốn chinh phục...</item>
-        <item>Bạn thích thế giới im lặng... Vậy thế giới ai lắng nghe bạn...</item>
-        <item>May mắn thay, tôi đã có bài hát tình yêu đầu tiên...</item>
-        <item>Hôm qua rất gần... Hôm nay rất xa... Lặng nghe âm thanh của đêm...</item>
-        <item>Bạn có Jazz, tôi dùng Rock và Hiphop...</item>
-        <item>Hát lên sự nhiệt tình của bạn. Giang tay ra, để tôi ôm giấc mơ của bạn...</item>
-        <item>Đây là một bản tình ca nhỏ, chim bồ câu trắng hát lên tình yêu chúng ta...</item>
-        <item>Tôi nghĩ mình rất phù hợp để trở thành ca sĩ. Tuổi trẻ tung bay trong gió...</item>
+        <item>Có bài hát nào khiến bạn khẽ hòa theo...</item>
+        <item>Tôi hát đến say mê... Tôi hát đến tan vỡ...</item>
+        <item>Dù vui hay buồn... Karaoke luôn ổn...</item>
+        <item>Microphone đều bị tôi chinh phục...</item>
+        <item>Bạn thích lặng lẽ lắng nghe cả thế giới... Cả thế giới ai lắng nghe bạn...</item>
+        <item>May mắn là tôi có bài tình ca này...</item>
+        <item>Hôm qua quá gần... Ngày mai quá xa... Lặng lẽ lắng nghe màn đêm...</item>
+        <item>Bạn có Jazz, tôi dùng Rock, cùng Hip-hop cả con phố...</item>
+        <item>Hát lên nhiệt huyết của bạn, giơ đôi tay ra, để tôi ôm lấy giấc mơ của bạn...</item>
+        <item>Đây là một bài tình ca đơn giản... Hát về chú chim bồ câu trắng trong lòng chúng ta...</item>
+        <item>Tôi nghĩ mình rất hợp làm một người ca ngợi, tuổi trẻ bay trong gió...</item>
     </string-array>
     <string-array name="recommendation_desc_week">
         <item>Khuyến nghị Chủ nhật</item>
@@ -65,7 +65,7 @@
     </string-array>
     <string-array name="xiaoai_tips">
         <item>Châu Kiệt Luân</item>
-        <item>Tìm kiếm “Đêm nay khó quên”</item>
-        <item>Phát bài hát cục bộ</item>
+        <item>Tìm kiếm "Khó quên đêm nay"</item>
+        <item>Phát nhạc bản địa</item>
     </string-array>
 </resources>

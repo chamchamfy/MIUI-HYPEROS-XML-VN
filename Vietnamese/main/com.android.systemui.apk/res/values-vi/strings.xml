@@ -3730,9 +3730,9 @@
     <string name="quick_settings_user_label">Tôi</string>
     <string name="quick_settings_user_new_user">Người dùng mới</string>
     <string name="quick_settings_user_title">Người dùng</string>
-    <string name="quick_settings_vibrate_label">Cắc</string>
-    <string name="quick_settings_vibrate_state_change_message_off">Cắc bị tắt</string>
-    <string name="quick_settings_vibrate_state_change_message_on">Cắc được bật</string>
+    <string name="quick_settings_vibrate_label">Rung</string>
+    <string name="quick_settings_vibrate_state_change_message_off">Rung bị tắt</string>
+    <string name="quick_settings_vibrate_state_change_message_on">Rung được bật</string>
     <string name="quick_settings_vowifi_label">Gọi qua WLAN</string>
     <string name="quick_settings_vowifi_sim1_label">Gọi qua WLAN SIM1</string>
     <string name="quick_settings_vowifi_sim2_label">Gọi qua WLAN SIM2</string>
