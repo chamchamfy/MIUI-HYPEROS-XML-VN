@@ -367,7 +367,7 @@
     <string-array name="weather_wind_unit_replace">
         <item>Cấp %1$s</item>
         <item>%1$skm/giờ</item>
-        <item>%1$sm/giây</item>
+        <item>%1$sm/s</item>
         <item>%1$sdặm/giờ</item>
         <item>%1$shải lý/giờ</item>
     </string-array>

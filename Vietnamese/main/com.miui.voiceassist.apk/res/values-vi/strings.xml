@@ -718,8 +718,8 @@
     <string name="check_network_status">Vui lòng kiểm tra kết nối mạng</string>
     <string name="check_now">Xem</string>
     <string name="check_permission_sub_title">Dùng để chụp ảnh và quan sát thế giới bên ngoài, nhận dạng thực vật/động vật/đối tượng</string>
-    <string name="chinese_day_1">Mùng 1</string>
-    <string name="chinese_day_10">Mùng 10</string>
+    <string name="chinese_day_1">1</string>
+    <string name="chinese_day_10">10</string>
     <string name="chinese_day_11">11</string>
     <string name="chinese_day_12">12</string>
     <string name="chinese_day_13">13</string>
@@ -729,7 +729,7 @@
     <string name="chinese_day_17">17</string>
     <string name="chinese_day_18">18</string>
     <string name="chinese_day_19">19</string>
-    <string name="chinese_day_2">Mùng 2</string>
+    <string name="chinese_day_2">2</string>
     <string name="chinese_day_20">20</string>
     <string name="chinese_day_21">21</string>
     <string name="chinese_day_22">22</string>
@@ -740,14 +740,14 @@
     <string name="chinese_day_27">27</string>
     <string name="chinese_day_28">28</string>
     <string name="chinese_day_29">29</string>
-    <string name="chinese_day_3">Mùng 3</string>
+    <string name="chinese_day_3">3</string>
     <string name="chinese_day_30">30</string>
-    <string name="chinese_day_4">Mùng 4</string>
-    <string name="chinese_day_5">Mùng 5</string>
-    <string name="chinese_day_6">Mùng 6</string>
-    <string name="chinese_day_7">Mùng 7</string>
-    <string name="chinese_day_8">Mùng 8</string>
-    <string name="chinese_day_9">Mùng 9</string>
+    <string name="chinese_day_4">4</string>
+    <string name="chinese_day_5">5</string>
+    <string name="chinese_day_6">6</string>
+    <string name="chinese_day_7">7</string>
+    <string name="chinese_day_8">8</string>
+    <string name="chinese_day_9">9</string>
     <string name="chinese_day_elementary">Tết D.lịch</string>
     <string name="chinese_digit_eight">8</string>
     <string name="chinese_digit_five">5</string>
@@ -760,7 +760,7 @@
     <string name="chinese_digit_three">3</string>
     <string name="chinese_digit_two">2</string>
     <string name="chinese_digit_zero">0</string>
-    <string name="chinese_leap">Nhuận</string>
+    <string name="chinese_leap">"(Nhuận) "</string>
     <string name="chinese_month">Tháng</string>
     <string name="chinese_month_april">Tư</string>
     <string name="chinese_month_august">Tám</string>
@@ -2869,7 +2869,7 @@
     <string name="revoke_service_confirm_title">Rút lại sự đồng ý đối với Chính sách quyền riêng tư của Xiaomi Hyper XiaoAi</string>
     <string name="revoke_service_desc_button">Rút lại</string>
     <string name="revoke_service_desc_content">"Nếu bạn tiếp tục, bạn sẽ rút lại sự đồng ý đối với Chính sách quyền riêng tư của Xiaomi Hyper XiaoAi. Chúng tôi sẽ ngừng thu thập thông tin cá nhân của bạn, và thông tin cá nhân đã thu thập và lưu giữ sẽ bị xóa trong thời hạn quy định theo luật và quy định hiện hành trừ khi có yêu cầu khác. Vì Xiaomi Hyper XiaoAi cung cấp dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc bạn rút lại sự đồng ý sẽ được coi là từ chối chấp nhận các dịch vụ này.\nCác mục sau đây sẽ bị xóa vĩnh viễn sau khi rút lại sự đồng ý, trừ khi luật và quy định hiện hành có yêu cầu khác:\nThông tin cá nhân, lịch học và các kỹ năng AI được lưu trữ trên bất kỳ thiết bị Xiaomi nào của bạn (chỉ áp dụng cho người dùng đã đăng nhập Tài khoản Xiaomi);\nÂm sắc đã ghi hoặc thêm vào bất kỳ thiết bị Xiaomi nào của bạn (chỉ áp dụng cho người dùng đã đăng nhập Tài khoản Xiaomi);\nThông tin dấu giọng được lưu trữ trên thiết bị này. Nếu bạn sử dụng lại Xiaomi Hyper XiaoAi sau này, hệ thống sẽ phải học lại để nhận diện giọng nói của bạn;\nLịch sử trò chuyện và các tệp kỹ thuật được lưu trữ trên thiết bị này;\nTất cả lịch sử dịch thuật, quyền, cài đặt và nội dung được lưu trong bộ nhớ đệm khác trên thiết bị này;\nTất cả dữ liệu hiện đang được sử dụng trên thiết bị này.\nDữ liệu được lưu trữ cục bộ trên các thiết bị khác sẽ cần được xóa thủ công."</string>
-    <string name="revoke_service_desc_tips"><Data>"Việc rút lại sự đồng ý đối với Chính sách quyền riêng tư của Xiaomi Hyper XiaoAi sẽ không ảnh hưởng đến việc bạn sử dụng các sản phẩm và dịch vụ khác của Xiaomi. Nếu muốn xóa Tài khoản Xiaomi của mình, bạn có thể thực hiện &lt;font color=\'#3482ff\'&gt;&lt;a href=\"%s\"&gt;tại đây&lt;/a&gt;&lt;/font&gt;."</Data></string>
+    <string name="revoke_service_desc_tips"><Data>"Việc rút lại sự đồng ý đối với Chính sách quyền riêng tư của Xiaomi Hyper XiaoAi sẽ không ảnh hưởng đến việc bạn sử dụng các sản phẩm và dịch vụ khác của Xiaomi. Nếu muốn xóa Tài khoản Xiaomi của mình, bạn có thể thực hiện &lt;font color='#3482ff'&gt;&lt;a href=\"%s\"&gt;tại đây&lt;/a&gt;&lt;/font&gt;."</Data></string>
     <string name="revoke_service_desc_title">Rút lại sự đồng ý đối với Chính sách quyền riêng tư của Xiaomi Hyper XiaoAi</string>
     <string name="revoke_service_loading_tips">Chờ một chút…</string>
     <string name="revoke_service_success_desc">Sự đồng ý của bạn sẽ được rút lại trong vòng 3 ngày làm việc. Nếu bạn tiếp tục sử dụng Xiaomi Hyper XiaoAi trước khi yêu cầu của bạn được xử lý, mọi dữ liệu mới được tạo cũng sẽ bị xóa khi việc rút lại sự đồng ý có hiệu lực.</string>

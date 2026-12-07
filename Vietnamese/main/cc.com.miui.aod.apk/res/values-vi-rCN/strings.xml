@@ -90,7 +90,7 @@
     <string name="aod_lock_screen_date_12">EE, d/M | e/N</string>
     <string name="aod_lock_screen_date_12_signature">d/M | e/N</string>
     <string name="aod_lock_screen_date_12_smartcover">"EE\nd/M"</string>
-    <string name="aod_lock_screen_date_lunar">"'Ngày' d 'tháng' M, YY"</string>
+    <string name="aod_lock_screen_date_lunar">"'Ngày' e 'tháng' N, YY"</string>
     <string name="aod_lock_screen_date_signature">d/M | e/N</string>
     <string name="aod_lock_screen_date_smartcover">"EE\ndd/MM"</string>
     <string name="aod_lock_screen_date_smartcover_b">EE dd/MM</string>

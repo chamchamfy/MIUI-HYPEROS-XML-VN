@@ -971,8 +971,8 @@
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
     <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_length_format">%1$s trước</string>
-    <string name="chinese_day_1">Mùng 1</string>
-    <string name="chinese_day_10">Mùng 10</string>
+    <string name="chinese_day_1">1</string>
+    <string name="chinese_day_10">10</string>
     <string name="chinese_day_11">11</string>
     <string name="chinese_day_12">12</string>
     <string name="chinese_day_13">13</string>
@@ -982,7 +982,7 @@
     <string name="chinese_day_17">17</string>
     <string name="chinese_day_18">18</string>
     <string name="chinese_day_19">19</string>
-    <string name="chinese_day_2">Mùng 2</string>
+    <string name="chinese_day_2">2</string>
     <string name="chinese_day_20">20</string>
     <string name="chinese_day_21">21</string>
     <string name="chinese_day_22">22</string>
@@ -993,14 +993,14 @@
     <string name="chinese_day_27">27</string>
     <string name="chinese_day_28">28</string>
     <string name="chinese_day_29">29</string>
-    <string name="chinese_day_3">Mùng 3</string>
+    <string name="chinese_day_3">3</string>
     <string name="chinese_day_30">30</string>
-    <string name="chinese_day_4">Mùng 4</string>
-    <string name="chinese_day_5">Mùng 5</string>
-    <string name="chinese_day_6">Mùng 6</string>
-    <string name="chinese_day_7">Mùng 7</string>
-    <string name="chinese_day_8">Mùng 8</string>
-    <string name="chinese_day_9">Mùng 9</string>
+    <string name="chinese_day_4">4</string>
+    <string name="chinese_day_5">5</string>
+    <string name="chinese_day_6">6</string>
+    <string name="chinese_day_7">7</string>
+    <string name="chinese_day_8">8</string>
+    <string name="chinese_day_9">9</string>
     <string name="chinese_day_elementary">Tết D.lịch</string>
     <string name="chinese_digit_eight">8</string>
     <string name="chinese_digit_five">5</string>
@@ -2358,7 +2358,7 @@
     <string name="kg_wrong_pattern_try_again">Hình vẽ sai. Hãy thử lại.</string>
     <string name="kg_wrong_pin">Mã PIN sai</string>
     <string name="kg_wrong_pin_try_again">Mã PIN sai. Hãy thử lại.</string>
-    <string name="kilobyte_per_second">KB/giây</string>
+    <string name="kilobyte_per_second">KB/s</string>
     <string name="label_for_button_in_empty_state_cta">Thêm tiện ích</string>
     <string name="label_view">Xem</string>
     <string name="launch_defaults_none">Chưa đặt mặc định</string>
@@ -2640,7 +2640,7 @@
     <string name="media_transfer_wired_headphone_name">Tai nghe có dây</string>
     <string name="media_transfer_wired_usb_device_name">Tai nghe có dây</string>
     <string name="media_ttt_default_device_type">Máy tính bảng</string>
-    <string name="megabyte_per_second">MB/giây</string>
+    <string name="megabyte_per_second">MB/s</string>
     <string name="memory_clear_result_giga">Đã xóa %1$sGB</string>
     <string name="memory_clear_result_mega">Đã xóa %1$sMB</string>
     <string name="memory_leak">Rò rỉ bộ nhớ</string>
@@ -2698,10 +2698,10 @@
     <string name="miui_lock_empty" />
     <string name="miui_lock_screen_date">EEEE dd/MM | e/N</string>
     <string name="miui_lock_screen_date_12">EEEE dd/MM | e/N</string>
-    <string name="miui_lock_screen_date_two_lines">"EEEE\ndd/MM | e/N"</string>
-    <string name="miui_lock_screen_date_two_lines_12">"EEEE\ndd/MM | e/N"</string>
-    <string name="miui_lock_screen_large_date">"EEE\ndd/MM | e/N"</string>
-    <string name="miui_lock_screen_large_date_12">"EEE\ndd/MM | e/N"</string>
+    <string name="miui_lock_screen_date_two_lines">"EEEE\ndd/MM"</string>
+    <string name="miui_lock_screen_date_two_lines_12">"EEEE\ndd/MM"</string>
+    <string name="miui_lock_screen_large_date">"EEE\ndd/MM"</string>
+    <string name="miui_lock_screen_large_date_12">"EEE\ndd/MM"</string>
     <string name="miui_lock_solar_term_autumn_begins">Lập thu</string>
     <string name="miui_lock_solar_term_autumn_equinox">Thu phân</string>
     <string name="miui_lock_solar_term_clear_and_bright">Thanh minh</string>
@@ -4229,8 +4229,8 @@
     <string name="status_bar_clear_all_button">Xóa</string>
     <string name="status_bar_clock_date_format">E, d/M/y | e/N YY</string>
     <string name="status_bar_clock_date_format_12">E, d/M/y | e/N YY</string>
-    <string name="status_bar_clock_date_time_format">H:mm E, d/M/y</string>
-    <string name="status_bar_clock_date_time_format_12">h:mm aa, E, d/M/y</string>
+    <string name="status_bar_clock_date_time_format">H:mm E, d MMM</string>
+    <string name="status_bar_clock_date_time_format_12">h:mm a, E, d MMM</string>
     <string name="status_bar_clock_date_weekday_format">EEE, d MMM</string>
     <string name="status_bar_clock_date_weekday_format_12">EEE, d MMM</string>
     <string name="status_bar_date_format">"E\nd MMM"</string>
@@ -4985,7 +4985,7 @@
     <string name="wifitrackerlib_hotspot_network_summary_new">{DEVICE_TYPE, select, PHONE {{NETWORK_NAME} từ điện thoại của bạn} TABLET {{NETWORK_NAME} từ máy tính bảng của bạn} COMPUTER {{NETWORK_NAME} từ máy tính của bạn} WATCH {{NETWORK_NAME} từ đồng hồ của bạn} VEHICLE {{NETWORK_NAME} từ xe của bạn} other {{NETWORK_NAME} từ thiết bị của bạn} }</string>
     <string name="wifitrackerlib_imsi_protection_warning">Mạng này nhận được một mã nhận dạng SIM có thể dùng để theo dõi vị trí của thiết bị. <annotation id="url">Tìm hiểu thêm</annotation></string>
     <string name="wifitrackerlib_known_network_summary">Có sẵn từ %1$s</string>
-    <string name="wifitrackerlib_link_speed_mbps">%1$d Mb/giây</string>
+    <string name="wifitrackerlib_link_speed_mbps">%1$d Mb/s</string>
     <string name="wifitrackerlib_link_speed_on_band">%1$s trên %2$s</string>
     <string name="wifitrackerlib_multiband_separator">, </string>
     <string name="wifitrackerlib_osu_completing_sign_up">Đang hoàn thành đăng ký…</string>

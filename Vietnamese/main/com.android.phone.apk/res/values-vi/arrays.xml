@@ -51,9 +51,9 @@
         <item>Nỗ lực cao nhất (Tốc độ bit thích ứng)</item>
     </string-array>
     <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_titles">
-        <item>Được tối ưu hóa cho chất lượng âm thanh (990kb/giây/909kb/giây)</item>
+        <item>Được tối ưu hóa cho chất lượng âm thanh (990kb/s/909kb/s)</item>
         <item>Chất lượng kết nối và âm thanh cân bằng (660kbps/606kbps)</item>
-        <item>Được tối ưu hóa cho chất lượng kết nối (330kb/giây/303kb/giây)</item>
+        <item>Được tối ưu hóa cho chất lượng kết nối (330kb/s/303kb/s)</item>
         <item>Nỗ lực cao nhất (Tốc độ bit thích ứng)</item>
     </string-array>
     <string-array name="bluetooth_a2dp_codec_lhdc_latency_summaries">

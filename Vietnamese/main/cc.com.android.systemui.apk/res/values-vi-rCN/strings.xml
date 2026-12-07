@@ -2358,7 +2358,7 @@
     <string name="kg_wrong_pattern_try_again">Hình vẽ sai. Hãy thử lại.</string>
     <string name="kg_wrong_pin">Mã PIN sai</string>
     <string name="kg_wrong_pin_try_again">Mã PIN sai. Hãy thử lại.</string>
-    <string name="kilobyte_per_second">KB/giây</string>
+    <string name="kilobyte_per_second">KB/s</string>
     <string name="label_for_button_in_empty_state_cta">Thêm tiện ích</string>
     <string name="label_view">Xem</string>
     <string name="launch_defaults_none">Chưa đặt mặc định</string>
@@ -2640,7 +2640,7 @@
     <string name="media_transfer_wired_headphone_name">Tai nghe có dây</string>
     <string name="media_transfer_wired_usb_device_name">Tai nghe có dây</string>
     <string name="media_ttt_default_device_type">Máy tính bảng</string>
-    <string name="megabyte_per_second">MB/giây</string>
+    <string name="megabyte_per_second">MB/s</string>
     <string name="memory_clear_result_giga">Đã xóa %1$sGB</string>
     <string name="memory_clear_result_mega">Đã xóa %1$sMB</string>
     <string name="memory_leak">Rò rỉ bộ nhớ</string>
@@ -4985,7 +4985,7 @@
     <string name="wifitrackerlib_hotspot_network_summary_new">{DEVICE_TYPE, select, PHONE {{NETWORK_NAME} từ điện thoại của bạn} TABLET {{NETWORK_NAME} từ máy tính bảng của bạn} COMPUTER {{NETWORK_NAME} từ máy tính của bạn} WATCH {{NETWORK_NAME} từ đồng hồ của bạn} VEHICLE {{NETWORK_NAME} từ xe của bạn} other {{NETWORK_NAME} từ thiết bị của bạn} }</string>
     <string name="wifitrackerlib_imsi_protection_warning">Mạng này nhận được một mã nhận dạng SIM có thể dùng để theo dõi vị trí của thiết bị. <annotation id="url">Tìm hiểu thêm</annotation></string>
     <string name="wifitrackerlib_known_network_summary">Có sẵn từ %1$s</string>
-    <string name="wifitrackerlib_link_speed_mbps">%1$d Mb/giây</string>
+    <string name="wifitrackerlib_link_speed_mbps">%1$d Mb/s</string>
     <string name="wifitrackerlib_link_speed_on_band">%1$s trên %2$s</string>
     <string name="wifitrackerlib_multiband_separator">, </string>
     <string name="wifitrackerlib_osu_completing_sign_up">Đang hoàn thành đăng ký…</string>
