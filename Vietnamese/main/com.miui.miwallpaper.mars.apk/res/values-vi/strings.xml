@@ -6,8 +6,8 @@
     <string name="abc_action_mode_done">Hoàn thành</string>
     <string name="abc_activity_chooser_view_see_all">Xem tất cả</string>
     <string name="abc_activitychooserview_choose_application">Chọn ứng dụng</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -39,8 +39,8 @@
     <string name="date_picker_lunar">Lịch âm</string>
     <string name="early_morning">Buổi sáng</string>
     <string name="empty" />
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="evening">Buổi chiều</string>
     <string name="expand_button_title">Mở rộng</string>
     <string name="fmt_date_day">d</string>

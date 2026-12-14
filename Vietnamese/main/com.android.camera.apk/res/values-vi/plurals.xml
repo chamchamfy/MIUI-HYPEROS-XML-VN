@@ -77,7 +77,7 @@
         <item quantity="other">Bạn có thể kết nối tối đa %d camera với cùng một mạng</item>
     </plurals>
     <plurals name="ett">
-        <item quantity="other">Bạn có thể kết nối tối đa %d màn hình với cùng một mạng</item>
+        <item quantity="other">Bạn có thể kết nối tối đa %d màn hình với cùng một mạng</item>
     </plurals>
     <plurals name="etu">
         <item quantity="other">Bạn có thể tạo tối đa %d phân thân tại một thời điểm.</item>

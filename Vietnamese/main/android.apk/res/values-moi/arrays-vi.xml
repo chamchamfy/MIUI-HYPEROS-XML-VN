@@ -1,60 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="app_ops_labels">
+        <item>Đang cố bật Wi-Fi</item>
+        <item>Đang cố bật BlueTooth</item>
+    </string-array>
     <string-array name="emailAddressTypes">
         <item>Nhà riêng</item>
         <item>Cơ quan</item>
         <item>Khác</item>
         <item>Tùy chỉnh</item>
-    </string-array>
-    <string-array name="organizationTypes">
-        <item>Cơ quan</item>
-        <item>Khác</item>
-        <item>Tùy chỉnh</item>
-    </string-array>
-    <string-array name="phoneTypes">
-        <item>Nhà riêng</item>
-        <item>Di Động</item>
-        <item>Cơ quan</item>
-        <item>Số fax Cơ quan</item>
-        <item>Số fax Nhà riêng</item>
-        <item>Số máy nhắn tin</item>
-        <item>Khác</item>
-        <item>Tùy chỉnh</item>
-    </string-array>
-    <string-array name="postalAddressTypes">
-        <item>Nhà riêng</item>
-        <item>Cơ quan</item>
-        <item>Khác</item>
-        <item>Tùy chỉnh</item>
-    </string-array>
-    <string-array name="imAddressTypes">
-        <item>Nhà riêng</item>
-        <item>Cơ quan</item>
-        <item>Khác</item>
-        <item>Tùy chỉnh</item>
-    </string-array>
-    <string-array name="network_switch_type_name">
-        <item>Dữ liệu di động</item>
-        <item>Wi-Fi</item>
-        <item>Bluetooth</item>
-        <item>Ethernet</item>
-        <item>VPN</item>
-    </string-array>
-    <string-array name="wfcOperatorErrorAlertMessages">
-        <item>Để gọi điện và gửi tin nhắn qua Wi-Fi, trước tiên hãy yêu cầu nhà cung cấp dịch vụ của bạn thiết lập dịch vụ này. Sau đó, bật lại gọi qua Wi-Fi từ Cài đặt. (Mã lỗi: %1$s)</item>
-    </string-array>
-    <string-array name="wfcOperatorErrorNotificationMessages">
-        <item>Đăng ký với nhà cung cấp dịch vụ của bạn (Mã lỗi: %1$s)</item>
-    </string-array>
-    <string-array name="imProtocols">
-        <item>AIM</item>
-        <item>Windows Live</item>
-        <item>Yahoo</item>
-        <item>Skype</item>
-        <item>QQ</item>
-        <item>Google Talk</item>
-        <item>ICQ</item>
-        <item>Jabber</item>
     </string-array>
     <string-array name="fingerprint_acquired_vendor">
         <item>Thử lại</item>
@@ -85,9 +39,33 @@
         <item>Di chuyển ngón tay của bạn một chút</item>
         <item>Dấu vân tay này đã được thêm, sử dụng ngón tay khác</item>
     </string-array>
-    <string-array name="app_ops_labels">
-        <item>Đang cố bật Wi-Fi</item>
-        <item>Đang cố bật BlueTooth</item>
+    <string-array name="imAddressTypes">
+        <item>Nhà riêng</item>
+        <item>Cơ quan</item>
+        <item>Khác</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="imProtocols">
+        <item>AIM</item>
+        <item>Windows Live</item>
+        <item>Yahoo</item>
+        <item>Skype</item>
+        <item>QQ</item>
+        <item>Google Talk</item>
+        <item>ICQ</item>
+        <item>Jabber</item>
+    </string-array>
+    <string-array name="network_switch_type_name">
+        <item>Dữ liệu di động</item>
+        <item>Wi-Fi</item>
+        <item>Bluetooth</item>
+        <item>Ethernet</item>
+        <item>VPN</item>
+    </string-array>
+    <string-array name="organizationTypes">
+        <item>Cơ quan</item>
+        <item>Khác</item>
+        <item>Tùy chỉnh</item>
     </string-array>
     <string-array name="origin_carrier_names">
         <item>CHINA MOBILE</item>
@@ -103,5 +81,27 @@
         <item>China Unicom</item>
         <item>China Telecom</item>
         <item>Đang tìm kiếm dịch vụ</item>
+    </string-array>
+    <string-array name="phoneTypes">
+        <item>Nhà riêng</item>
+        <item>Di Động</item>
+        <item>Cơ quan</item>
+        <item>Số fax Cơ quan</item>
+        <item>Số fax Nhà riêng</item>
+        <item>Số máy nhắn tin</item>
+        <item>Khác</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="postalAddressTypes">
+        <item>Nhà riêng</item>
+        <item>Cơ quan</item>
+        <item>Khác</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="wfcOperatorErrorAlertMessages">
+        <item>Để gọi điện và gửi tin nhắn qua Wi-Fi, trước tiên hãy yêu cầu nhà cung cấp dịch vụ của bạn thiết lập dịch vụ này. Sau đó, bật lại gọi qua Wi-Fi từ Cài đặt. (Mã lỗi: %1$s)</item>
+    </string-array>
+    <string-array name="wfcOperatorErrorNotificationMessages">
+        <item>Đăng ký với nhà cung cấp dịch vụ của bạn (Mã lỗi: %1$s)</item>
     </string-array>
 </resources>

@@ -3,8 +3,8 @@
     <string name="abc_action_bar_home_description">Về trang chính</string>
     <string name="abc_action_bar_up_description">Vuốt lên</string>
     <string name="abc_action_mode_done">Hoàn thành</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -139,8 +139,8 @@
     <string name="early_morning">Buổi sáng</string>
     <string name="empty" />
     <string name="enable_now">Bật</string>
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="evening">Buổi chiều</string>
     <string name="exapress_save_address_to_contact">Lưu địa chỉ này vào liên hệ</string>
     <string name="expand_button_title">Mở rộng</string>
@@ -549,7 +549,7 @@
     <string name="permission_notice_cta_desc_purpose">Chào mừng sử dụng Danh bạ web! Bạn có thể sử dụng ứng dụng này để nhận dạng ID Người gọi và xác định các cuộc gọi lừa đảo. Ứng dụng này cần kết nối internet để có thể hoạt động bình thường.</string>
     <string name="permission_notice_cta_desc_runtime">Để cung cấp cho bạn dịch vụ bổ sung khi bạn sử dụng ứng dụng, chúng tôi có thể cần các quyền sau: chỉnh sửa lịch sử cuộc gọi, truy cập ảnh và tập tin được lưu trữ trên thiết bị, truy cập vị trí. Bạn luôn có thể điều chỉnh tùy chọn quyền của mình trong Cài đặt.</string>
     <string name="permission_notice_desc_title">Yêu cầu quyền</string>
-    <string name="permission_notice_privacy_change_desc">Bạn sẽ không thể tiếp tục sử dụng Danh bạ web trừ khi bạn đồng ý với phiên bản mới của Chính sách Riêng tư. Đồng ý với Chính sách Riêng tư đã cập nhật ngay?</string>
+    <string name="permission_notice_privacy_change_desc">Bạn sẽ không thể tiếp tục sử dụng Danh bạ web trừ khi bạn đồng ý với phiên bản mới của Chính sách Riêng tư. Đồng ý với Chính sách Riêng tư đã cập nhật ngay?</string>
     <string name="permission_notice_privacy_change_request_desc">"Chính sách Riêng tư Danh bạ web đã được cập nhật:\n\t Đọc và đồng ý với phiên bản mới của Chính sách Riêng tư trước khi bạn tiếp tục."</string>
     <string name="permission_notice_privacy_change_title_desc">Cập nhật Chính sách Riêng tư</string>
     <string name="permission_retry_deny">Hủy</string>
@@ -693,7 +693,7 @@
     <string name="toast_finish_delete_call_log">Đã xóa lịch sử cuộc gọi</string>
     <string name="toast_not_show_location_perm_req">Để có thể xem dịch vụ có sẵn trong khu vực của bạn, hãy cho phép ứng dụng này truy cập vào vị trí của bạn trước.</string>
     <string name="toast_not_show_storage_perm_req">Để có thể cập nhật gói nhận dạng ID Người gọi, hãy cho phép ứng dụng này truy cập ảnh và tập tin được lưu trữ trên thiết bị trước.</string>
-    <string name="toast_not_show_write_call_log_perm_req">Để có thể xem lịch sử cuộc gọi liên quan được liên kết với ID Người gọi từ Danh bạ web, hãy cho phép ứng dụng này sửa lịch sử cuộc gọi trước.</string>
+    <string name="toast_not_show_write_call_log_perm_req">Để có thể xem lịch sử cuộc gọi liên quan được liên kết với ID Người gọi từ Danh bạ web, hãy cho phép ứng dụng này sửa lịch sử cuộc gọi trước.</string>
     <string name="toast_text_copied">Đã sao chép văn bản</string>
     <string name="today">Hôm nay</string>
     <string name="tomorrow">Ngày mai</string>
@@ -754,8 +754,8 @@
     <string name="wednesday">Thứ Tư</string>
     <string name="withdraw_fail_dialog_message">Xảy ra lỗi máy chủ. Chờ một hoặc hai phút và thử lại.</string>
     <string name="withdraw_fail_dialog_title">Không thể rút lại chấp thuận</string>
-    <string name="withdraw_privacy_dialog_message_first">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư của Danh bạ web. Thông tin cá nhân đã được thu thập và lưu giữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác.</string>
-    <string name="withdraw_privacy_dialog_message_seconde">Do Danh bạ web cung cấp một số dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc bạn rút lại chấp thuận sẽ được coi là từ chối chấp nhận các dịch vụ đó. Rút lại chấp thuận ngay?</string>
+    <string name="withdraw_privacy_dialog_message_first">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư của Danh bạ web. Thông tin cá nhân đã được thu thập và lưu giữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác.</string>
+    <string name="withdraw_privacy_dialog_message_seconde">Do Danh bạ web cung cấp một số dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc bạn rút lại chấp thuận sẽ được coi là từ chối chấp nhận các dịch vụ đó. Rút lại chấp thuận ngay?</string>
     <string name="withdraw_privacy_dialog_negativebt">Rút lại</string>
     <string name="withdraw_privacy_dialog_positivebt">Hủy</string>
     <string name="withdraw_privacy_dialog_title">Rút lại chấp thuận</string>

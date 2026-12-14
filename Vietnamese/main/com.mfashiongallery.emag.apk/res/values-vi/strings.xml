@@ -6,8 +6,8 @@
     <string name="abc_action_mode_done">Hoàn thành</string>
     <string name="abc_activity_chooser_view_see_all">Xem tất cả</string>
     <string name="abc_activitychooserview_choose_application">Chọn ứng dụng</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -242,8 +242,8 @@
     <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="check_internet">Kiểm tra cài đặt mạng và thử lại.</string>
     <string name="checked_talkback">Đã bật</string>
-    <string name="chinese_day_1">1</string>
-    <string name="chinese_day_10">10</string>
+    <string name="chinese_day_1">Mùng 1</string>
+    <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
     <string name="chinese_day_12">12</string>
     <string name="chinese_day_13">13</string>
@@ -253,7 +253,7 @@
     <string name="chinese_day_17">17</string>
     <string name="chinese_day_18">18</string>
     <string name="chinese_day_19">19</string>
-    <string name="chinese_day_2">2</string>
+    <string name="chinese_day_2">Mùng 2</string>
     <string name="chinese_day_20">20</string>
     <string name="chinese_day_21">21</string>
     <string name="chinese_day_22">22</string>
@@ -264,14 +264,14 @@
     <string name="chinese_day_27">27</string>
     <string name="chinese_day_28">28</string>
     <string name="chinese_day_29">29</string>
-    <string name="chinese_day_3">3</string>
+    <string name="chinese_day_3">Mùng 3</string>
     <string name="chinese_day_30">30</string>
-    <string name="chinese_day_4">4</string>
-    <string name="chinese_day_5">5</string>
-    <string name="chinese_day_6">6</string>
-    <string name="chinese_day_7">7</string>
-    <string name="chinese_day_8">8</string>
-    <string name="chinese_day_9">9</string>
+    <string name="chinese_day_4">Mùng 4</string>
+    <string name="chinese_day_5">Mùng 5</string>
+    <string name="chinese_day_6">Mùng 6</string>
+    <string name="chinese_day_7">Mùng 7</string>
+    <string name="chinese_day_8">Mùng 8</string>
+    <string name="chinese_day_9">Mùng 9</string>
     <string name="chinese_day_elementary">Tết D.lịch</string>
     <string name="chinese_digit_eight">8</string>
     <string name="chinese_digit_five">5</string>
@@ -340,7 +340,7 @@
     <string name="common_google_play_services_enable_button">Bật</string>
     <string name="common_google_play_services_enable_text">%1$s sẽ không hoạt động nếu bạn không bật dịch vụ của Google Play.</string>
     <string name="common_google_play_services_enable_title">Bật dịch vụ của Google Play</string>
-    <string name="common_google_play_services_install_button">Cài đặt</string>
+    <string name="common_google_play_services_install_button">Cài đặt</string>
     <string name="common_google_play_services_install_text">%1$s sẽ không chạy nếu không có dịch vụ của Google Play. Thiết bị của bạn bị thiếu dịch vụ này.</string>
     <string name="common_google_play_services_install_title">Cài đặt dịch vụ của Google Play</string>
     <string name="common_google_play_services_notification_channel_name">Phạm vi cung cấp Dịch vụ Google Play</string>
@@ -354,7 +354,7 @@
     <string name="common_google_play_services_wear_update_text">Cần phiên bản mới của dịch vụ Google Play. Dịch vụ sẽ sớm tự động cập nhật.</string>
     <string name="common_open_on_phone">Mở trên điện thoại</string>
     <string name="common_signin_button_text">Đăng nhập</string>
-    <string name="common_signin_button_text_long">Đăng nhập bằng Google</string>
+    <string name="common_signin_button_text_long">Đăng nhập bằng Google</string>
     <string name="confirm">Bật</string>
     <string name="confirm_activate_email">Đã xác minh</string>
     <string name="confirm_bundled_phone_dialog_title">Xác nhận số điện thoại đã liên kết</string>
@@ -362,7 +362,7 @@
     <string name="confirm_new_pwd">Xác nhận mật khẩu mới</string>
     <string name="confirm_unbundled_phone_dialog_message">Số điện thoại này đã được liên kết với Tài khoản Mi %2$s trên %1$s. Nó sẽ không còn được liên kết với Tài khoản Mi %3$s nếu bạn tiếp tục. Tiếp tục?</string>
     <string name="cookie_dialog_message">Nếu bạn đồng ý, nhà cung cấp dịch vụ bên thứ ba đáng tin cậy của chúng tôi sẽ đặt cookie trên thiết bị của bạn thông qua trình duyệt như mô tả trong &lt;a href=\"%1$s\"&gt;Chính sách Cookie&lt;/a&gt;. Nếu bạn không chấp nhận cookie, bạn vẫn nhận được đầy đủ hình ảnh và câu chuyện của Khóa tạp chí, nhưng không có kiến nghị cá nhân. Bạn có thể thay đổi tùy chọn cookie bất cứ lúc nào trong Cài đặt.</string>
-    <string name="cookie_dialog_message_update">Chúng tôi đã cập nhật &lt;a href=\"%1$s\"&gt;Chính sách Cookie&lt;/a&gt; của nhà cung cấp dịch vụ bên thứ ba đáng tin cậy. Để đảm bảo bạn biết về những thay đổi, đọc phiên bản cập nhật và chạm Đồng ý. Nếu bạn không chấp nhận cookie, bạn vẫn sẽ nhận được đầy đủ hình ảnh và câu chuyện của Khóa tạp chí, nhưng không có kiến nghị cá nhân. Bạn có thể thay đổi tùy chọn cookie của mình bất kỳ lúc nào trong Cài đặt.</string>
+    <string name="cookie_dialog_message_update">Chúng tôi đã cập nhật &lt;a href=\"%1$s\"&gt;Chính sách Cookie&lt;/a&gt; của nhà cung cấp dịch vụ bên thứ ba đáng tin cậy. Để đảm bảo bạn biết về những thay đổi, đọc phiên bản cập nhật và chạm Đồng ý. Nếu bạn không chấp nhận cookie, bạn vẫn sẽ nhận được đầy đủ hình ảnh và câu chuyện của Khóa tạp chí, nhưng không có kiến nghị cá nhân. Bạn có thể thay đổi tùy chọn cookie của mình bất kỳ lúc nào trong Cài đặt.</string>
     <string name="cookie_dialog_title">Chúng tôi yêu cầu quyền cookie để cung cấp trải nghiệm được cá nhân hơn</string>
     <string name="cookie_dialog_title_update">Cập nhật Chính sách Cookie</string>
     <string name="copy">Sao chép</string>
@@ -374,7 +374,7 @@
     <string name="creation_ai_disable_message">Tính năng này chỉ dành cho người thử nghiệm Beta. Bạn có thể đăng ký trên Cộng đồng Xiaomi.</string>
     <string name="creation_ai_disable_title">Cần có quyền của người thử nghiệm beta</string>
     <string name="creation_ai_err">Xác thực ngoại lệ</string>
-    <string name="creation_ai_load">Đợi một chút…</string>
+    <string name="creation_ai_load">Đợi một chút…</string>
     <string name="creation_ai_ok">Hiểu rồi</string>
     <string name="creation_ai_recreate">Bắt đầu lại</string>
     <string name="current_connection_invalid">Vui lòng đợi thiết bị kết nối mạng</string>
@@ -426,7 +426,7 @@
     <string name="declaration">Nhận hình nền mới cho màn hình khóa miễn phí mỗi ngày.</string>
     <string name="declaration_lockscreen_title">Nhận hình nền Màn hình khóa mới mỗi ngày</string>
     <string name="declaration_title">Điều khoản và điều kiện</string>
-    <string name="default_content">Hình nền, câu chuyện và kiến nghị hàng ngày</string>
+    <string name="default_content">Hình nền, câu chuyện và kiến nghị hàng ngày</string>
     <string name="default_error_message">Giá trị nhập không hợp lệ</string>
     <string name="default_error_msg">Lỗi không xác định</string>
     <string name="default_mode">Mặc định</string>
@@ -477,7 +477,7 @@
     <string name="dialog_checkbox_item_1">Tôi không thích nội dung</string>
     <string name="dialog_checkbox_item_2">Tôi muốn sử dụng ảnh của riêng mình</string>
     <string name="dialog_checkbox_item_3">Sử dụng quá nhiều pin</string>
-    <string name="dialog_checkbox_item_4">Sử dụng quá nhiều dữ liệu di động</string>
+    <string name="dialog_checkbox_item_4">Sử dụng quá nhiều dữ liệu di động</string>
     <string name="dialog_checkbox_item_5">Con tôi sử dụng quá nhiều</string>
     <string name="dialog_checkbox_item_6">Quá nhiều quảng cáo</string>
     <string name="dialog_checkbox_item_7">Khác</string>
@@ -487,7 +487,7 @@
     <string name="dialog_maml_warning_button_positive">Bật</string>
     <string name="dialog_maml_warning_content">Bạn đang sử dụng chủ đề của bên thứ ba. Nếu bạn bật Khóa tạp chí, đồng hồ Màn hình khóa có thể được đặt lại về mặc định. Vẫn bật?</string>
     <string name="dialog_maml_warning_title">Bật Khóa tạp chí</string>
-    <string name="dialog_message_switch_cp">Để cung cấp cho bạn nhiều nội dung được cá nhân hóa hơn, Khóa tạp chí đã thay đổi nhà cung cấp nội dung. Đọc và đồng ý với &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp nội dung bên thứ ba mới trước khi bạn tiếp tục.</string>
+    <string name="dialog_message_switch_cp">Để cung cấp cho bạn nhiều nội dung được cá nhân hóa hơn, Khóa tạp chí đã thay đổi nhà cung cấp nội dung. Đọc và đồng ý với &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp nội dung bên thứ ba mới trước khi bạn tiếp tục.</string>
     <string name="dialog_privacy_rsa_content">Trước khi sử dụng dịch vụ, đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; của chúng tôi. Bạn có thể thay đổi tùy chọn bất kỳ lúc nào trong Cài đặt.</string>
     <string name="dialog_privacy_rsa_content_pep">Trước khi sử dụng dịch vụ, đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; của chúng tôi. Bạn có thể thay đổi tùy chọn bất kỳ lúc nào trong Cài đặt. Dịch vụ này có thể chứa quảng cáo.</string>
     <string name="dialog_privacy_rsa_negative">Hủy</string>
@@ -501,7 +501,7 @@
     <string name="dialog_setting_wc_to_turn_off_negative">Hủy</string>
     <string name="dialog_setting_wc_to_turn_off_positive">Tắt</string>
     <string name="dialog_setting_wc_to_turn_off_title">Tắt Khóa tạp chí?</string>
-    <string name="dialog_title_switch_cp">Nhà cung cấp nội dung mới</string>
+    <string name="dialog_title_switch_cp">Nhà cung cấp nội dung mới</string>
     <string name="disable_dlg_cancel">Hủy</string>
     <string name="disable_dlg_content">Bạn sẽ không thể nhận hình ảnh mới cho Màn hình chính và Màn hình khóa nếu tắt Màn hình khóa tạp chí. Vẫn tắt chứ?</string>
     <string name="disable_dlg_ok">Tắt</string>
@@ -541,8 +541,8 @@
     <string name="enable_toast_wc">"Bạn sẽ thấy Hình ảnh đã chọn"</string>
     <string name="enable_toast_wr">"Bạn sẽ thấy Mục lựa chọn của biên tập viên"</string>
     <string name="enter_fullscreen_talkback">Xem ở chế độ toàn màn hình</string>
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="error_dup_binded_email">Địa chỉ email này đã được liên kết với Tài khoản Mi khác.</string>
     <string name="error_icon_content_description">Lỗi</string>
     <string name="error_invalid_bind_address">Địa chỉ email bạn đã nhập là không hợp lệ.</string>
@@ -570,7 +570,7 @@
     <string name="exo_controls_settings_description">Cài đặt</string>
     <string name="exo_controls_show">Hiển thị các nút điều khiển trình phát</string>
     <string name="exo_controls_shuffle_off_description">Chế độ trộn bài đang tắt</string>
-    <string name="exo_controls_shuffle_on_description">Chế độ trộn bài đang bật</string>
+    <string name="exo_controls_shuffle_on_description">Chế độ trộn bài đang bật</string>
     <string name="exo_controls_stop_description">Dừng</string>
     <string name="exo_controls_vr_description">Chế độ thực tế ảo</string>
     <string name="exo_download_completed">Đã hoàn tất tải xuống</string>
@@ -599,7 +599,7 @@
     <string name="exo_track_surround">Âm thanh vòm</string>
     <string name="exo_track_surround_5_point_1">Âm thanh vòm 5.1</string>
     <string name="exo_track_surround_7_point_1">Âm thanh vòm 7.1</string>
-    <string name="exo_track_unknown">Không xác định</string>
+    <string name="exo_track_unknown">Không xác định</string>
     <string name="exo_track_unknown_name">Không xác định (%1$s)</string>
     <string name="expand_button_title">Mở rộng</string>
     <string name="expand_gallery_options_talkback">Mở rộng tùy chọn Khóa tạp chí</string>
@@ -779,7 +779,7 @@
     <string name="glance_previous_nudge_subtext">Trượt xuống</string>
     <string name="glance_previous_nudge_title">Xem hình nền trước</string>
     <string name="glance_reactivation_btn">Nâng cấp ngay</string>
-    <string name="glance_reactivation_content">Nhận cập nhật mới nhất về tin tức trực tiếp, giải trí, thể thao và nhiều nội dung hấp dẫn khác!</string>
+    <string name="glance_reactivation_content">Nhận cập nhật mới nhất về tin tức trực tiếp, giải trí, thể thao và nhiều nội dung hấp dẫn khác!</string>
     <string name="glance_reactivation_title">Nâng cấp Màn hình khóa</string>
     <string name="glance_read_more">Đọc thêm</string>
     <string name="glance_sdk_articalpeek_summary_01">Giải trí trên Màn hình khóa với nhiều nội dung thú vị!</string>
@@ -811,7 +811,7 @@
     <string name="google_login_btn_content_description">Đăng nhập bằng Google</string>
     <string name="goto_confirm">Cài đặt</string>
     <string name="goto_sign_up">Tạo tài khoản</string>
-    <string name="haokan_cookie_content">Khi bạn chạm hình ảnh và câu chuyện trong Khóa tạp chí, chúng tôi sẽ mở phiên bản đầy đủ trong trình duyệt của bạn. Levect, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi, sau đó có thể kiến nghị nội dung và quảng cáo bổ sung phù hợp với sở thích của bạn. Nếu bạn đồng ý kích hoạt tính năng này, Levect sẽ đặt cookie trên thiết bị của bạn thông qua trình duyệt, như được mô tả trong &lt;a href=\"%1$s\"&gt;Chính sách Cookie&lt;/a&gt; của Levect. Nếu bạn từ chối sử dụng cookie, các mục của Khóa tạp chí sẽ tiếp tục xuất hiện trên Màn hình khóa và các câu chuyện đầy đủ sẽ được mở trong trình duyệt, nhưng các kiến nghị bổ sung sẽ không được chọn cụ thể cho bạn. Bạn có thể thay đổi tùy chọn của mình bất cứ lúc nào trong Cài đặt.</string>
+    <string name="haokan_cookie_content">Khi bạn chạm hình ảnh và câu chuyện trong Khóa tạp chí, chúng tôi sẽ mở phiên bản đầy đủ trong trình duyệt của bạn. Levect, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi, sau đó có thể kiến nghị nội dung và quảng cáo bổ sung phù hợp với sở thích của bạn. Nếu bạn đồng ý kích hoạt tính năng này, Levect sẽ đặt cookie trên thiết bị của bạn thông qua trình duyệt, như được mô tả trong &lt;a href=\"%1$s\"&gt;Chính sách Cookie&lt;/a&gt; của Levect. Nếu bạn từ chối sử dụng cookie, các mục của Khóa tạp chí sẽ tiếp tục xuất hiện trên Màn hình khóa và các câu chuyện đầy đủ sẽ được mở trong trình duyệt, nhưng các kiến nghị bổ sung sẽ không được chọn cụ thể cho bạn. Bạn có thể thay đổi tùy chọn của mình bất cứ lúc nào trong Cài đặt.</string>
     <string name="header_help">Trợ giúp</string>
     <string name="heavenly_stems_bing">"Bính "</string>
     <string name="heavenly_stems_ding">"Đinh "</string>
@@ -826,7 +826,7 @@
     <string name="help_answer_category1_answer1_1">%d. Làm cách nào để tôi sử dụng ảnh của riêng mình cho Khóa tạp chí?</string>
     <string name="help_answer_category1_answer1_2">Thực hiện theo các bước bên dưới để thêm ảnh của riêng bạn vào Khóa tạp chí:</string>
     <string name="help_answer_category1_answer1_4"><Data>Bạn có thể chọn ảnh của riêng mình bằng cách vào Cài đặt &gt; Màn hình khóa &gt; Khóa tạp chí &gt; Cài đặt Khóa tạp chí &gt; &lt;a href=\"%2$s\"&gt;Quản lý hình nền đã chọn&lt;/a&gt;, sau đó chạm vào "+" để chọn ảnh từ Thư viện.</Data></string>
-    <string name="help_answer_category1_answer1_5">Bạn có thể sử dụng Mix Hình nền để hiển thị sự kết hợp giữa ảnh Khóa tạp chí và ảnh của riêng bạn, ví dụ: hiển thị %1$d ảnh cho mỗi %2$d/%3$d/%4$d/%5$d hình nền Khóa tạp chí.</string>
+    <string name="help_answer_category1_answer1_5">Bạn có thể sử dụng Mix Hình nền để hiển thị sự kết hợp giữa ảnh Khóa tạp chí và ảnh của riêng bạn, ví dụ: hiển thị %1$d ảnh cho mỗi %2$d/%3$d/%4$d/%5$d hình nền Khóa tạp chí.</string>
     <string name="help_answer_category1_answer2_1">%d. Làm cách nào để bật và tắt Khóa tạp chí?</string>
     <string name="help_answer_category1_answer2_2">Thực hiện theo các bước bên dưới để bật hoặc tắt Khóa tạp chí:</string>
     <string name="help_answer_category1_answer2_3"><Data>Phương pháp &lt;xliff:g id=item1 refersto=1&gt;%1$d&lt;/xliff:g&gt;: Vào Cài đặt &gt; Màn hình khóa &gt; &lt;a href=\"%2$s\"&gt;Khóa tạp chí&lt;/a&gt; &gt; Trình chiếu Màn hình khóa.</Data></string>
@@ -924,7 +924,7 @@
     <string name="like_talkback">Thích</string>
     <string name="liked">Đã thích</string>
     <string name="liked_action_talkback">Phím thích, đã thích</string>
-    <string name="lite_content">Bố cục đơn giản và lối tắt thuận tiện</string>
+    <string name="lite_content">Bố cục đơn giản và lối tắt thuận tiện</string>
     <string name="lite_mode">Chế độ thu gọn</string>
     <string name="lite_mode_privacy_content">Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp dịch vụ bên thứ ba đáng tin cậy của chúng tôi để tiếp tục.</string>
     <string name="lks_apply_wallpaper_dlg_apply">Áp dụng</string>
@@ -1002,11 +1002,11 @@
     <string name="local_default_category">Danh mục cài sẵn cục bộ</string>
     <string name="lock_screen_date">EEEE, d MMMM</string>
     <string name="lock_screen_date_12">EEEE, d MMMM</string>
-    <string name="lock_screen_guide_remind_title">Khám phá hình nền thú vị</string>
+    <string name="lock_screen_guide_remind_title">Khám phá hình nền thú vị</string>
     <string name="lock_screen_guide_slide_right_title">Trượt sang phải</string>
     <string name="lock_screen_preview_talkback">Xem trước màn hình khóa</string>
     <string name="lock_screen_show_ad_preference_desc">Bạn sẽ không thấy quảng cáo trên Màn hình khóa nếu bạn tắt tính năng này. Tuy nhiên, quảng cáo của bên thứ ba sẽ vẫn được hiển thị trên trang khám phá.</string>
-    <string name="lock_screen_show_ad_preference_title">Quảng cáo trên Màn hình khóa</string>
+    <string name="lock_screen_show_ad_preference_title">Quảng cáo trên Màn hình khóa</string>
     <string name="lock_show_permission_exception">Cho phép Trình quản lý hình nền hiển thị các mục trên màn hình khóa</string>
     <string name="lockscreen_h5_back_tv">Quay lại</string>
     <string name="lockscreen_h5_close_tv">Tắt</string>
@@ -1095,7 +1095,7 @@
     <string name="midnight">Ban đêm</string>
     <string name="minus_dialog_subtitle">Bật Khóa tạp chí để xem hình nền và câu chuyện thú vị bằng cách trượt sang phải từ Màn hình khóa.</string>
     <string name="minus_dialog_title">Bật Khóa tạp chí</string>
-    <string name="minus_one_screen_mode">Chế độ App vault</string>
+    <string name="minus_one_screen_mode">Chế độ App vault</string>
     <string name="minutes_15">Mỗi 15 phút</string>
     <string name="minutes_5">Mỗi 5 phút</string>
     <string name="mishop_login_other">Tài khoản khác</string>
@@ -1166,7 +1166,7 @@
     <string name="mix_dialog_subtitle">Nếu bạn xóa các hình nền đã chọn, chúng sẽ không hiển thị trong trình chiếu Màn hình khóa của bạn. Xóa ngay?</string>
     <string name="mix_dialog_title">Xóa hình nền đã chọn?</string>
     <string name="mix_title_album">Thư viện</string>
-    <string name="mix_title_other">Khác</string>
+    <string name="mix_title_other">Khác</string>
     <string name="mix_title_theme">Chủ đề</string>
     <string name="mode_auto_desc">Bật M</string>
     <string name="mode_auto_desc_open">Tự động nhận hình ảnh mới</string>
@@ -1301,8 +1301,8 @@
     <string name="not_interested_reason">Chọn lý do</string>
     <string name="not_interested_reason_1">Nội dung này không liên quan đến tôi</string>
     <string name="not_interested_reason_2">Tôi đã xem nội dung này trươc đây</string>
-    <string name="not_interested_reason_3">Tôi không thích chủ đề</string>
-    <string name="not_interested_reason_4">Tôi không thích ảnh</string>
+    <string name="not_interested_reason_3">Tôi không thích chủ đề</string>
+    <string name="not_interested_reason_4">Tôi không thích ảnh</string>
     <string name="not_interested_reason_5">Khác</string>
     <string name="not_interested_toast">Bạn sẽ ít nhìn thấy nội dung loại này.</string>
     <string name="not_logged_in_talkback">Chưa đăng nhập</string>
@@ -1325,15 +1325,15 @@
     <string name="notification_switch_action_open_2">Hiển thị thêm</string>
     <string name="notification_switch_action_open_3">Khám phá</string>
     <string name="notification_switch_action_open_4">Khám phá</string>
-    <string name="notification_switch_content_1">Khám phá hình nền và câu chuyện thú vị được tuyển chọn dành riêng cho bạn</string>
+    <string name="notification_switch_content_1">Khám phá hình nền và câu chuyện thú vị được tuyển chọn dành riêng cho bạn</string>
     <string name="notification_switch_content_2">Không bao giờ chán với Màn hình khóa!</string>
     <string name="notification_switch_content_3">Thế giới hình nền phong phú đang chờ bạn</string>
     <string name="notification_switch_content_4">Nhiều điều thú vị cần khám phá</string>
     <string name="notification_switch_content_5">Ảnh ấn tượng và câu chuyện hấp dẫn</string>
     <string name="notification_switch_title_1">Khám phá thế giới hình nền phong phú</string>
-    <string name="notification_switch_title_2">Muốn tự động thay đổi hình nền Màn hình khóa?</string>
+    <string name="notification_switch_title_2">Muốn tự động thay đổi hình nền Màn hình khóa?</string>
     <string name="notification_switch_title_3">Thay đổi diện mạo mới cho màn hình khóa</string>
-    <string name="notification_switch_title_4">Khám phá hình nền và câu chuyện thú vị được tuyển chọn dành riêng cho bạn</string>
+    <string name="notification_switch_title_4">Khám phá hình nền và câu chuyện thú vị được tuyển chọn dành riêng cho bạn</string>
     <string name="notification_switch_title_5">Ảnh mới được gửi mỗi ngày</string>
     <string name="notifications_permission_confirm">Cho phép</string>
     <string name="notifications_permission_decline">Không cho phép</string>
@@ -1794,7 +1794,7 @@
     <string name="privacy_dialog_a_c">Đồng ý</string>
     <string name="privacy_dialog_content">Để truy cập các dịch vụ trên, trước tiên hãy đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của chúng tôi. Bạn có thể thay đổi các cài đặt này bất cứ lúc nào.</string>
     <string name="privacy_dialog_message">Nếu bạn đồng ý và bật Khóa tạp chí, chúng tôi sẽ không sử dụng dữ liệu của bạn để cá nhân mà không có sự đồng ý của bạn. Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp dịch vụ bên thứ ba đáng tin cậy của chúng tôi trước khi sử dụng Khóa tạp chí.</string>
-    <string name="privacy_dialog_message_2">Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Thỏa thuận Giấy phép Người dùng cuối Glance&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; để bắt đầu.</string>
+    <string name="privacy_dialog_message_2">Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Thỏa thuận Giấy phép Người dùng cuối Glance&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; để bắt đầu.</string>
     <string name="privacy_dialog_message_new">Nếu bạn bật tính năng này, Khóa tạp chí sẽ tự động hiển thị hình nền mới trên Màn hình khóa.</string>
     <string name="privacy_dialog_message_pep">Nếu bạn đồng ý và bật Khóa tạp chí, chúng tôi sẽ không sử dụng dữ liệu của bạn để cá nhân mà không có sự đồng ý của bạn. Dịch vụ này có thể chứa quảng cáo. Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của chúng tôi trước khi sử dụng Khóa tạp chí.</string>
     <string name="privacy_dialog_message_update">Để giúp bạn đưa ra quyết định chính xác về thông tin bạn chia sẻ với chúng tôi, chúng tôi đã cập nhật &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt;. Việc bạn tiếp tục sử dụng các dịch vụ của chúng tôi sẽ được xem là bạn đã đồng ý với những thay đổi này.</string>
@@ -1853,7 +1853,7 @@
     <string name="register_by_local_phone_long_text">Tạo tài khoản</string>
     <string name="register_by_local_phone_short_text">Tạo tài khoản</string>
     <string name="remove">Xóa</string>
-    <string name="reopen_wallpaper_content">Bật lại Khóa tạp chí để giúp Màn hình khóa trông mới mẻ hơn. Đảm bảo chủ đề cài đặt sẵn được áp dụng trước khi bạn tiếp tục.</string>
+    <string name="reopen_wallpaper_content">Bật lại Khóa tạp chí để giúp Màn hình khóa trông mới mẻ hơn. Đảm bảo chủ đề cài đặt sẵn được áp dụng trước khi bạn tiếp tục.</string>
     <string name="reopen_wallpaper_title">Bật Khóa tạp chí</string>
     <string name="req_permission_dis_tip">Yêu cầu quyền</string>
     <string name="request_agree">Cho phép</string>
@@ -1878,7 +1878,7 @@
     <string name="restart_phone_bind_message">Sẽ mất một lúc để nhận tin nhắn SMS. Bắt đầu lại từ đầu?</string>
     <string name="restart_phone_bind_title">Thay đổi số điện thoại khôi phục</string>
     <string name="retain_dialog_btn_disable">Tắt</string>
-    <string name="retain_dialog_btn_photo">Sử dụng ảnh của bạn</string>
+    <string name="retain_dialog_btn_photo">Sử dụng ảnh của bạn</string>
     <string name="retain_dialog_btn_pick">Chọn sở thích</string>
     <string name="retain_dialog_title">Tại sao bạn lại tắt tính năng này?</string>
     <string name="retry">Thử lại</string>
@@ -1891,7 +1891,7 @@
     <string name="revocation_other_priv_ua">Bằng cách bật tính năng này, bạn đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của bên thứ ba.</string>
     <string name="revocation_revoking">Đang rút lại chấp thuận…</string>
     <string name="revocation_setting_content">Bằng cách tắt, bạn rút lại chấp thuận của mình đối với Chính sách Riêng tư của Khóa tạp chí. Chúng tôi sẽ ngừng thu thập thông tin cá nhân của bạn. Thông tin cá nhân đã được thu thập và lưu giữ (bao gồm cả thông tin được các nhà cung cấp nội dung bên thứ ba lưu giữ) sẽ bị xóa trong khoảng thời gian cụ thể theo yêu cầu của luật hiện hành. Khóa tạp chí cần thu thập thông tin cá nhân cần thiết để cung cấp cho bạn các dịch vụ cơ bản. Rút lại chấp thuận đối với Chính sách Riêng tư được coi là từ chối chấp nhận các dịch vụ dựa trên thông tin cá nhân được thu thập.</string>
-    <string name="revocation_setting_content_new">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư Khóa tạp chí. Chúng tôi sẽ dừng thu thập thông tin cá nhân của bạn. Thông tin cá nhân đã được thu thập và lưu giữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác. Do Khóa tạp chí cung cấp các dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc rút lại chấp thuận của bạn sẽ được coi là từ chối chấp nhận các dịch vụ này.</string>
+    <string name="revocation_setting_content_new">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư Khóa tạp chí. Chúng tôi sẽ dừng thu thập thông tin cá nhân của bạn. Thông tin cá nhân đã được thu thập và lưu giữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác. Do Khóa tạp chí cung cấp các dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc rút lại chấp thuận của bạn sẽ được coi là từ chối chấp nhận các dịch vụ này.</string>
     <string name="revocation_setting_summary">Bằng cách tắt, bạn rút lại chấp thuận của mình đối với Chính sách Riêng tư của Khóa tạp chí.</string>
     <string name="revocation_setting_summary_new">Khóa tạp chí sẽ tự động tắt nếu bạn rút lại chấp thuận.</string>
     <string name="revocation_setting_summary_other">Điều khoản và Điều kiện được cung cấp bởi bên thứ ba</string>
@@ -1958,10 +1958,10 @@
     <string name="setting_about_title">Chính sách Riêng tư</string>
     <string name="setting_advance_tab_title">Nâng cao</string>
     <string name="setting_advance_toggle_cta">Hiển thị phím xem nhanh trên Màn hình khóa</string>
-    <string name="setting_advice_subtitle">Mix Hình nền được đặt thành \"Chỉ kiến nghị\". Hình nền trên trang này sẽ không được hiển thị.</string>
+    <string name="setting_advice_subtitle">Mix Hình nền được đặt thành \"Chỉ kiến nghị\". Hình nền trên trang này sẽ không được hiển thị.</string>
     <string name="setting_advice_wallpaper_subtitle">Chỉ hiển thị hình nền được kiến nghị theo tùy chọn của bạn</string>
     <string name="setting_advice_wallpaper_title">Chỉ kiến nghị</string>
-    <string name="setting_carousel_mode">Cài đặt Mix Hình nền</string>
+    <string name="setting_carousel_mode">Cài đặt Mix Hình nền</string>
     <string name="setting_carousel_mode_description">Thêm ảnh của riêng bạn</string>
     <string name="setting_des">Dịch vụ trình chiếu do Trình duyệt hình nền cung cấp. Tìm kiếm "Trình duyệt hình nền" trong ứng dụng Cài đặt để xem tất cả các tùy chọn có sẵn.</string>
     <string name="setting_des_custom_only">Tính năng trình chiếu của chúng tôi nay đã có thể tùy chỉnh hoàn toàn. Bạn có thể điều chỉnh tần suất đổi hình nền trong Cài đặt &gt; Màn hình khóa &gt; Cài đặt Trình duyệt hình nền.</string>
@@ -1974,23 +1974,23 @@
     <string name="setting_gallery_freq_desc_v2">Chọn tần suất ảnh của bạn sẽ xuất hiện</string>
     <string name="setting_gallery_freq_dialog_title">Tần suất của ảnh Thư viện</string>
     <string name="setting_gallery_freq_title">Tần suất của ảnh Thư viện</string>
-    <string name="setting_gallery_freq_title_v2">Tần suất ảnh</string>
+    <string name="setting_gallery_freq_title_v2">Tần suất ảnh</string>
     <string name="setting_gallery_title">Thư viện ảnh</string>
-    <string name="setting_gallery_title_v2">Mix hình nền</string>
+    <string name="setting_gallery_title_v2">Mix hình nền</string>
     <string name="setting_glance_category_desc">Chọn những gì bạn muốn xem</string>
     <string name="setting_glance_category_title">Thư mục ảnh Glance</string>
     <string name="setting_head">Cài đặt</string>
-    <string name="setting_local_hint">Thêm ít nhất một hình nền để có thể đặt Mix Hình nền thành \"Chỉ ảnh đã chọn\"</string>
+    <string name="setting_local_hint">Thêm ít nhất một hình nền để có thể đặt Mix Hình nền thành \"Chỉ ảnh đã chọn\"</string>
     <string name="setting_local_manager">Quản lý hình nền đã chọn</string>
     <string name="setting_local_play_mode_subtitl">Chỉ hiển thị ảnh bạn đã chọn làm hình nền</string>
     <string name="setting_local_play_mode_title">Chỉ ảnh đã chọn</string>
-    <string name="setting_local_subtitle">Mix Hình nền được đặt thành \"Chỉ ảnh đã chọn\". Chỉ hình nền từ trang này sẽ được hiển thị.</string>
-    <string name="setting_mix_hint">Thêm ít nhất %d hình nền để có thể đặt Mix Hình nền thành \"Kết hợp\"</string>
+    <string name="setting_local_subtitle">Mix Hình nền được đặt thành \"Chỉ ảnh đã chọn\". Chỉ hình nền từ trang này sẽ được hiển thị.</string>
+    <string name="setting_mix_hint">Thêm ít nhất %d hình nền để có thể đặt Mix Hình nền thành \"Kết hợp\"</string>
     <string name="setting_mix_play_mode_subtitle">Hiển thị kết hợp các hình nền và hình ảnh được kiến nghị mà bạn chọn</string>
     <string name="setting_mix_play_mode_title">Kết hợp</string>
     <string name="setting_mix_retain_dialog_btn">Thêm</string>
     <string name="setting_mix_retain_dialog_content">Bạn có thể tắt Khóa tạp chí hoặc thêm ảnh của riêng bạn vào Màn hình khóa.</string>
-    <string name="setting_mix_subtitle">Mix Hình nền được đặt thành \"Kết hợp\". Bạn có thể đặt tần suất các hình nền đã chọn sẽ xuất hiện.</string>
+    <string name="setting_mix_subtitle">Mix Hình nền được đặt thành \"Kết hợp\". Bạn có thể đặt tần suất các hình nền đã chọn sẽ xuất hiện.</string>
     <string name="setting_no_favor_wallpaper_hint">Không có hình nền yêu thích</string>
     <string name="setting_ok">Cài đặt</string>
     <string name="setting_pictorial_mode">Trượt sang phải để xem thêm</string>
@@ -1999,7 +1999,7 @@
     <string name="setting_preferences_title">Tùy chọn của bạn</string>
     <string name="setting_prov_enable_desc">Cách thú vị để mở khóa điện thoại</string>
     <string name="setting_prov_enable_title">Bật</string>
-    <string name="setting_prov_enable_title_2">Mix Hình nền</string>
+    <string name="setting_prov_enable_title_2">Mix Hình nền</string>
     <string name="setting_prov_enable_title_3">Màn hình khóa</string>
     <string name="setting_recommendation_title">Đề nghị cho bạn</string>
     <string name="setting_retain_dialog_content">Bạn sẽ không nhận được hình nền và câu chuyện mới hiển thị trên Màn hình khóa nếu bạn tắt tính năng này.</string>
@@ -2217,14 +2217,14 @@
     <string name="system_error_info">Hệ thống đang bận. Chờ một hoặc hai phút và thử lại.</string>
     <string name="tab">Thẻ</string>
     <string name="tab_user_title_bar_text">Cài đặt</string>
-    <string name="taboola_access_non_personal_data">Nếu bạn rút lại chấp thuận đối với việc truy cập và sử dụng dữ liệu phi cá nhân từ thiết bị của mình, dịch vụ Khóa tạp chí sẽ bị vô hiệu hóa và mọi dữ liệu thu thập được sẽ bị xóa trong khoảng thời gian được chỉ định trong luật và quy định hiện hành.</string>
+    <string name="taboola_access_non_personal_data">Nếu bạn rút lại chấp thuận đối với việc truy cập và sử dụng dữ liệu phi cá nhân từ thiết bị của mình, dịch vụ Khóa tạp chí sẽ bị vô hiệu hóa và mọi dữ liệu thu thập được sẽ bị xóa trong khoảng thời gian được chỉ định trong luật và quy định hiện hành.</string>
     <string name="taboola_agree_cookie">Chấp nhận cookie</string>
-    <string name="taboola_cookies_content_one">Khi bạn chạm hình ảnh và câu chuyện trong Khóa tạp chí, chúng tôi sẽ mở phiên bản đầy đủ trong trình duyệt của bạn. Taboola, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi, sau đó có thể kiến nghị nội dung và quảng cáo bổ sung phù hợp với sở thích của bạn. Nếu bạn đồng ý kích hoạt tính năng này, Taboola sẽ đặt cookie trên thiết bị của bạn thông qua trình duyệt, như được mô tả trong &lt;a href=\"%1$s\"&gt;Chính sách cookie&lt;/a&gt; của Taboola. Nếu bạn từ chối sử dụng cookie, các mục của Khóa tạp chí sẽ tiếp tục xuất hiện trên Màn hình khóa và các câu chuyện đầy đủ sẽ được mở trong trình duyệt, nhưng các kiến nghị bổ sung sẽ không được chọn cụ thể cho bạn. Bạn có thể thay đổi tùy chọn của mình bất cứ lúc nào trong Cài đặt.</string>
-    <string name="taboola_cookies_content_two">Quyết định xem bạn có muốn nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi sử dụng cookie để cá nhân hóa kiến nghị nội dung và quảng cáo dựa trên sở thích của bạn hay không.</string>
-    <string name="taboola_cookies_discover">KHÁM PHÁ</string>
-    <string name="taboola_cookies_title">Cookie và nội dung cá nhân</string>
+    <string name="taboola_cookies_content_one">Khi bạn chạm hình ảnh và câu chuyện trong Khóa tạp chí, chúng tôi sẽ mở phiên bản đầy đủ trong trình duyệt của bạn. Taboola, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi, sau đó có thể kiến nghị nội dung và quảng cáo bổ sung phù hợp với sở thích của bạn. Nếu bạn đồng ý kích hoạt tính năng này, Taboola sẽ đặt cookie trên thiết bị của bạn thông qua trình duyệt, như được mô tả trong &lt;a href=\"%1$s\"&gt;Chính sách cookie&lt;/a&gt; của Taboola. Nếu bạn từ chối sử dụng cookie, các mục của Khóa tạp chí sẽ tiếp tục xuất hiện trên Màn hình khóa và các câu chuyện đầy đủ sẽ được mở trong trình duyệt, nhưng các kiến nghị bổ sung sẽ không được chọn cụ thể cho bạn. Bạn có thể thay đổi tùy chọn của mình bất cứ lúc nào trong Cài đặt.</string>
+    <string name="taboola_cookies_content_two">Quyết định xem bạn có muốn nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi sử dụng cookie để cá nhân hóa kiến nghị nội dung và quảng cáo dựa trên sở thích của bạn hay không.</string>
+    <string name="taboola_cookies_discover">KHÁM PHÁ</string>
+    <string name="taboola_cookies_title">Cookie và nội dung cá nhân</string>
     <string name="taboola_cookies_title_new">Nội dung và quảng cáo bên thứ ba</string>
-    <string name="taboola_privacy_content_one">Kiến nghị Khóa tạp chí được cung cấp bởi Taboola, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi. Để cung cấp nội dung này, Taboola cần truy cập và lưu trữ dữ liệu phi cá nhân từ thiết bị của bạn, bao gồm ngôn ngữ hệ thống và loại trình duyệt. Bạn có thể tìm hiểu cách Taboola sử dụng dữ liệu thu thập được trong &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của Taboola. Đọc và đồng ý với các điều khoản và điều kiện được cung cấp trong các tài liệu này trước khi bạn tiếp tục. Nếu bạn không đồng ý, dịch vụ Khóa tạp chí sẽ bị vô hiệu hóa.</string>
+    <string name="taboola_privacy_content_one">Kiến nghị Khóa tạp chí được cung cấp bởi Taboola, nhà cung cấp nội dung bên thứ ba đáng tin cậy của chúng tôi. Để cung cấp nội dung này, Taboola cần truy cập và lưu trữ dữ liệu phi cá nhân từ thiết bị của bạn, bao gồm ngôn ngữ hệ thống và loại trình duyệt. Bạn có thể tìm hiểu cách Taboola sử dụng dữ liệu thu thập được trong &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của Taboola. Đọc và đồng ý với các điều khoản và điều kiện được cung cấp trong các tài liệu này trước khi bạn tiếp tục. Nếu bạn không đồng ý, dịch vụ Khóa tạp chí sẽ bị vô hiệu hóa.</string>
     <string name="taboola_privacy_refuse">Không đồng ý</string>
     <string name="taboola_privacy_title">Điều khoản &amp; Chính sách Riêng tư</string>
     <string name="taboola_refuse_cookie">Từ chối cookie</string>
@@ -2233,7 +2233,7 @@
     <string name="tb_collapse_desc">Ẩn menu "Chia sẻ"</string>
     <string name="template_percent">%1$d%%.</string>
     <string name="temporary_not_available">"Tính năng này chưa khả dụng"</string>
-    <string name="term_condition_detail">Nhận những hình ảnh tuyệt đẹp và những câu chuyện thú vị được gửi đến Màn hình khóa của bạn mỗi ngày. Tính năng này sẽ không sử dụng dữ liệu của bạn để cá nhân hóa mà không có sự chấp thuận của bạn. Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp nội dung bên thứ ba trước khi sử dụng tính năng này.</string>
+    <string name="term_condition_detail">Nhận những hình ảnh tuyệt đẹp và những câu chuyện thú vị được gửi đến Màn hình khóa của bạn mỗi ngày. Tính năng này sẽ không sử dụng dữ liệu của bạn để cá nhân hóa mà không có sự chấp thuận của bạn. Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp nội dung bên thứ ba trước khi sử dụng tính năng này.</string>
     <string name="term_condition_message">Khóa tạp chí gửi những hình ảnh tuyệt đẹp và những câu chuyện thú vị đến Màn hình khóa của bạn mỗi ngày.</string>
     <string name="the_anniversary_of_lifting_martial_law">Kỷ niệm Ngày Thiết quân Luật</string>
     <string name="the_anti_aggression_day">Ngày phản chiến</string>
@@ -2352,7 +2352,7 @@
     <string name="update_email_address_dialog_title">Cập nhật email khôi phục</string>
     <string name="update_phone_notice">Thay đổi cài đặt bảo mật</string>
     <string name="upload_error_log">Tải lên nhật ký</string>
-    <string name="use_mobile_tip">Dường như bạn chưa kết nối Wi-Fi. Sử dụng dữ liệu di động có thể phát sinh phí bổ sung.</string>
+    <string name="use_mobile_tip">Dường như bạn chưa kết nối Wi-Fi. Sử dụng dữ liệu di động có thể phát sinh phí bổ sung.</string>
     <string name="user_ac_click_to_login">Chạm để đăng nhập</string>
     <string name="user_ac_not_login">Chưa đăng nhập</string>
     <string name="user_agreement">user_agreement</string>
@@ -2375,9 +2375,9 @@
     <string name="wallpaper_creator_empty_dlg_content">Các bước đơn giản, hình thành ngay. Nhập ảnh vẽ tay/ảnh khác, nhập một số lời nhắc và tạo ngay bốn ảnh nền cách điệu thông qua các mô hình lớn AI. Chọn cái ưng ý nhất và lưu vào album.</string>
     <string name="wallpaper_feed_title">Có thể bạn cũng thích</string>
     <string name="wallpaper_mix_from_gallery">Từ Thư viện</string>
-    <string name="wallpaper_mix_from_history">Đã sử dụng trước đây</string>
+    <string name="wallpaper_mix_from_history">Đã sử dụng trước đây</string>
     <string name="wallpaper_mix_from_lockscreen">Từ trình chỉnh sửa Màn hình khóa</string>
-    <string name="wallpaper_mix_from_theme">Từ Chủ đề</string>
+    <string name="wallpaper_mix_from_theme">Từ Chủ đề</string>
     <string name="wallpaper_on_lock_failure_msg">Không thể áp dụng hình nền</string>
     <string name="wallpaper_on_lock_success_msg">Đã thêm vào %1$s</string>
     <string name="wallpaper_relations_title">Đề xuất</string>

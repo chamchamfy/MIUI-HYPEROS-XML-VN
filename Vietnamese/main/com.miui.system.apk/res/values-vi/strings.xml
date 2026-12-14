@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="acousticguitar">Guitar mộc</string>
     <string name="add_frequent_phrases">Thêm cụm từ thường dùng</string>
@@ -7,6 +7,9 @@
     <string name="alarmclock">Đồng hồ báo thức</string>
     <string name="am">SA</string>
     <string name="amazonanimals_preview">Rừng nhiệt đới</string>
+    <string name="android_ringtone_default_with_actual">Nhạc chuông mặc định (%1$s)</string>
+    <string name="android_ringtone_silent">Không</string>
+    <string name="android_ringtone_unknown">Nhạc chuông không xác định</string>
     <string name="anniversary_of_lifting_martial_law">Kỷ niệm nâng cao thiết quân luật</string>
     <string name="anti_aggression_day">Ngày Chống Xâm Lược</string>
     <string name="app_name_which_call">Ứng dụng: %s</string>
@@ -35,8 +38,8 @@
     <string name="childhood">Tuổi thơ</string>
     <string name="childrens_day">Tết thiếu nhi</string>
     <string name="chimes">Cứ từ từ</string>
-    <string name="chinese_day_1">1</string>
-    <string name="chinese_day_10">10</string>
+    <string name="chinese_day_1">Mùng 1</string>
+    <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
     <string name="chinese_day_12">12</string>
     <string name="chinese_day_13">13</string>
@@ -46,7 +49,7 @@
     <string name="chinese_day_17">17</string>
     <string name="chinese_day_18">18</string>
     <string name="chinese_day_19">19</string>
-    <string name="chinese_day_2">2</string>
+    <string name="chinese_day_2">Mùng 2</string>
     <string name="chinese_day_20">20</string>
     <string name="chinese_day_21">21</string>
     <string name="chinese_day_22">22</string>
@@ -57,14 +60,14 @@
     <string name="chinese_day_27">27</string>
     <string name="chinese_day_28">28</string>
     <string name="chinese_day_29">29</string>
-    <string name="chinese_day_3">3</string>
+    <string name="chinese_day_3">Mùng 3</string>
     <string name="chinese_day_30">30</string>
-    <string name="chinese_day_4">4</string>
-    <string name="chinese_day_5">5</string>
-    <string name="chinese_day_6">6</string>
-    <string name="chinese_day_7">7</string>
-    <string name="chinese_day_8">8</string>
-    <string name="chinese_day_9">9</string>
+    <string name="chinese_day_4">Mùng 4</string>
+    <string name="chinese_day_5">Mùng 5</string>
+    <string name="chinese_day_6">Mùng 6</string>
+    <string name="chinese_day_7">Mùng 7</string>
+    <string name="chinese_day_8">Mùng 8</string>
+    <string name="chinese_day_9">Mùng 9</string>
     <string name="chinese_day_elementary">Tết D.lịch</string>
     <string name="chinese_digit_eight">8</string>
     <string name="chinese_digit_five">5</string>
@@ -125,8 +128,8 @@
     <string name="cta_check_reminder">Không hiển thị lại</string>
     <string name="cta_message_license">Bằng việc sử dụng sản phẩm này, bạn đồng ý với điều khoản trong Điều khoản Dịch vụ và Chính sách Riêng tư.</string>
     <string name="cta_message_permission">Ứng dụng này cần %2$s để hoạt động bình thường.</string>
-    <string name="cta_permission_and"> và </string>
-    <string name="cta_permission_delimiter">, </string>
+    <string name="cta_permission_and">và</string>
+    <string name="cta_permission_delimiter">,</string>
     <string name="cta_title">Điều khoản Sử dụng</string>
     <string name="cuckooclock">Đồng hồ cuckoo</string>
     <string name="dance">Khiêu vũ</string>
@@ -161,8 +164,8 @@
     <string name="empty" />
     <string name="energy">Năng lượng</string>
     <string name="enthusiastic">Nhiệt thành</string>
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="evening">CH</string>
     <string name="expect">Phấn khích</string>
     <string name="fadein">Rõ dần</string>
@@ -265,7 +268,7 @@
     <string name="heavenly_stems_yi">"Ất "</string>
     <string name="heavy_snow">Đại Tuyết</string>
     <string name="hksar_establishment_day">Ngày thành lập HKSAR</string>
-    <string name="hoar_frost_falls">Tuyết Sương</string>
+    <string name="hoar_frost_falls">Sương Giáng</string>
     <string name="icelatte">Ice latte</string>
     <string name="incomingmessage">Tin nhắn đến</string>
     <string name="insects_awaken">Kinh Trập</string>

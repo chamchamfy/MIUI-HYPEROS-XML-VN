@@ -22,8 +22,8 @@
     <string name="abc_action_mode_done">Hoàn thành</string>
     <string name="abc_activity_chooser_view_see_all">Xem tất cả</string>
     <string name="abc_activitychooserview_choose_application">Chọn ứng dụng</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -84,7 +84,7 @@
     <string name="aiSearch_buildDB_dialog_gallery_search_title2">Thư viện AI</string>
     <string name="aiSearch_buildDB_dialog_gallery_search_title">Tìm kiếm Thư viện AI</string>
     <string name="aiSearch_buildDB_dialog_high_temperature_content">Tiếp tục phân tích khi thiết bị của bạn nguội đi.</string>
-    <string name="aiSearch_buildDB_dialog_high_temperature_title">Thiết bị quá nhiệt</string>
+    <string name="aiSearch_buildDB_dialog_high_temperature_title">Thiết bị quá nhiệt</string>
     <string name="aiSearch_buildDB_dialog_note_search_title">Tìm kiếm Ghi chú AI</string>
     <string name="aiSearch_buildDB_dialog_notice_window_five">Đã tạm dừng</string>
     <string name="aiSearch_buildDB_dialog_notice_window_four">Nội dung sẽ được phân tích trên thiết bị của bạn để cung cấp kết quả chính xác hơn. Phân tích đang tạm dừng và sẽ tiếp tục khi thiết bị của bạn được sạc và làm mát.</string>
@@ -270,7 +270,7 @@
     <string name="clearable_edittext_clear_description">Xóa</string>
     <string name="close">Đóng</string>
     <string name="cognition_cta_main_purpose">Công cụ nhận thức trên thiết bị có thể nhận biết các tình huống, tìm hiểu về sở thích của bạn và cung cấp cho bạn các dịch vụ chính xác và cá nhân hơn.</string>
-    <string name="cognition_cta_optional_Perm_Location_Desc">Truy cập và sửa tập tin được lưu trữ trên thiết bị</string>
+    <string name="cognition_cta_optional_Perm_Location_Desc">Truy cập và sửa tập tin được lưu trữ trên thiết bị</string>
     <string name="cognition_cta_runtime_Perm_Location_Desc">Để truy cập vị trí hiện tại của bạn</string>
     <string name="cognition_func_detail_msg">Nhận biết và dự đoán các tình huống và cung cấp các dịch vụ được cá nhân</string>
     <string name="cognition_func_name">Công cụ nhận thức trên thiết bị</string>
@@ -291,8 +291,8 @@
     <string name="cognition_os2_permission_default_desc_serchIndex">Để xây dựng chỉ số Tìm kiếm Xiaomi Hyper AI</string>
     <string name="cognition_os2_permission_default_desc_title">Công cụ Xiaomi HyperAI là trung tâm khả năng hệ thống thu thập và phân tích hành vi người dùng trên thiết bị của bạn để cung cấp khả năng nhận dạng cảnh và điều khiển thông minh cho các dịch vụ bao gồm Tìm kiếm Xiaomi HyperAI, Hỗ trợ tính toán và Công cụ sạc thông minh.</string>
     <string name="cognition_os2_permission_request_content_desc">Để cung cấp dịch vụ tìm kiếm nội dung, Công cụ Xiaomi HyperAI cần các quyền sau: %1$s.</string>
-    <string name="cognition_permission_all_files_name">Truy cập tất cả tập tin</string>
-    <string name="cognition_permission_calendar_name">Truy cập và sửa lịch</string>
+    <string name="cognition_permission_all_files_name">Truy cập tất cả tập tin</string>
+    <string name="cognition_permission_calendar_name">Truy cập và sửa lịch</string>
     <string name="cognition_permission_comma">", "</string>
     <string name="cognition_permission_contacts_to_grant_tip">Để đảm bảo sử dụng đúng cách Thông tin đồng hành, hãy chọn \"Luôn cho phép\"</string>
     <string name="cognition_permission_contacts_to_grant">Vui lòng bật quyền liên hệ</string>
@@ -307,7 +307,7 @@
     <string name="cognition_permission_guidance_desc">Để tính năng này hoạt động bình thường, cấp quyền sau và đặt thành \"Luôn cho phép\": %s</string>
     <string name="cognition_permission_guidance_message">Xiaomi HyperMind chỉ có thể hoạt động bình thường khi các quyền sau được cấp và được đặt thành \"Luôn cho phép\": %s</string>
     <string name="cognition_permission_guidance_title">Yêu cầu quyền</string>
-    <string name="cognition_permission_image_video_name">Truy cập ảnh và video</string>
+    <string name="cognition_permission_image_video_name">Truy cập ảnh và video</string>
     <string name="cognition_permission_location_msg">Để truy cập vị trí hiện tại của bạn</string>
     <string name="cognition_permission_location_name">\"Truy cập vị trí chính xác\"</string>
     <string name="cognition_permission_location">Thông tin vị trí</string>
@@ -333,7 +333,7 @@
     <string name="cognition_privacy_dialog_get_mijia_data_message">Công cụ Mi AI cần thu thập thông tin về thiết bị nhà thông minh và cảnh trong Mi Home để tìm hiểu và sử dụng các mẫu. Xác nhận rằng bạn đã đăng nhập vào ứng dụng bằng tài khoản (%s), sau đó chạm \"Đồng ý\" để cho phép thu thập thông tin này.</string>
     <string name="cognition_privacy_dialog_get_mijia_data_title">Yêu cầu quyền</string>
     <string name="cognition_privacy_dialog_get_noti_permission_message">Đây là quyền yêu cầu. Bạn có thể cấp quyền này trong Cài đặt.</string>
-    <string name="cognition_privacy_dialog_get_noti_permission_title">Cho phép Xiaomi HyperMind gửi thông báo</string>
+    <string name="cognition_privacy_dialog_get_noti_permission_title">Cho phép Xiaomi HyperMind gửi thông báo</string>
     <string name="cognition_privacy_dialog_negative_button_mijia_text">Quay lại</string>
     <string name="cognition_privacy_dialog_negative_button_text">Thoát</string>
     <string name="cognition_privacy_dialog_permission_desc_location">Để nhận biết mối quan hệ giữa các vị trí cụ thể và việc sử dụng thiết bị nhà thông minh</string>
@@ -344,7 +344,7 @@
     <string name="cognition_privacy_dialog_reject_button_text">Không đồng ý</string>
     <string name="cognition_privacy_request">Ủy quyền</string>
     <string name="cognition_privacy_revoke_and">Rút lại chấp thuận sẽ tắt tính năng này</string>
-    <string name="cognition_privacy_revoke_dialog_message">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư của Công cụ nhận thức trên thiết bị. Chúng tôi sẽ dừng thu thập thông tin cá nhân của bạn, và thông tin cá nhân đã được thu thập và lưu trữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác. Do Công cụ nhận thức trên thiết bị cung cấp các dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc rút lại chấp thuận của bạn sẽ được coi là từ chối chấp nhận các dịch vụ này.</string>
+    <string name="cognition_privacy_revoke_dialog_message">Nếu tiếp tục, bạn sẽ rút lại chấp thuận của mình đối với Chính sách Riêng tư của Công cụ nhận thức trên thiết bị. Chúng tôi sẽ dừng thu thập thông tin cá nhân của bạn, và thông tin cá nhân đã được thu thập và lưu trữ sẽ bị xóa trong khoảng thời gian cụ thể theo luật và quy định hiện hành trừ khi có yêu cầu khác. Do Công cụ nhận thức trên thiết bị cung cấp các dịch vụ dựa trên việc thu thập thông tin cá nhân cần thiết, việc rút lại chấp thuận của bạn sẽ được coi là từ chối chấp nhận các dịch vụ này.</string>
     <string name="cognition_privacy_revoke_dialog_negative_count">Rút lại (%d giây)</string>
     <string name="cognition_privacy_revoke_dialog_negative">Rút lại</string>
     <string name="cognition_privacy_revoke_dialog_positive">Hủy</string>
@@ -361,7 +361,7 @@
     <string name="common_google_play_services_enable_button">Bật</string>
     <string name="common_google_play_services_enable_text">%1$s sẽ không hoạt động nếu bạn không bật dịch vụ của Google Play.</string>
     <string name="common_google_play_services_enable_title">Bật dịch vụ của Google Play</string>
-    <string name="common_google_play_services_install_button">Cài đặt</string>
+    <string name="common_google_play_services_install_button">Cài đặt</string>
     <string name="common_google_play_services_install_text">%1$s sẽ không chạy nếu không có dịch vụ của Google Play. Thiết bị của bạn bị thiếu dịch vụ này.</string>
     <string name="common_google_play_services_install_title">Cài đặt dịch vụ của Google Play</string>
     <string name="common_google_play_services_notification_channel_name">Phạm vi cung cấp Dịch vụ Google Play</string>
@@ -374,7 +374,7 @@
     <string name="common_google_play_services_updating_text">%1$s sẽ không chạy nếu không có dịch vụ của Google Play. Dịch vụ này hiện đang cập nhật.</string>
     <string name="common_google_play_services_wear_update_text">Cần phiên bản mới của dịch vụ Google Play. Dịch vụ sẽ sớm tự động cập nhật.</string>
     <string name="common_open_on_phone">Mở trên điện thoại</string>
-    <string name="common_signin_button_text_long">Đăng nhập bằng Google</string>
+    <string name="common_signin_button_text_long">Đăng nhập bằng Google</string>
     <string name="common_signin_button_text">Đăng nhập</string>
     <string name="copy_direct_action_alipay">Mở Alipay</string>
     <string name="copy_direct_action_baiduapp_kuaidi">Gói hàng</string>
@@ -603,8 +603,8 @@
     <string name="download_update">Cập nhật</string>
     <string name="early_morning">Buổi sáng</string>
     <string name="empty" />
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="error_a11y_label">Lỗi: không hợp lệ</string>
     <string name="error_icon_content_description">Lỗi</string>
     <string name="evening">Buổi chiều</string>
@@ -882,7 +882,7 @@
     <string name="passport_account_empty_user_name">Nhập tên của bạn</string>
     <string name="passport_account_error_all_space_user_name">Tên không được chứa toàn khoảng trống</string>
     <string name="passport_account_error_invalid_user_name">Tên không thể chứa &lt;, &gt;, hoặc /</string>
-    <string name="passport_account_error_longer_user_name">Tên không được dài hơn %d ký tự</string>
+    <string name="passport_account_error_longer_user_name">Tên không được dài hơn %d ký tự</string>
     <string name="passport_account_error_shorter_user_name">Tên phải dài hơn %d ký tự</string>
     <string name="passport_account_error_user_name">Biệt danh này không hợp lệ. Hãy thử biệt danh khác.</string>
     <string name="passport_account_invalid_user_avatar">Ảnh này không hợp lệ. Hãy thử ảnh khác.</string>
@@ -934,7 +934,7 @@
     <string name="passport_error_dup_binded_email">Địa chỉ email này đã được liên kết với một tài khoản Xiaomi. Vui lòng thay đổi địa chỉ email của bạn hoặc hủy liên kết và thử lại.</string>
     <string name="passport_error_empty_password">Nhập mật khẩu của bạn</string>
     <string name="passport_error_empty_pwd">Mật khẩu không thể để trống</string>
-    <string name="passport_error_empty_user_id">Nhập tên người dùng của bạn</string>
+    <string name="passport_error_empty_user_id">Nhập tên người dùng của bạn</string>
     <string name="passport_error_illegal_pwd">Định dạng mật khẩu không hợp lệ</string>
     <string name="passport_error_invalid_bind_address">Định dạng địa chỉ bạn đã nhập không chính xác</string>
     <string name="passport_error_length_limit">Văn bản bạn nhập quá dài</string>
@@ -942,7 +942,7 @@
     <string name="passport_error_no_password_user">Bạn chưa đặt mật khẩu. Đăng nhập bằng SMS.</string>
     <string name="passport_error_phone">Nhập số điện thoại hợp lệ</string>
     <string name="passport_error_server">Lỗi máy chủ</string>
-    <string name="passport_error_sms_limit">Quá nhiều mã xác minh được gửi đến số điện thoại này. Thử lại sau.</string>
+    <string name="passport_error_sms_limit">Quá nhiều mã xác minh được gửi đến số điện thoại này. Thử lại sau.</string>
     <string name="passport_error_ticket_invalid">Mã này không chính xác</string>
     <string name="passport_error_timeout_network_error">Yêu cầu hết thời gian</string>
     <string name="passport_error_token_expired">Mã đã hết hạn. Thử lại.</string>
@@ -985,7 +985,7 @@
     <string name="passport_page_load_failed">Không thể mở trang</string>
     <string name="passport_password_hide_show">Ẩn mật khẩu</string>
     <string name="passport_password_login_btn">Đăng nhập</string>
-    <string name="passport_password_not_show">Không hiển thị mật khẩu</string>
+    <string name="passport_password_not_show">Không hiển thị mật khẩu</string>
     <string name="passport_password_req_notice">Mật khẩu phải dài từ %1$d–%2$d ký tự và bao gồm ít nhất hai trong số sau: số, chữ cái và ký hiệu đặc biệt</string>
     <string name="passport_password_show">Hiển thị mật khẩu</string>
     <string name="passport_phone_auto_login_register_with_local_number">Tạo tài khoản</string>
@@ -1010,10 +1010,10 @@
     <string name="passport_request_permission_title">Yêu cầu quyền</string>
     <string name="passport_resend_email_reach_limit_message">Bạn đã gửi quá nhiều email trong một khoảng thời gian ngắn. Nếu lâu rồi bạn chưa nhận được thì có thể email đã bị chặn nhầm. Vui lòng kiểm tra danh sách thư rác của bạn.</string>
     <string name="passport_resend_email_reach_limit_title">Quá nhiều email gửi lại</string>
-    <string name="passport_resend_ticket">Gửi lại mã</string>
+    <string name="passport_resend_ticket">Gửi lại mã</string>
     <string name="passport_retry">Thử lại</string>
     <string name="passport_same_new_and_old_pwd">Không thể giống với mật khẩu ban đầu</string>
-    <string name="passport_send_sms_to">Mã đã được gửi đến %1$s</string>
+    <string name="passport_send_sms_to">Mã đã được gửi đến %1$s</string>
     <string name="passport_send_too_many_code">Quá nhiều mã xác minh được gửi đến số điện thoại này. Vui lòng chờ sau 24 giờ và thử lại.</string>
     <string name="passport_sending_vcode">Đang gửi mã…</string>
     <string name="passport_service_error">Lỗi dịch vụ</string>

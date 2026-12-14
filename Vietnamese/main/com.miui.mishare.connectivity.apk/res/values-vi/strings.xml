@@ -11,8 +11,8 @@
     <string name="abc_action_mode_done">Hoàn thành</string>
     <string name="abc_activity_chooser_view_see_all">Xem tất cả</string>
     <string name="abc_activitychooserview_choose_application">Chọn ứng dụng</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -72,8 +72,8 @@
     <string name="cancel_send">Đã hủy chuyển tiếp</string>
     <string name="cancel_task">Hủy</string>
     <string name="canceled">Đã hủy</string>
-    <string name="chinese_day_1">1</string>
-    <string name="chinese_day_10">10</string>
+    <string name="chinese_day_1">Mùng 1</string>
+    <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
     <string name="chinese_day_12">12</string>
     <string name="chinese_day_13">13</string>
@@ -83,7 +83,7 @@
     <string name="chinese_day_17">17</string>
     <string name="chinese_day_18">18</string>
     <string name="chinese_day_19">19</string>
-    <string name="chinese_day_2">2</string>
+    <string name="chinese_day_2">Mùng 2</string>
     <string name="chinese_day_20">20</string>
     <string name="chinese_day_21">21</string>
     <string name="chinese_day_22">22</string>
@@ -94,14 +94,14 @@
     <string name="chinese_day_27">27</string>
     <string name="chinese_day_28">28</string>
     <string name="chinese_day_29">29</string>
-    <string name="chinese_day_3">3</string>
+    <string name="chinese_day_3">Mùng 3</string>
     <string name="chinese_day_30">30</string>
-    <string name="chinese_day_4">4</string>
-    <string name="chinese_day_5">5</string>
-    <string name="chinese_day_6">6</string>
-    <string name="chinese_day_7">7</string>
-    <string name="chinese_day_8">8</string>
-    <string name="chinese_day_9">9</string>
+    <string name="chinese_day_4">Mùng 4</string>
+    <string name="chinese_day_5">Mùng 5</string>
+    <string name="chinese_day_6">Mùng 6</string>
+    <string name="chinese_day_7">Mùng 7</string>
+    <string name="chinese_day_8">Mùng 8</string>
+    <string name="chinese_day_9">Mùng 9</string>
     <string name="chinese_day_elementary">Tết D.lịch</string>
     <string name="chinese_digit_eight">8</string>
     <string name="chinese_digit_five">5</string>
@@ -194,8 +194,8 @@
     <string name="earthly_branches_zi">Tý</string>
     <string name="empty" />
     <string name="enable_midrop">Bật</string>
-    <string name="eras_ad">Sau Công Nguyên</string>
-    <string name="eras_bc">Trước Công Nguyên</string>
+    <string name="eras_ad">SCN</string>
+    <string name="eras_bc">TCN</string>
     <string name="err_send_short_connect_error">"Không thể kết nối"</string>
     <string name="err_send_short_remote_busy">Thiết bị đang bận</string>
     <string name="err_send_short_remote_cancel">Đã hủy</string>
@@ -743,7 +743,7 @@
     <string name="tap_share_connecting_wifi">"Đang kết nối với \"%1$s\""</string>
     <string name="tap_share_contact_person_describe">"Sử dụng Chạm để chia sẻ trên trang chi tiết liên hệ hoặc trang chọn, hoặc nhấn \"Chia sẻ\" để mở menu chia sẻ."</string>
     <string name="tap_share_contact_person_title">Chia sẻ liên hệ</string>
-    <string name="tap_share_content_describe" formatted="false">Người gửi có thể sử dụng Touch để chia sẻ theo các cách sau:\n%d. Chia sẻ ảnh và video bắt đầu bắt đầu bắt đầu bằng cách xem ảnh đầu của trong Gallery, trên trang chọn, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ tệp từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Để chia sẻ mạng Wi-Fi bạn đã kết nối, mọi cách mạng Wi-Fi hoặc nhấn mạng Wi-Fi đã kết nối để mọi các cuộc chia sẻ.\n%d. Chia sẻ liên hệ bắt đầu bắt đầu bắt đầu bắt đầu bằng cách xem trang chi tiết liên hệ, trên trang chọn, hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ trang web bắt đầu bắt đầu bằng cách mọi trang trong Mi Browser hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n2| Người gửi có thể sử dụng Touch để chia sẻ theo các cách sau:\n%d. Chia sẻ ảnh và video bắt đầu bắt đầu bắt đầu bằng cách xem ảnh đầu của trong Gallery, trên trang chọn, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ tệp từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Để chia sẻ mạng WLAN bạn đã kết nối, mọi cách mạng WLAN hoặc nhấn mạng WLAN đã kết nối để mọi các cuộc chia sẻ.\n%d. Chia sẻ liên hệ bắt đầu bắt đầu bắt đầu bằng cách xem trang chi tiết liên hệ, trên trang chọn, hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ trang web bắt đầu bắt đầu bằng cách mọi trang trong Mi Browser hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n3| Sử dụng Touch để chia sẻ từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi menu chia sẻ.\n4| Chia sẻ tệp\n5| Vào phòng nhóm trong Mobile Legends: Bang Bang để sử dụng Touch chia sẻ. Trước tiên cập nhật Mobile Legends: Bang Bang lên phiên bản %1$s hoặc mới hơn.\n6| Nhóm trò chơi\n7| Bạn có thể gửi các lói nội dung sau:\n8| Xem ảnh đầu trong Gallery hoặc nhấn và giữa để mọi trang chọn để sử dụng Touch chia sẻ, hoặc nhấn \"Send\" để mọi menu chia sẻ.\n9| Chia sẻ ảnh và video\n10| Chạm vùng NFC phía sau của hai thiết bị với nhau để nhanh chóng chia sẻ mục\n11| Kết nối với mạng Wi-Fi này?\n12| Kết nối với mạng WLAN này?\n13| Mở chi tiết vị trí trong Baidu Maps để sử dụng Touch chia sẻ, hoặc nhấn \"Share\" để mở menu chia sẻ. Trước tiên cập nhật Baidu Maps lên phiên bản %1$s hoặc mới hơn.\n14| Chia sẻ địa chỉ điều hướng\n15| Mở trang web trong Mi Browser để sử dụng Touch chia sẻ, hoặc nhấn \"Share\" để mở menu chia sẻ.\n16| Chia sẻ trang web\n17| Đang chuẩn bị\n18| Đang chuẩn bị tệp\n19| Chia sẻ mạng Wi-Fi này\n20| Chia sẻ mạng WLAN này\n21| Chạm mặt sau của hai thiết bị với nhau để chia sẻ mục\n22| Chạm mặt sau của hai thiết bị với nhau để chia sẻ mục\n23| Chạm để chia sẻ\n24| Không thể chia sẻ mạng này\n25| Kết nối đã hủy</string>
+    <string name="tap_share_content_describe" formatted="false">Người gửi có thể sử dụng Touch để chia sẻ theo các cách sau:\n%d. Chia sẻ ảnh và video bắt đầu bắt đầu bắt đầu bằng cách xem ảnh đầu của trong Gallery, trên trang chọn, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ tệp từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Để chia sẻ mạng Wi-Fi bạn đã kết nối, mọi cách mạng Wi-Fi hoặc nhấn mạng Wi-Fi đã kết nối để mọi các cuộc chia sẻ.\n%d. Chia sẻ liên hệ bắt đầu bắt đầu bắt đầu bắt đầu bằng cách xem trang chi tiết liên hệ, trên trang chọn, hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ trang web bắt đầu bắt đầu bằng cách mọi trang trong Mi Browser hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n2| Người gửi có thể sử dụng Touch để chia sẻ theo các cách sau:\n%d. Chia sẻ ảnh và video bắt đầu bắt đầu bắt đầu bằng cách xem ảnh đầu của trong Gallery, trên trang chọn, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ tệp từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi các cuộc chia sẻ.\n%d. Để chia sẻ mạng WLAN bạn đã kết nối, mọi cách mạng WLAN hoặc nhấn mạng WLAN đã kết nối để mọi các cuộc chia sẻ.\n%d. Chia sẻ liên hệ bắt đầu bắt đầu bắt đầu bằng cách xem trang chi tiết liên hệ, trên trang chọn, hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n%d. Chia sẻ trang web bắt đầu bắt đầu bằng cách mọi trang trong Mi Browser hoặc nhấn \"Share\" để mọi các cuộc chia sẻ.\n3| Sử dụng Touch để chia sẻ từ trang chọn của File Manager, hoặc nhấn \"Send\" để mọi menu chia sẻ.\n4| Chia sẻ tệp\n5| Vào phòng nhóm trong Mobile Legends: Bang Bang để sử dụng Touch chia sẻ. Trước tiên cập nhật Mobile Legends: Bang Bang lên phiên bản %1$s hoặc mới hơn.\n6| Nhóm trò chơi\n7| Bạn có thể gửi các lói nội dung sau:\n8| Xem ảnh đầu trong Gallery hoặc nhấn và giữa để mọi trang chọn để sử dụng Touch chia sẻ, hoặc nhấn \"Send\" để mọi menu chia sẻ.\n9| Chia sẻ ảnh và video\n10| Chạm vùng NFC phía sau của hai thiết bị với nhau để nhanh chóng chia sẻ mục\n11| Kết nối với mạng Wi-Fi này?\n12| Kết nối với mạng WLAN này?\n13| Mở chi tiết vị trí trong Baidu Maps để sử dụng Touch chia sẻ, hoặc nhấn \"Share\" để mở menu chia sẻ. Trước tiên cập nhật Baidu Maps lên phiên bản %1$s hoặc mới hơn.\n14| Chia sẻ địa chỉ điều hướng\n15| Mở trang web trong Mi Browser để sử dụng Touch chia sẻ, hoặc nhấn \"Share\" để mở menu chia sẻ.\n16| Chia sẻ trang web\n17| Đang chuẩn bị\n18| Đang chuẩn bị tệp\n19| Chia sẻ mạng Wi-Fi này\n20| Chia sẻ mạng WLAN này\n21| Chạm mặt sau của hai thiết bị với nhau để chia sẻ mục\n22| Chạm mặt sau của hai thiết bị với nhau để chia sẻ mục\n23| Chạm để chia sẻ\n24| Không thể chia sẻ mạng này\n25| Kết nối đã hủy</string>
     <string name="tap_share_content_describe_china" formatted="false">Người gửi có thể sử dụng Touch để chia sẻ theo các cách sau:\n%d. Chia sẻ ảnh và video bằng cách xem ảnh đầy đủ trong Gallery, trên trang chọn, hoặc bằng cách nhấn \"Send\" để mở cửa sổ chia sẻ.\n%d. Chia sẻ tệp từ trang chọn của File Manager, hoặc bằng cách nhấn \"Send\" để mở cửa sổ chia sẻ.\n%d. Để chia sẻ mạng WLAN mà bạn đang kết nối, mở danh sách WLAN hoặc nhấn mạng WLAN đã kết nối để mở cửa sổ chia sẻ.\n%d. Chia sẻ liên hệ bằng cách xem trang chi tiết liên hệ, trên trang chọn, hoặc bằng cách nhấn \"Share\" để mở cửa sổ chia sẻ.\n%d. Chia sẻ trang web bằng cách mở trang trong Mi Browser hoặc nhấn \"Share\" để mở cửa sổ chia sẻ.\n</string>
     <string name="tap_share_file_describe">Sử dụng Touch để chia sẻ từ trang chọn của File Manager, hoặc bằng cách nhấn \"Send\" để mở menu chia sẻ.</string>
     <string name="tap_share_file_title">Chia sẻ tệp</string>

@@ -17,11 +17,6 @@
         <item>Nhiều nhất 3 tiến trình</item>
         <item>Nhiều nhất 4 tiến trình</item>
     </string-array>
-    <string-array name="battery_labels">
-        <item>0%</item>
-        <item>50%</item>
-        <item>100%</item>
-    </string-array>
     <string-array name="battery_options">
         <item>Luôn hiển thị phần trăm</item>
         <item>Hiển thị phần trăm khi sạc (mặc định)</item>
@@ -56,9 +51,9 @@
         <item>Nỗ lực cao nhất (Tốc độ bit thích ứng)</item>
     </string-array>
     <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_titles">
-        <item>Được tối ưu hóa cho chất lượng âm thanh (990kb/s/909kb/s)</item>
+        <item>Được tối ưu hóa cho chất lượng âm thanh (990kbps/909kbps)</item>
         <item>Chất lượng kết nối và âm thanh cân bằng (660kbps/606kbps)</item>
-        <item>Được tối ưu hóa cho chất lượng kết nối (330kb/s/303kb/s)</item>
+        <item>Được tối ưu hóa cho chất lượng kết nối (330kbps/303kbps)</item>
         <item>Nỗ lực cao nhất (Tốc độ bit thích ứng)</item>
     </string-array>
     <string-array name="bluetooth_a2dp_codec_sample_rate_summaries">
@@ -106,7 +101,7 @@
     <string-array name="bluetooth_audio_active_device_summaries">
         <item></item>
         <item>" | Đang hoạt động"</item>
-        <item>" | Đang hoạt động (truyền thông)"</item>
+        <item>" | Đang hoạt động (phương tiện)"</item>
         <item>" | Đang hoạt động (âm thanh cuộc gọi)"</item>
     </string-array>
     <string-array name="bluetooth_avrcp_versions">

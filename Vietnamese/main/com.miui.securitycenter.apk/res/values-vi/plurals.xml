@@ -37,6 +37,9 @@
         <item quantity="one">Đã thêm %d ứng dụng</item>
         <item quantity="other">Đã thêm %d ứng dụng</item>
     </plurals>
+    <plurals name="anti_peeping_recommend_selected_tips">
+        <item quantity="other">Bật nhanh hiển thị riêng tư cho %1$d ứng dụng</item>
+    </plurals>
     <plurals name="app_behavior_dashboard_title_desc">
         <item quantity="one">%d ứng dụng</item>
         <item quantity="other">%d ứng dụng</item>
@@ -159,6 +162,9 @@
     <plurals name="applock_one_key_lock">
         <item quantity="one">%s ứng dụng sẽ được bảo vệ bằng Khóa ứng dụng</item>
         <item quantity="other">%s ứng dụng sẽ được bảo vệ bằng Khóa ứng dụng</item>
+    </plurals>
+    <plurals name="background_virus_scan_notification_title">
+        <item quantity="other">Đã phát hiện %d ứng dụng độc hại</item>
     </plurals>
     <plurals name="behavior_widget_app_text">
         <item quantity="one">%2$d ứng dụng bao gồm %1$s</item>
@@ -486,6 +492,9 @@
         <item quantity="one">Đã thêm %d trò chơi</item>
         <item quantity="other">Đã thêm %d trò chơi</item>
     </plurals>
+    <plurals name="intercept_accessibility_virus_notifiction_title">
+        <item quantity="other">Đã chặn %d ứng dụng độc hại</item>
+    </plurals>
     <plurals name="intl_perm_privacy_control_message_count">
         <item quantity="one">Bạn có thể bảo vệ %d mục</item>
         <item quantity="other">Bạn có thể bảo vệ %d mục</item>
@@ -704,6 +713,12 @@
         <item quantity="one">%d ngày</item>
         <item quantity="other">%d ngày</item>
     </plurals>
+    <plurals name="pc_battery_text_hour">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="pc_battery_text_minute">
+        <item quantity="other">%d phút</item>
+    </plurals>
     <plurals name="pc_can_be_optimize_numbers">
         <item quantity="one">%d mục</item>
         <item quantity="other">%d mục</item>
@@ -752,6 +767,9 @@
         <item quantity="one">Còn %s phút</item>
         <item quantity="other">Còn %s phút</item>
     </plurals>
+    <plurals name="pc_smart_charge_notify_summary_long_time_charge">
+        <item quantity="other">Trong %1$d ngày qua, phiên sạc khá dài. Sạc sẽ tạm dừng ở %2$s.</item>
+    </plurals>
     <plurals name="pc_statistics_battery_last_hour">
         <item quantity="one">Còn %d giờ</item>
         <item quantity="other">Còn %d giờ</item>
@@ -767,6 +785,18 @@
     <plurals name="pc_statistics_battery_use_second">
         <item quantity="one">%d giây kể từ lần sạc cuối</item>
         <item quantity="other">%d giây kể từ lần sạc cuối</item>
+    </plurals>
+    <plurals name="peep_protection_v2_category_group_title">
+        <item quantity="other">%1$s (%2$d)</item>
+    </plurals>
+    <plurals name="peep_protection_v2_count_apps">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="peep_protection_v2_count_strategies">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="peep_protection_v2_page_count">
+        <item quantity="other">%d trang</item>
     </plurals>
     <plurals name="people">
         <item quantity="one">Đã được %1$d người tải xuống</item>
@@ -1235,6 +1265,10 @@
         <item quantity="one">"Tối ưu quyền của %d ứng dụng"</item>
         <item quantity="other">"Tối ưu quyền của %d ứng dụng"</item>
     </plurals>
+    <plurals name="prem_optimization_notify_action_nomore_text">
+        <item quantity="one">Không nhắc lại trong %d ngày</item>
+        <item quantity="other">Không nhắc lại trong %d ngày</item>
+    </plurals>
     <plurals name="prem_optimization_notify_total_app_need_optimize">
         <item quantity="one">"Tối ưu quyền của %d ứng dụng để bảo mật cho bạn"</item>
         <item quantity="other">"Tối ưu quyền của %d ứng dụng để bảo mật cho bạn"</item>
@@ -1474,6 +1508,9 @@
     <plurals name="traffic_setting_app_count">
         <item quantity="one">%d ứng dụng</item>
         <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="uniauth_reset_lockscreen_sub_title">
+        <item quantity="other">Còn lại %1$d lần thử</item>
     </plurals>
     <plurals name="uninstall_game_count_title">
         <item quantity="one">"Chưa thêm %d trò chơi"</item>

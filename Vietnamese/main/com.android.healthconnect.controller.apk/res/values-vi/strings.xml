@@ -11,8 +11,8 @@
     <string name="a11y_unchecked">Chưa chọn</string>
     <string name="abc_action_bar_up_description">Vuốt lên</string>
     <string name="abc_action_mode_done">Hoàn thành</string>
-    <string name="abc_capital_off">Đóng</string>
-    <string name="abc_capital_on">Mở</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
     <string name="abc_menu_delete_shortcut_label">Xóa</string>
@@ -477,7 +477,7 @@
     <string name="hour_duration_accessibility">{count, plural, =1 {1 giờ} other {# giờ}}</string>
     <string name="hour_minute_duration_accessibility">%1$s %2$s</string>
     <string name="hour_minute_duration_short">%1$s godz %2$sm</string>
-    <string name="hula_hoop">Hưởng ứng vòng lắc</string>
+    <string name="hula_hoop">Hưởng ứng vòng lắc</string>
     <string name="hydration_lowercase_label">Lượng nước uống</string>
     <string name="hydration_read_content_description">Đọc lượng nước uống</string>
     <string name="hydration_uppercase_label">Lượng nước uống</string>

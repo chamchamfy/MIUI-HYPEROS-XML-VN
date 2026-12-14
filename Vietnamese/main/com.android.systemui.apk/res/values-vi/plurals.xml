@@ -138,8 +138,8 @@
         <item quantity="other">Tức thì</item>
     </plurals>
     <plurals name="in_num_minutes">
-        <item quantity="other">trong %d phút</item>
-        <item quantity="one">trong 1 phút</item>
+        <item quantity="other">Trong %d phút</item>
+        <item quantity="one">Trong 1 phút</item>
     </plurals>
     <plurals name="incorrect_pincode_remaining_attempts">
         <item quantity="other">Mã PIN không chính xác, còn lại %d lần thử</item>
@@ -254,6 +254,17 @@
     <plurals name="notification_num_channels_desc">
         <item quantity="other">Hơn 1 thông báo từ ứng dụng này %d</item>
         <item quantity="one">1 trên tổng số %d loại thông báo từ ứng dụng này</item>
+    </plurals>
+    <plurals name="notification_number">
+        <item quantity="other">%d thông báo</item>
+    </plurals>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one"> từ <annotation valueField="true">^1</annotation></item>
+        <item quantity="other"> từ <annotation valueField="true">^1 +^2 mục khác</annotation></item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="one"> có chứa <annotation valueField="true">“^1”</annotation></item>
+        <item quantity="other"> có chứa <annotation valueField="true">“^1” +^2 từ khóa khác</annotation></item>
     </plurals>
     <plurals name="num_minutes_ago">
         <item quantity="other">%d phút trước</item>
