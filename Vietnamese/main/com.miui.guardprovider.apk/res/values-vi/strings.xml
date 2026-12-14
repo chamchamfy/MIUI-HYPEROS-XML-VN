@@ -37,8 +37,8 @@
     <string name="abc_shareactionprovider_share_with">Chia sẻ với</string>
     <string name="abc_shareactionprovider_share_with_application">Chia sẻ với %s</string>
     <string name="abc_toolbar_collapse_description">Thu gọn</string>
-    <string name="accessibility_sliding_button_state_description_off">tắt</string>
-    <string name="accessibility_sliding_button_state_description_on">bật</string>
+    <string name="accessibility_sliding_button_state_description_off">Tắt</string>
+    <string name="accessibility_sliding_button_state_description_on">Bật</string>
     <string name="accessibility_tab_state_description_unselect">Chưa chọn</string>
     <string name="accessibility_tab_statedesc_unselect">Chưa chọn</string>
     <string name="actionbar_button_up_description">Quay lại</string>
@@ -93,8 +93,6 @@
     <string name="avast_virus_type_trjan_description">Virus này là trojan. Nó là một phần mềm độc hại khi chưa có sự cho phép vẫn có thể truy cập điều khiển từ xa vào thiết bị của người dùng. Trojan thường không có khả năng tự nhân bản như virus; Tuy nhiên, chúng có thể cài đặt phần mềm độc hại khác, đánh cắp dữ liệu người dùng, gây ra rò rỉ dữ liệu cá nhân và tổn thất tài sản.</string>
     <string name="avast_virus_type_unknown_description">Loại virus không xác định.</string>
     <string name="avast_virus_type_worm_description">Virus này là worm. Nó là một phần mềm độc hại độc lập, tự nhân bản chính nó để lây lan sang các thiết bị khác. Lợi dụng tính năng chuyển đổi thông tin hoặc tập tin của hệ thống (như hệ thống mạng), nó có thể lây lan mà không cần bất kỳ hành động nào của con người. Worm gây ra một số thiệt hại đến mạng.</string>
-    <string name="avl_dialog_cloudscan" />
-    <string name="avl_dialog_dbupdate" />
     <string name="avl_dialog_header">"Tính năng này mã hóa và tải ID thiết bị của bạn lên máy chủ của AVL (%s)."</string>
     <string name="avl_dialog_policy">Chính sách quyền riêng tư</string>
     <string name="avl_dialog_title">Chính sách quyền riêng tư của AVL</string>
@@ -178,9 +176,6 @@
     <string name="close">Đóng</string>
     <string name="common_google_play_services_unknown_issue">%1$s đang gặp sự cố với Dịch vụ Google Play. Hãy thử lại.</string>
     <string name="common_ids_permission_label">Quyền id chung Avast</string>
-    <string name="date_picker_label_day" />
-    <string name="date_picker_label_month" />
-    <string name="date_picker_label_year" />
     <string name="date_picker_lunar">Lịch âm</string>
     <string name="date_time_picker_dialog_title">Đặt ngày và giờ</string>
     <string name="early_morning">Buổi sáng</string>

@@ -1957,9 +1957,6 @@
     <string name="data_usage_warning_title_notify">Bạn đã vượt quá giới hạn dữ liệu</string>
     <string name="databooster_tips_message">Bật để hạn chế tất cả thẻ SIM ngoại trừ thẻ dữ liệu. Tắt tính năng này nếu gặp lỗi trong các trò chơi bạn chọn.</string>
     <string name="databooster_tips_title">Chú ý</string>
-    <string name="date_picker_label_day" />
-    <string name="date_picker_label_month" />
-    <string name="date_picker_label_year" />
     <string name="date_picker_lunar">Lịch âm</string>
     <string name="date_time_picker_dialog_title">Đặt ngày và giờ</string>
     <string name="day_overflow_tips">Cảnh báo sử dụng dữ liệu hàng ngày</string>
@@ -3617,7 +3614,6 @@
     <string name="gd_sidebar_long_press_tips">Nhấn và giữ chỉ báo để di chuyển khi giữ thiết bị thẳng đứng</string>
     <string name="gd_splite_screen_tips">Chia màn hình không hỗ trợ cửa sổ trôi</string>
     <string name="gdpr_msg"><Data>"Để có thể phát hiện rủi ro bảo mật và bảo vệ dữ liệu của bạn, chúng tôi cần thu thập lượng thông tin cần thiết về thiết bị của bạn. Đọc và đồng ý với &lt;a href=\"https://privacy.mi.com/all/%1$s_%2$s\"&gt;Chính sách quyền riêng tư&lt;/a&gt; của chúng tôi trước khi sử dụng dịch vụ. Trong trường hợp bạn không cho phép chúng tôi thu thập thông tin này, bạn vẫn có thể sử dụng ứng dụng này nhưng một số tính năng sẽ không khả dụng với bạn. "</Data></string>
-    <string name="ge" />
     <string name="get_detail_by_click">Nhấn để xem chi tiết</string>
     <string name="get_phone_num_fail">Số điện thoại chưa biết</string>
     <string name="get_sys_info">Đang lấy thông tin…</string>
@@ -6697,7 +6693,6 @@
     <string name="privacy_look_all_permission_status">Tất cả quyền</string>
     <string name="privacy_look_all_permission_times">Tất cả ứng dụng</string>
     <string name="privacy_look_privacy">Chính sách quyền riêng tư</string>
-    <string name="privacy_manage_title" />
     <string name="privacy_mask_summary">Thay vì định danh thực của bạn, hệ thống sẽ cung cấp một mã định danh ảo (OAID) cho các ứng dụng của bên thứ ba. Điều này ngăn các ứng dụng theo dõi hành vi và sở thích của bạn, đồng thời bảo vệ quyền riêng tư của bạn.</string>
     <string name="privacy_mask_title">ID ảo đã bật</string>
     <string name="privacy_mode_dialog_title">Chế độ khách</string>
@@ -6932,7 +6927,6 @@
     <string name="protect_screen_information_detail">Bạn sẽ không thể chụp ảnh màn hình hoặc ghi lại màn hình khi đang nhập.</string>
     <string name="protocol_exception_title">Chẩn đoán giao thức mạng</string>
     <string name="protocol_loop_back_exception_summary">Kiểm tra vòng lặp cục bộ thất bại. Để báo cáo sự cố này, hãy truy cập ứng dụng Phản hồi và gửi nhật ký từ thiết bị của bạn.</string>
-    <string name="province_selected_talkback" />
     <string name="provision_back">Quay lại</string>
     <string name="provision_next">Tiếp theo</string>
     <string name="provision_skip_underline">Bỏ qua</string>
@@ -7070,7 +7064,6 @@
     <string name="risk_app_restrict_network_btn">Đã hiểu</string>
     <string name="risk_app_restrict_network_message">Kết nối Internet của ứng dụng này đã bị hạn chế theo yêu cầu của cơ quan có thẩm quyền do có hành vi bất thường.</string>
     <string name="risk_app_restrict_network_title">Không thể kết nối Internet</string>
-    <string name="risk_count_suffix" />
     <string name="risk_detail_app">Gây ra rủi ro</string>
     <string name="risk_detail_title">Rủi ro có thể xảy ra</string>
     <string name="risk_info_title">Mô tả</string>
@@ -8281,7 +8274,6 @@
     <string name="text_all_control_summary">Khi phát hiện thấy phong bao lì xì, màn hình sẽ sáng lên để nhắc nhở</string>
     <string name="text_button">Đã hiểu</string>
     <string name="text_cycle_day">%s</string>
-    <string name="text_day" />
     <string name="text_done">Được</string>
     <string name="text_error">Phiên bản ứng dụng quá thấp hoặc ứng dụng chưa được cài đặt</string>
     <string name="text_lucky_alarm_before">Hoạt động lì xì sắp bắt đầu</string>
@@ -8587,7 +8579,6 @@
     <string name="traffic_remind">Cảnh báo sử dụng dữ liệu</string>
     <string name="traffic_remind_switch">Cảnh báo sử dụng dữ liệu</string>
     <string name="traffic_reminder_settings">Đặt cảnh báo sử dụng dữ liệu</string>
-    <string name="traffic_reminder_settings_card" />
     <string name="traffic_select_dialog_title">Chọn nhà mạng</string>
     <string name="traffic_setting_fragment_area">Ngôn ngữ</string>
     <string name="traffic_setting_fragment_brand">Thương hiệu</string>
@@ -8748,7 +8739,6 @@
     <string name="usb_insert_summary">Kết nối thiết bị USB</string>
     <string name="usb_install_desc">Cài đặt ứng dụng này qua USB?</string>
     <string name="usb_mount">Gắn kết thiết bị USB</string>
-    <string name="usb_mount_summary" />
     <string name="usbsharenet_exception_summary">Không thể kết nối Internet bằng kết nối USB được chia sẻ. Kiểm tra kết nối USB của thiết bị và khởi động lại Mi PC Suite.</string>
     <string name="usbsharenet_exception_title">Kiểm tra internet chia sẻ qua USB</string>
     <string name="usbsharenet_pc_exception_summary">Không thể kết nối Internet bằng kết nối USB được chia sẻ. Kiểm tra kết nối internet của máy tính.</string>

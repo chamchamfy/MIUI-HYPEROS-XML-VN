@@ -183,6 +183,8 @@
     <string name="button_uninstall_updates_system_app">Gỡ bản cập nhật</string>
     <string name="button_update">Cập nhật</string>
     <string name="button_update_anyway">Cập nhật bất chấp</string>
+    <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
+    <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -195,9 +197,17 @@
     <string name="cancel_install">Hủy</string>
     <string name="cancel_update">Không cập nhật</string>
     <string name="cannot_do_app_check">Không thể thực hiện kiểm tra bảo mật</string>
+    <string name="cannot_install_app_blocked_summary">&lt;p&gt;Đã chặn cài đặt ứng dụng này. Để đảm bảo an toàn cho thiết bị và dữ liệu, bạn chỉ có thể cài đặt ứng dụng từ các nhà phát triển đã được xác minh.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
     <string name="cannot_install_app_blocked_title">Nhà phát triển ứng dụng chưa được xác minh</string>
+    <string name="cannot_install_verification_no_internet_summary">&lt;p&gt;Chưa cài đặt ứng dụng này. Ứng dụng từ các nhà phát triển chưa được xác minh có thể không an toàn.&lt;/p&gt;&lt;p&gt;Cần có kết nối Internet để xác minh nhà phát triển ứng dụng. Hãy kiểm tra kết nối mạng rồi thử cài đặt lại.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
     <string name="cannot_install_verification_no_internet_title">Không có internet, không thể xác minh nhà phát triển ứng dụng</string>
+    <string name="cannot_install_verification_unavailable_fail_closed_summary">&lt;p&gt;Đã chặn cài đặt ứng dụng này do xảy ra sự cố khi xác minh nhà phát triển. Để đảm bảo an toàn cho thiết bị và dữ liệu, bạn chỉ có thể cài đặt ứng dụng từ các nhà phát triển đã được xác minh.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
+    <string name="cannot_install_verification_unavailable_summary">&lt;p&gt;Đã xảy ra sự cố khi xác minh nhà phát triển của ứng dụng này. Ứng dụng từ các nhà phát triển chưa được xác minh có thể không an toàn nên ứng dụng này chưa được cài đặt.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
     <string name="cannot_install_verification_unavailable_title">Không thể xác minh nhà phát triển ứng dụng</string>
+    <string name="cannot_update_app_blocked_summary">&lt;p&gt;Chưa cập nhật ứng dụng này. Để đảm bảo an toàn cho thiết bị và dữ liệu, bạn chỉ có thể cài đặt bản cập nhật từ các nhà phát triển đã được xác minh.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
+    <string name="cannot_update_verification_no_internet_summary">&lt;p&gt;Chưa cập nhật ứng dụng này. Bản cập nhật từ các nhà phát triển chưa được xác minh có thể không an toàn.&lt;/p&gt;&lt;p&gt;Cần có kết nối Internet để xác minh nhà phát triển ứng dụng. Hãy kiểm tra kết nối mạng rồi thử cập nhật lại.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
+    <string name="cannot_update_verification_unavailable_fail_closed_summary">&lt;p&gt;Chưa cập nhật ứng dụng này do xảy ra sự cố khi xác minh nhà phát triển. Để đảm bảo an toàn cho thiết bị và dữ liệu, bạn chỉ có thể cài đặt bản cập nhật từ các nhà phát triển đã được xác minh.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
+    <string name="cannot_update_verification_unavailable_summary">&lt;p&gt;Đã xảy ra sự cố khi xác minh nhà phát triển của ứng dụng này. Bản cập nhật từ các nhà phát triển chưa được xác minh có thể không an toàn nên ứng dụng này chưa được cập nhật.&lt;/p&gt;&lt;a href=https://g.co/android/developer&gt;Tìm hiểu thêm về quy trình xác minh nhà phát triển&lt;/a&gt;</string>
     <string name="cb_back">Nút quay lại</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
@@ -308,9 +318,6 @@
     <string name="current_permission_template">Quyền thứ %1$s (Tổng %2$s mục)</string>
     <string name="current_permissions_category">Quyền hiện tại</string>
     <string name="custom_toast_with_clickable_span">%1$s %2$s</string>
-    <string name="date_picker_label_day" />
-    <string name="date_picker_label_month" />
-    <string name="date_picker_label_year" />
     <string name="date_picker_lunar">Lịch âm</string>
     <string name="date_time_picker_dialog_title">Đặt ngày và giờ</string>
     <string name="default_net_loading">Vui lòng đợi…</string>
@@ -448,7 +455,6 @@
     <string name="face_unlock_verity_tips_succeed">Xác minh thành công</string>
     <string name="face_verify_authority">Xác minh bằng Mở khóa bằng khuôn mặt</string>
     <string name="face_verify_retry_tips">Chạm để thử lại</string>
-    <string name="facebook_application_id" />
     <string name="fail_hint_dialog_button_text">Đã hiểu</string>
     <string name="features_introduce">&lt;u&gt;Giới thiệu tính năng này&lt;u/&gt;</string>
     <string name="fingerprint_authrioze_done">Xác minh thành công</string>
@@ -457,6 +463,7 @@
     <string name="fingerprint_authrioze_too_many_times">Quá nhiều lần thử không thành công. Hãy xác minh khóa màn hình thay thế.</string>
     <string name="fingerprint_verification_error">"Không thể xác minh dấu vân tay"</string>
     <string name="fingerprint_verification_error_overrun">"Không thể xác minh vân tay quá nhiều lần"</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">e Tháng N</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -546,7 +553,6 @@
     <string name="get_the_app_through_mi_app_store">Tải xuống các phiên bản an toàn từ GetApps</string>
     <string name="give_up">Hủy</string>
     <string name="gold_mi_prize">Giải thưởng Mi Vàng</string>
-    <string name="google_application_id" />
     <string name="grant_confirm_question">Bạn có muốn cấp những quyền dưới đây?</string>
     <string name="grant_dialog_button_allow">Cho phép</string>
     <string name="grant_dialog_button_deny">Từ chối</string>
@@ -836,9 +842,9 @@
     <string name="miui_install_version_3">Phiên bản: %1$s -&gt; %2$s | Kích thước: %3$s</string>
     <string name="miui_installing">Đang cài đặt…</string>
     <string name="miui_installing2">Đang cài đặt…</string>
-    <string name="miui_message_staging_0">Đang dàn dựng ứng dụng   </string>
+    <string name="miui_message_staging_0">Đang dàn dựng ứng dụng</string>
     <string name="miui_message_staging_1">Đang dàn dựng ứng dụng</string>
-    <string name="miui_message_staging_2">Đang dàn dựng ứng dụng.. </string>
+    <string name="miui_message_staging_2">Đang dàn dựng ứng dụng..</string>
     <string name="miui_message_staging_3">Đang dàn dựng ứng dụng...</string>
     <string name="miui_no_perms">Không yêu cầu quyền</string>
     <string name="miui_not_uninstall_system_app">Không thể gỡ cài đặt ứng dụng hệ thống</string>
@@ -874,6 +880,7 @@
     <string name="miuix_appcompat_action_mode_deselect_all">Bỏ chọn tất cả</string>
     <string name="miuix_appcompat_action_mode_select_all">Chọn tất cả</string>
     <string name="miuix_appcompat_action_mode_title_empty">Chọn</string>
+    <string name="miuix_appcompat_action_sheet_default_message">Vui lòng chọn</string>
     <string name="miuix_appcompat_actionbar_immersion_button_more_description">Thêm</string>
     <string name="miuix_appcompat_cancel_description">Hủy</string>
     <string name="miuix_appcompat_confirm_description">Xác nhận</string>
@@ -890,6 +897,7 @@
     <string name="miuix_indexer_collect">Chọn</string>
     <string name="miuix_indexer_selected">%s, đã chọn</string>
     <string name="miuix_pairing_dialog_closable_icon_description">Đóng</string>
+    <string name="miuix_popup_show_description">Cửa sổ bật lên</string>
     <string name="miuix_progressbar_loading">Vui lòng đợi…</string>
     <string name="miuix_sbl_tracking_progress_labe_pull_to_refresh">Kéo xuống để làm mới</string>
     <string name="miuix_sbl_tracking_progress_labe_refreshed">Làm mới hoàn tất</string>
@@ -1021,6 +1029,7 @@
     <string name="no_new_perms">"Cập nhật này không yêu cầu quyền mới."</string>
     <string name="no_permissions">Không có quyền</string>
     <string name="no_set_lock_screen_tip">Nếu bạn chưa thiết lập mật khẩu màn hình khóa, vân tay hoặc mở khóa bằng khuôn mặt, bạn có thể thực hiện trong Cài đặt.</string>
+    <string name="no_set_lock_screen_tip_talkback">Bạn hiện chưa đặt vân tay, mật khẩu màn hình khóa hoặc dữ liệu khuôn mặt. Vui lòng vào “Cài đặt hệ thống” để thiết lập trước</string>
     <string name="noon">Trưa</string>
     <string name="not_set">Chưa được đặt</string>
     <string name="notification_installation_success_message">Đã cài đặt thành công</string>
@@ -1381,7 +1390,6 @@
     <string name="pure_mode_tip_dialog_title">%1$s đang cố gắng cài đặt một ứng dụng</string>
     <string name="pure_mode_title">Giảm thiểu rủi ro trong quá trình cài đặt</string>
     <string name="pure_tip_virus">Ứng dụng này chứa vi-rút: %1$s</string>
-    <string name="qq_application_id" />
     <string name="quick_game_install_btn">Cài đặt</string>
     <string name="quick_game_open_btn">Mở</string>
     <string name="quick_game_rpk_not_supported">Cập nhật Quick apps Service Framework lên phiên bản mới nhất để có thể sử dụng tính năng này</string>
@@ -1641,6 +1649,7 @@
     <string name="spannable_continue_text">Tôi hiểu về các rủi ro. Vẫn cài đặt.</string>
     <string name="start_install">Cài đặt</string>
     <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="store_guide_popup_jump_fail">Không thể mở Cửa hàng ứng dụng</string>
     <string name="string_cloned_app_label">%1$s Sao chép</string>
     <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
@@ -1896,12 +1905,9 @@
     <string name="warning_msg_virus_name">Ứng dụng này chứa virus: %1$s</string>
     <string name="wear_app_channel">Cài đặt/gỡ bỏ ứng dụng Android Wear</string>
     <string name="wear_not_allowed_dlg_text">Hành động Cài đặt/gỡ bỏ không hỗ trợ trên Đồng hồ.</string>
-    <string name="wechat_application_id" />
     <string name="wednesday">Thứ Tư</string>
     <string name="wednesday_short">Thứ 4</string>
     <string name="wednesday_shortest">Th 4</string>
-    <string name="weibo_application_id" />
-    <string name="weibo_redirect_uri" />
     <string name="welcome_to_security_mody">Chào mừng đến với Mi Protect</string>
     <string name="what_is_security_mode">Bảo vệ Mi là gì?</string>
     <string name="xiaomi_account_risk">Mật khẩu tài khoản Xiaomi</string>
