@@ -277,14 +277,6 @@
         <item quantity="one">%d tin nhắn</item>
         <item quantity="other">%d tin nhắn</item>
     </plurals>
-    <plurals name="game_booster_incoming_call_duration_p1">
-        <item quantity="one">%1$s:</item>
-        <item quantity="other">%1$s:</item>
-    </plurals>
-    <plurals name="game_booster_incoming_call_duration_p2">
-        <item quantity="one">%1$s</item>
-        <item quantity="other">%1$s</item>
-    </plurals>
     <plurals name="gamebooster_push_expiring_soon_link_message">
         <item quantity="one">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày.</item>
         <item quantity="other">Thành viên Game Turbo của bạn sẽ hết hạn sau %d ngày.</item>
@@ -542,18 +534,6 @@
         <item quantity="one">%d tuổi</item>
         <item quantity="other">%d tuổi</item>
     </plurals>
-    <plurals name="medical_info_sp_text_height">
-        <item quantity="one">%d cm</item>
-        <item quantity="other">%d cm</item>
-    </plurals>
-    <plurals name="medical_info_sp_text_weight">
-        <item quantity="one">%d kg</item>
-        <item quantity="other">%d kg</item>
-    </plurals>
-    <plurals name="medical_sp_emergency_contact_text">
-        <item quantity="one">%d</item>
-        <item quantity="other">%d</item>
-    </plurals>
     <plurals name="menu_text_antispam_2">
         <item quantity="other">%d mục</item>
     </plurals>
@@ -685,10 +665,6 @@
         <item quantity="one">%2$d ứng dụng, bao gồm %1$s, có thể chứa mã độc</item>
         <item quantity="other">%2$d ứng dụng, bao gồm %1$s, có thể chứa mã độc</item>
     </plurals>
-    <plurals name="optimize_result_button_add_score">
-        <item quantity="one">+%d</item>
-        <item quantity="other">+%d</item>
-    </plurals>
     <plurals name="pc_abnormal_scan_result_model_result_title">
         <item quantity="one">%d ứng dụng đang hao pin</item>
         <item quantity="other">%d ứng dụng đang hao pin</item>
@@ -785,15 +761,6 @@
     <plurals name="pc_statistics_battery_use_second">
         <item quantity="one">%d giây kể từ lần sạc cuối</item>
         <item quantity="other">%d giây kể từ lần sạc cuối</item>
-    </plurals>
-    <plurals name="peep_protection_v2_category_group_title">
-        <item quantity="other">%1$s (%2$d)</item>
-    </plurals>
-    <plurals name="peep_protection_v2_count_apps">
-        <item quantity="other">%d</item>
-    </plurals>
-    <plurals name="peep_protection_v2_count_strategies">
-        <item quantity="other">%d</item>
     </plurals>
     <plurals name="peep_protection_v2_page_count">
         <item quantity="other">%d trang</item>
@@ -1173,21 +1140,13 @@
         <item quantity="one">Bạn có thể tối ưu hóa %d mục để tiết kiệm pin</item>
         <item quantity="other">Bạn có thể tối ưu hóa %d mục để tiết kiệm pin</item>
     </plurals>
-    <plurals name="power_center_battery_temperature">
-        <item quantity="one">%d ℃</item>
-        <item quantity="other">%d ℃</item>
-    </plurals>
-    <plurals name="power_center_battery_volume">
-        <item quantity="one">%d mAh</item>
-        <item quantity="other">%d mAh</item>
-    </plurals>
     <plurals name="power_center_list_item_optimize_button">
         <item quantity="one">Thêm %d phút</item>
         <item quantity="other">Thêm %d phút</item>
     </plurals>
     <plurals name="power_center_menu_text">
-        <item quantity="one">mục</item>
-        <item quantity="other">mục</item>
+        <item quantity="one">Mục</item>
+        <item quantity="other">Mục</item>
     </plurals>
     <plurals name="power_center_unoffical_battery_dialog_negative">
         <item quantity="one">Hủy (%d)</item>

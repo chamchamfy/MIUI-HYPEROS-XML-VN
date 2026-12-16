@@ -1196,7 +1196,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_ad">Bỏ qua</string>
     <string name="sms">Tin nhắn</string>
@@ -1285,7 +1284,6 @@
     <string name="storage_space_release_hint">Cần thêm không gian lưu trữ?</string>
     <string name="storage_system_log">Nhật ký hệ thống</string>
     <string name="summary_auto_cleaner">Nhận thông báo khi kích thước rác đạt 100MB?</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_delete_apk">Xóa vĩnh viễn tập tin APK đã chọn?</string>
     <string name="summary_delete_cache">Xóa bộ nhớ đệm của ứng dụng đã chọn?</string>
     <string name="summary_delete_large_file">Xóa vĩnh viễn các tập tin đã chọn?</string>
@@ -1622,7 +1620,6 @@
     <string name="wechat_qq_chat_files">Lịch sử trò chuyện</string>
     <string name="wechat_qq_deep_clean_button_text">Dọn dẹp sâu</string>
     <string name="wechat_qq_normal_files">Rác</string>
-    <string name="wechat_video_time">%1$s:%2$s</string>
     <string name="wednesday_shortest">Th 4</string>
     <string name="wednesday_short">Thứ 4</string>
     <string name="wednesday">Thứ Tư</string>

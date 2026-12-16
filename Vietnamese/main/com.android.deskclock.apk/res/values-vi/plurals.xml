@@ -200,12 +200,6 @@
         <item quantity="one">%1$d giây</item>
         <item quantity="other">%1$d giây</item>
     </plurals>
-    <plurals name="timezone_search_hour">
-        <item quantity="other">%1$d</item>
-    </plurals>
-    <plurals name="timezone_search_min">
-        <item quantity="other">%1$d</item>
-    </plurals>
     <plurals name="worldcolock_timezone_gap_fast">
         <item quantity="one">+%s giờ</item>
         <item quantity="other">+%s giờ</item>

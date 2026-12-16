@@ -218,7 +218,6 @@
     <string name="accessibility_shortcut_label_volume_keys">Phím âm lượng</string>
     <string name="accessibility_shortcut_menu_item_status_off">ĐANG TẮT</string>
     <string name="accessibility_shortcut_menu_item_status_on">ĐANG BẬT</string>
-    <string name="accessibility_shortcut_multiple_service_list">" • %1$s\n"</string>
     <string name="accessibility_shortcut_multiple_service_warning">"Thao tác nhấn và giữ cả hai phím âm lượng trong vài giây sẽ bật các tính năng hỗ trợ tiếp cận. Việc bật các tính năng này có thể thay đổi cách thiết bị của bạn hoạt động.\n\nCác tính năng hiện tại:\n%1$s\nBạn có thể thay đổi những tính năng đã chọn trong phần Cài đặt &gt; Hỗ trợ tiếp cận."</string>
     <string name="accessibility_shortcut_multiple_service_warning_title">Bật phím tắt cho các tính năng hỗ trợ tiếp cận?</string>
     <string name="accessibility_shortcut_off">Tắt</string>
@@ -634,7 +633,6 @@
     <string name="content_description_sliding_handle">Tay trượt. Chạm &amp; giữ.</string>
     <string name="continue_to_enable_accessibility">Tiếp tục giữ hai ngón tay để bật trợ năng.</string>
     <string name="conversation_single_line_image_placeholder">đã gửi hình ảnh</string>
-    <string name="conversation_single_line_name_display">%1$s:</string>
     <string name="conversation_title_fallback_group_chat">Cuộc trò chuyện nhóm</string>
     <string name="conversation_title_fallback_one_to_one">Cuộc trò chuyện</string>
     <string name="copied">Đã sao chép</string>
@@ -678,7 +676,6 @@
     <string name="date_picker_increment_year_button">Tăng năm</string>
     <string name="date_picker_next_month_button">Tháng sau</string>
     <string name="date_picker_prev_month_button">Tháng trước</string>
-    <string name="date_time">%1$s %2$s</string>
     <string name="date_time_done">Xong</string>
     <string name="date_time_set">Đặt</string>
     <string name="day">Ngày</string>
@@ -952,7 +949,6 @@
     <string name="fcComplete">Mã tính năng đã hoàn tất.</string>
     <string name="fcError">Sự cố kết nối hoặc mã tính năng không hợp lệ.</string>
     <string name="fdnFailMmi">Kiểm tra FDN thất bại.</string>
-    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="file_count">{count,plural, =1{{file_name} + # tệp}other{{file_name} + # tệp}}</string>
     <string name="find">Tìm</string>
     <string name="find_next">Tìm kết quả phù hợp tiếp theo</string>
@@ -1015,7 +1011,6 @@
     <string name="force_close">OK</string>
     <string name="foreground_service_app_in_background">%1$s đang sử dụng pin</string>
     <string name="foreground_service_apps_in_background">%1$d ứng dụng đang sử dụng pin</string>
-    <string name="foreground_service_multiple_separator">%1$s, %2$s</string>
     <string name="foreground_service_tap_for_details">Nhấn để biết chi tiết về mức sử dụng dữ liệu và pin</string>
     <string name="format_error">Không thể xóa thẻ SD.</string>
     <string name="forward_intent_to_owner">Bạn đang sử dụng ứng dụng này bên ngoài hồ sơ công việc của mình</string>
@@ -1487,7 +1482,7 @@
     <string name="mmiErrorNotSupported">Tính năng không được hỗ trợ.</string>
     <string name="mmiErrorWhileRoaming">Không thể thay đổi cài đặt chuyển tiếp cuộc gọi từ điện thoại của bạn khi bạn đang chuyển vùng.</string>
     <string name="mmiFdnError">Chỉ hạn chế thao tác đối với số quay số định sẵn.</string>
-    <string name="mobile_no_internet">Mạng di động không có quyền truy cập Internet</string>
+    <string name="mobile_no_internet">Mạng di động không có quyền truy cập Mạng</string>
     <string name="month_day_year" formatted="false">Ngày %d tháng %-m năm %Y</string>
     <string name="more_item_label">Thêm</string>
     <string name="mouse_keys_feature_name">Phím điều khiển chuột</string>
@@ -1504,14 +1499,13 @@
     <string name="nas_upgrade_notification_title">Thông báo nâng cao</string>
     <string name="needPuk">SIM của bạn đang bị khoá PUK. Hãy nhập mã PUK để mở khoá.</string>
     <string name="needPuk2">Hãy nhập mã PUK2 để mở khoá SIM.</string>
-    <string name="negative_duration">−%1$s</string>
     <string name="network_available_sign_in">Đăng nhập vào mạng</string>
     <string name="network_logging_notification_text">Tổ chức của bạn sẽ quản lý thiết bị này và có thể theo dõi lưu lượng truy cập mạng. Nhấn để biết chi tiết.</string>
     <string name="network_logging_notification_title">Thiết bị được quản lý</string>
     <string name="network_partial_connectivity">%1$s có khả năng kết nối giới hạn</string>
     <string name="network_partial_connectivity_detailed">Nhấn để tiếp tục kết nối</string>
     <string name="network_switch_metered">Đã chuyển sang %1$s</string>
-    <string name="network_switch_metered_detail">Thiết bị sử dụng %1$s khi %2$s không có quyền truy cập Internet. Bạn có thể phải trả phí.</string>
+    <string name="network_switch_metered_detail">Thiết bị sử dụng %1$s khi %2$s không có quyền truy cập Mạng. Bạn có thể phải trả phí.</string>
     <string name="network_switch_metered_toast">Đã chuyển từ %1$s sang %2$s</string>
     <string name="network_switch_type_name_unknown">loại mạng không xác định</string>
     <string name="new_app_action">Mở %1$s</string>
@@ -1587,13 +1581,8 @@
     <string name="notification_feedback_indicator_silenced">Hệ thống đã hạ mức ưu tiên của thông báo này xuống thành Im lặng. Hãy nhấn để chia sẻ ý kiến phản hồi.</string>
     <string name="notification_hidden_by_policy_text">Nội dung bị ẩn theo chính sách</string>
     <string name="notification_hidden_text">Thông báo mới</string>
-    <string name="notification_history_metric_subtext">%1$s: %2$s</string>
     <string name="notification_history_title_placeholder">Thông báo tùy chỉnh cho ứng dụng</string>
     <string name="notification_listener_binding_label">Trình xử lý thông báo</string>
-    <string name="notification_messaging_title_template">%1$s: %2$s</string>
-    <string name="notification_metric_label_separator">%1$s:</string>
-    <string name="notification_metric_label_unit">%1$s (%2$s)</string>
-    <string name="notification_metric_label_unit_separator">%1$s (%2$s):</string>
     <string name="notification_metric_running_stopwatch">Đồng hồ bấm giờ đang chạy</string>
     <string name="notification_metric_running_timer">Đồng hồ hẹn giờ đang chạy</string>
     <string name="notification_phishing_alert_content_description">Cảnh báo về hành vi lừa đảo</string>
@@ -1641,7 +1630,7 @@
     <string name="orgTypeWork">Nơi làm việc</string>
     <string name="org_name">Tổ chức:</string>
     <string name="org_unit">Đơn vị tổ chức:</string>
-    <string name="other_networks_no_internet">Mạng không có quyền truy cập Internet</string>
+    <string name="other_networks_no_internet">Mạng không có quyền truy cập Mạng</string>
     <string name="other_permissions">Quyền khác</string>
     <string name="owner_name">Chủ sở hữu</string>
     <string name="package_deleted_device_owner">Do quản trị viên của bạn xóa</string>
@@ -1770,7 +1759,7 @@
     <string name="permdesc_changeNetworkState">Cho phép ứng dụng thay đổi trạng thái kết nối mạng.</string>
     <string name="permdesc_changePhoneBlacklist">Cho phép ứng dụng thay đổi số điện thoại bị chặn cho tin nhắn và cuộc gọi đến.</string>
     <string name="permdesc_changePrivacyGuardState">Cho phép ứng dụng thay đổi liệu ứng dụng khác có chạy với Privacy Guard hay không. Khi ứng dụng chạy với Privacy Guard, ứng dụng sẽ không có quyền truy cập vào dữ liệu cá nhân như danh bạ, nhật ký cuộc gọi hoặc tin nhắn.</string>
-    <string name="permdesc_changeTetherState">Cho phép ứng dụng thay đổi trạng thái của kết nối mạng được dùng làm điểm truy cập Internet.</string>
+    <string name="permdesc_changeTetherState">Cho phép ứng dụng thay đổi trạng thái của kết nối mạng được dùng làm điểm truy cập Mạng.</string>
     <string name="permdesc_changeWifiMulticastState">Cho phép ứng dụng nhận các gói được gửi đến tất cả các thiết bị trên mạng Wi-Fi các địa chỉ đa hướng, chứ không phải chỉ điện thoại của bạn. Chế độ này sử dụng nhiều năng lượng hơn chế độ không phát đa hướng.</string>
     <string name="permdesc_changeWifiState">Cho phép ứng dụng kết nối ngắt kết nối khỏi các điểm truy cập Wi-Fi và để thực hiện thay đổi đối với cấu hình thiết bị cho mạng Wi-Fi.</string>
     <string name="permdesc_changeWimaxState">Cho phép ứng dụng kết nối điện thoại và ngắt kết nối điện thoại khỏi mạng WiMAX.</string>
@@ -1786,7 +1775,7 @@
     <string name="permdesc_control_incall_experience">Cho phép ứng dụng cung cấp trải nghiệm người dùng trong cuộc gọi.</string>
     <string name="permdesc_control_keyguard">Cho phép ứng dụng kiểm soát keyguard.</string>
     <string name="permdesc_copyProtectedData">Cho phép ứng dụng thu hồi dịch vụ chứa mặc định để sao chép nội dung. Không dùng cho ứng dụng thông thường.</string>
-    <string name="permdesc_createNetworkSockets">Cho phép ứng dụng tạo cổng mạng và sử dụng giao thức mạng tùy chỉnh. Trình duyệt và các ứng dụng khác cung cấp các phương tiện để gửi dữ liệu lên internet do đó không yêu cầu quyền này để gửi dữ liệu lên internet.</string>
+    <string name="permdesc_createNetworkSockets">Cho phép ứng dụng tạo cổng mạng và sử dụng giao thức mạng tùy chỉnh. Trình duyệt và các ứng dụng khác cung cấp các phương tiện để gửi dữ liệu lên Mạng do đó không yêu cầu quyền này để gửi dữ liệu lên Mạng.</string>
     <string name="permdesc_deleteCacheFiles">Cho phép ứng dụng xóa tệp cache.</string>
     <string name="permdesc_deletePackages">Cho phép ứng dụng xóa gói Android. Ứng dụng độc hại có thể lợi dụng để xóa ứng dụng quan trọng.</string>
     <string name="permdesc_deliverCompanionMessages">Cho phép một ứng dụng đồng hành gửi thông báo đồng hành đến các thiết bị khác.</string>
@@ -2245,7 +2234,7 @@
     <string name="permlab_changeConfiguration">Thay đổi cài đặt hiển thị hệ thống</string>
     <string name="permlab_changeNetworkState">Thay đổi kết nối mạng</string>
     <string name="permlab_changePhoneBlacklist">Thay đổi danh sách đen điện thoại</string>
-    <string name="permlab_changeTetherState">Thay đổi kết nối được dùng làm điểm truy cập Internet</string>
+    <string name="permlab_changeTetherState">Thay đổi kết nối được dùng làm điểm truy cập Mạng</string>
     <string name="permlab_changeWifiMulticastState">Cho phép thu tín hiệu Wi-Fi Đa hướng</string>
     <string name="permlab_changeWifiState">Kết nối và ngắt kết nối Wi-Fi</string>
     <string name="permlab_changeWimaxState">Thay đổi trạng thái WiMAX</string>
@@ -2651,7 +2640,6 @@
     <string name="relationTypeRelative">Họ hàng</string>
     <string name="relationTypeSister">Chị em gái</string>
     <string name="relationTypeSpouse">Vợ/chồng</string>
-    <string name="relative_time">%1$s, %2$s</string>
     <string name="replace">Thay thế...</string>
     <string name="report">Báo cáo</string>
     <string name="reset">Đặt lại</string>
@@ -2727,7 +2715,7 @@
     <string name="satellite_messaging_location_disabled_notification_title">Tính năng nhắn tin qua vệ tinh chưa hoạt động</string>
     <string name="satellite_messaging_not_in_allowed_region_notification_summary">Tính năng nhắn tin qua vệ tinh chưa hoạt động ở quốc gia hoặc khu vực này</string>
     <string name="satellite_messaging_not_in_allowed_region_notification_title">Tính năng nhắn tin qua vệ tinh chưa hoạt động</string>
-    <string name="satellite_messaging_not_provisioned_notification_summary">Hãy kiểm tra để chắc chắn rằng bạn đã kết nối Internet, rồi thử thiết lập lại</string>
+    <string name="satellite_messaging_not_provisioned_notification_summary">Hãy kiểm tra để chắc chắn rằng bạn đã kết nối Mạng, rồi thử thiết lập lại</string>
     <string name="satellite_messaging_not_provisioned_notification_title">Chưa thiết lập tính năng nhắn tin qua vệ tinh</string>
     <string name="satellite_messaging_not_supported_notification_summary">Thiết bị này chưa hỗ trợ tính năng nhắn tin qua vệ tinh</string>
     <string name="satellite_messaging_not_supported_notification_title">Chưa hỗ trợ tính năng nhắn tin qua vệ tinh</string>
@@ -2746,7 +2734,7 @@
     <string name="satellite_sos_location_disabled_notification_title">Tính năng Liên lạc khẩn cấp qua vệ tinh chưa hoạt động</string>
     <string name="satellite_sos_not_in_allowed_region_notification_summary">Tính năng Liên lạc khẩn cấp qua vệ tinh chưa hoạt động ở quốc gia hoặc khu vực này</string>
     <string name="satellite_sos_not_in_allowed_region_notification_title">Tính năng Liên lạc khẩn cấp qua vệ tinh chưa hoạt động</string>
-    <string name="satellite_sos_not_provisioned_notification_summary">Hãy kiểm tra để chắc chắn rằng bạn đã kết nối Internet, rồi thử thiết lập lại</string>
+    <string name="satellite_sos_not_provisioned_notification_summary">Hãy kiểm tra để chắc chắn rằng bạn đã kết nối Mạng, rồi thử thiết lập lại</string>
     <string name="satellite_sos_not_provisioned_notification_title">Chưa thiết lập tính năng Liên lạc khẩn cấp qua vệ tinh</string>
     <string name="satellite_sos_not_supported_notification_summary">Thiết bị này chưa hỗ trợ tính năng Liên lạc khẩn cấp qua vệ tinh</string>
     <string name="satellite_sos_not_supported_notification_title">Chưa hỗ trợ tính năng Liên lạc khẩn cấp qua vệ tinh</string>
@@ -2892,7 +2880,6 @@
     <string name="sipAddressTypeOther">Khác</string>
     <string name="sipAddressTypeWork">Nơi làm việc</string>
     <string name="skip_button_label">Bỏ qua</string>
-    <string name="slice_more_content">+ %1$d</string>
     <string name="slices_permission_request">%1$s muốn hiển thị các lát của %2$s</string>
     <string name="sms">Gửi tin nhắn</string>
     <string name="sms_control_message"><b>%1$s</b> đang gửi rất nhiều tin nhắn SMS. Bạn có muốn cho phép ứng dụng này tiếp tục gửi tin nhắn không?đang gửi rất nhiều tin nhắn SMS. Bạn có muốn cho phép ứng dụng này tiếp tục gửi tin nhắn không?</string>
@@ -3012,7 +2999,6 @@
     <string name="unnamed_user_name">Người dùng</string>
     <string name="unpin_specific_target">Bỏ ghim %1$s</string>
     <string name="unpin_target">Bỏ ghim</string>
-    <string name="unread_convo_overflow">%1$d+</string>
     <string name="unsupported_compile_sdk_check_update">Kiểm tra để tìm bản cập nhật</string>
     <string name="unsupported_compile_sdk_message">%1$s được xây dựng cho phiên bản không tương thích của hệ điều hành Android và có thể hoạt động không như mong đợi. Bạn có thể sử dụng phiên bản cập nhật của ứng dụng.</string>
     <string name="unsupported_compile_sdk_show">Luôn hiển thị</string>
@@ -3221,7 +3207,7 @@
     <string name="wifi_disable_mac_randomization_dialog_network_not_found">Không tìm thấy mạng</string>
     <string name="wifi_disable_mac_randomization_dialog_success">Cài đặt đã cập nhật. Đang thử kết nối lại.</string>
     <string name="wifi_disable_mac_randomization_dialog_title">Thay đổi cài đặt riêng tư?</string>
-    <string name="wifi_no_internet">%1$s không có quyền truy cập Internet</string>
+    <string name="wifi_no_internet">%1$s không có quyền truy cập Mạng</string>
     <string name="wifi_no_internet_detailed">Nhấn để biết tùy chọn</string>
     <string name="wifi_p2p_dialog_title">Wi-Fi Direct</string>
     <string name="wifi_p2p_enabled_notification_message">Nhấn để xem cài đặt</string>
@@ -3248,7 +3234,7 @@
     <string name="wifi_wakeup_onboarding_subtext">Khi bạn ở gần mạng đã lưu chất lượng cao</string>
     <string name="wifi_wakeup_onboarding_title">Wi-Fi sẽ tự động bật</string>
     <string name="wifi_watchdog_network_disabled">Không thể kết nối với Wi-Fi</string>
-    <string name="wifi_watchdog_network_disabled_detailed">" có kết nối internet kém."</string>
+    <string name="wifi_watchdog_network_disabled_detailed">" có kết nối Mạng kém."</string>
     <string name="window_magnification_prompt_content">Giờ đây, bạn có thể phóng to một phần màn hình</string>
     <string name="window_magnification_prompt_title">Chế độ phóng to mới</string>
     <string name="wireless_display_route_description">Hiển thị không dây</string>
@@ -3295,11 +3281,9 @@
     <string name="zen_mode_implicit_trigger_description">Do %1$s quản lý</string>
     <string name="zen_mode_next_alarm_line_one">Cho đến âm báo tiếp theo</string>
     <string name="zen_mode_next_alarm_summary">Cho đến âm báo tiếp theo lúc %1$s</string>
-    <string name="zen_mode_rule_name_combination">%1$s / %2$s</string>
+
     <string name="zen_mode_trigger_event_calendar_any">Bất kỳ lịch nào</string>
-    <string name="zen_mode_trigger_summary_combined">%1$s, %2$s</string>
     <string name="zen_mode_trigger_summary_divider_text">,</string>
-    <string name="zen_mode_trigger_summary_range_symbol_combination">%1$s – %2$s</string>
     <string name="zen_mode_trigger_summary_range_words">%1$s đến %2$s</string>
     <string name="zen_mode_until">Cho đến %1$s</string>
     <string name="zen_mode_until_next_day">Cho tới %1$s</string>

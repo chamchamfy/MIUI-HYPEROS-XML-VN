@@ -144,7 +144,6 @@
     <string name="button_send">Gửi</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_title">Lịch sử cuộc gọi</string>
     <string name="camera_summary">Cài đặt máy ảnh (không bao gồm ảnh)</string>
     <string name="camera_summary_for_cta">Cài đặt máy ảnh</string>
@@ -293,7 +292,6 @@
     <string name="dialog_backup_password_change_machine_tips">Bạn sẽ không thể chuyển các bản sao lưu được bảo vệ bằng mật khẩu. Hãy tắt mật khẩu sao lưu trước khi sử dụng Mi Mover.</string>
     <string name="dialog_backup_password_restore_tips">Không thể khôi phục các mục khi mật khẩu sao lưu đang bật. Hãy tắt mật khẩu sao lưu trước.</string>
     <string name="dialog_backup_password_to_settings">Cài đặt</string>
-    <string name="digit_percent">%</string>
     <string name="dir_date_format">yyyyMMdd_HHmmss</string>
     <string name="disable_encrypt_description">Không mã hóa</string>
     <string name="disable_encrypt_title">Tắt mã hóa</string>
@@ -495,7 +493,6 @@
     <string name="local_main_backup">Bản sao lưu cục bộ</string>
     <string name="local_main_backup_and_restore">Trên thiết bị này</string>
     <string name="local_main_backup_detail_title">Cài đặt hệ thống, tài khoản và dữ liệu ứng dụng</string>
-    <string name="local_main_backup_manage_null">%s</string>
     <string name="local_main_backup_manager">Quản lý bản sao lưu cục bộ</string>
     <string name="local_main_backup_manager_title">Quản lý bản sao lưu</string>
     <string name="local_main_backup_settings">Cài đặt sao lưu cục bộ</string>
@@ -1124,7 +1121,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_compatibility_mode">Bỏ qua</string>
     <string name="sms_title">Nhắn tin</string>
@@ -1187,7 +1183,6 @@
     <string name="subtitle_compatibility_mode">Các ứng dụng này không tương thích với kiến trúc %d-bit. Nhấn vào bên dưới để bật chế độ tương thích ứng dụng nhằm khôi phục các ứng dụng này.</string>
     <string name="succ_description">Thành công</string>
     <string name="succeed">Hoàn tất</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_err_backup_encrypting">Đăng nhập vào Tài khoản Xiaomi của bạn.</string>
     <string name="summary_err_backup_no_network">"Không thể kết nối mạng"</string>
     <string name="summary_err_restore_encrypting">"Không thể khôi phục. Hãy đảm bảo bản sao lưu này được thực hiện bằng Tài khoản Xiaomi của bạn."</string>
@@ -1275,7 +1270,6 @@
     <string name="today">Hôm nay</string>
     <string name="tomorrow">Ngày mai</string>
     <string name="total_num">%d mục,</string>
-    <string name="total_size">, %s</string>
     <string name="trans_backingup">Đang sao lưu…</string>
     <string name="trans_backingup_no_items">Đang đồng bộ hóa…</string>
     <string name="trans_button_cancel">Hủy</string>

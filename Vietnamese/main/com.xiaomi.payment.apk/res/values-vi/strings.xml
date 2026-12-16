@@ -50,7 +50,6 @@
     <string name="card_title">Tiêu đề thẻ</string>
     <string name="character_counter_content_description">Đã nhập %1$d ký tự trong %2$d</string>
     <string name="character_counter_overflowed_content_description">Giới hạn ký tự đã vượt quá %1$d trong %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_response_error">Xác minh tin nhắn phản hồi thất bại!</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
@@ -240,7 +239,6 @@
     <string name="fmt_weekday_time">W T</string>
     <string name="fmt_weekday_time_timezone">W T z</string>
     <string name="fmt_weekday_timezone">W z</string>
-    <string name="format_count_down">(%1$d)</string>
     <string name="format_full_screen_paycode">Mã thanh toán nhập thủ công là: %1$s</string>
     <string name="format_num_coupon">%1$d phiếu giảm giá</string>
     <string name="format_password_less_amt">Đã bật thanh toán không mật khẩu cho giao dịch nhỏ dưới %1$d, có thể cài đặt ở góc trên bên phải</string>
@@ -279,7 +277,6 @@
     <string name="login_password_hint">Mật khẩu đăng nhập</string>
     <string name="login_register">Đăng ký</string>
     <string name="login_username_hint">Số điện thoại/Email/Tên người dùng</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="material_clock_display_divider">:</string>
     <string name="material_clock_toggle_content_description">Chọn SA hoặc CH</string>
     <string name="material_hour_24h_suffix">%1$s giờ</string>
@@ -326,7 +323,6 @@
     <string name="mibi_button_confirm">OK</string>
     <string name="mibi_button_confirm_open">Cài đặt</string>
     <string name="mibi_button_count_down_finish">Hoàn tất (%1$s)</string>
-    <string name="mibi_button_count_down_reget">%1$s</string>
     <string name="mibi_button_custom_service_phone">Đã hiểu</string>
     <string name="mibi_button_disagree">"Không đồng ý"</string>
     <string name="mibi_button_next">Tiếp theo</string>
@@ -635,7 +631,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -643,10 +638,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -657,7 +650,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng thời gian</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1132,7 +1124,6 @@
     <string name="xmp_cashier_init_error_default_desc">Vui lòng kiểm tra mạng của bạn và thử lại, hoặc quay lại đơn hàng của bạn và gửi lại %1$s</string>
     <string name="xmp_cashier_init_error_refresh">Làm mới</string>
     <string name="xmp_cashier_init_error_title">Đã xảy ra lỗi với thanh toán</string>
-    <string name="xmp_cashier_installment_stagecost_and_stage">￥%1$s*%2$s</string>
     <string name="xmp_cashier_installment_total_fee"><Data>Tổng số tiền hoàn trả &lt;font color=#fa311b&gt;&lt;xliff:g id=amount&gt;%1$s&lt;/xliff:g&gt; RMB&lt;/font&gt;</Data></string>
     <string name="xmp_cashier_interest_free">0APR</string>
     <string name="xmp_cashier_main_title">UCashier</string>
@@ -1231,7 +1222,6 @@
     <string name="xmp_fingerprint_verify_fp_hint">Đặt ngón tay của bạn lên bộ nhận diện vân tay của thiết bị</string>
     <string name="xmp_fingerprint_verify_fp_invalid">Vân tay không khả dụng và sẽ chuyển sang dùng mật khẩu</string>
     <string name="xmp_fingerprint_verify_fp_success">Xác thực vân tay thành công</string>
-    <string name="xmp_format_agreement_title">《%1$s》</string>
     <string name="xmp_help">Trợ giúp</string>
     <string name="xmp_honey_tip">Mẹo</string>
     <string name="xmp_i_know">Đã hiểu</string>

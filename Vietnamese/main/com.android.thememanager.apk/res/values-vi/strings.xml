@@ -73,7 +73,6 @@
     <string name="ad_download_open">Mở</string>
     <string name="ad_download_pause">Tạm dừng</string>
     <string name="ad_download_pending">Chờ xử lý</string>
-    <string name="ad_download_progress">%1$d%%</string>
     <string name="ad_download_resume">Tiếp tục</string>
     <string name="ad_downloading_tip">Mục này đang được tải xuống. Bạn có thể xem tiến trình trong ngăn thông báo.</string>
     <string name="ad_experience_now">Mở</string>
@@ -458,7 +457,6 @@
     <string name="channel_featured_page">Nổi bật</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trong số %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_has_new_version">Có bản cập nhật khả dụng</string>
     <string name="check_network_connection_normal">Kiểm tra cài đặt mạng và thử lại</string>
     <string name="check_version_update_failed">Kiểm tra cập nhật không thành công, vui lòng thử lại sau</string>
@@ -641,7 +639,6 @@
     <string name="custom_wallpaper_for_you">Hình nền cá nhân dành cho bạn</string>
     <string name="custom_widget">Tiện ích đề xuất</string>
     <string name="data_use_desc">Tài liệu pháp lý</string>
-    <string name="date_format">"%1$s  %2$s"</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
@@ -846,10 +843,8 @@
     <string name="exo_download_paused_for_network">Tải xuống đang chờ mạng</string>
     <string name="exo_download_paused_for_wifi">Tải xuống đang chờ WiFi</string>
     <string name="exo_download_removing">Đang xóa tệp đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Đơn kênh</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -982,32 +977,20 @@
     <string name="format_chs_day">%s ngày</string>
     <string name="format_chs_hour">%s giờ</string>
     <string name="format_chs_minute">%s phút</string>
-    <string name="format_chs_month_day">%2$d/%1$d</string>
     <string name="format_chs_solar">t</string>
-    <string name="format_count_denominator">/ %s</string>
-    <string name="format_count_denominator_2">/%s</string>
     <string name="format_day_desc">Ngày trong tháng: %s</string>
     <string name="format_day_week_desc">Ngày trong tháng: %1$s, %2$s</string>
     <string name="format_full_day_of_week">EEEE</string>
     <string name="format_full_month_of_year">Tháng</string>
-    <string name="format_hour_minute">%1$s:%2$s</string>
     <string name="format_lunar_calendar_month_day">Tháng N e</string>
-    <string name="format_lunar_calendar_month_day_2">%s</string>
     <string name="format_lunar_calendar_month_day_desc">Ngày theo lịch Trung Quốc truyền thống: %s</string>
-    <string name="format_lunar_calendar_solar_terms">%1$s %2$s</string>
-    <string name="format_lunar_calendar_solar_terms_continuous">%1$s%2$s</string>
-    <string name="format_minute_desc">%s</string>
-    <string name="format_month_and_day">%1$s/%2$s</string>
-    <string name="format_month_day_desc">%1$s %2$s</string>
     <string name="format_month_day_lunar_calendar_month_day_desc">%1$s %2$s, ngày theo lịch Trung Quốc cổ truyền: %3$s, ngày lễ: %4$s</string>
     <string name="format_month_day_style1">MMM/d</string>
     <string name="format_month_day_style2">tháng/ngày</string>
     <string name="format_month_day_style_interactive_pets">tháng/ngày</string>
     <string name="format_month_day_week">dd MMM, EEE</string>
-    <string name="format_month_day_week_desc">%1$s %2$s, %3$s</string>
     <string name="format_month_day_week_lunar_calendar_month_day_desc">%1$s %2$s, %3$s, ngày theo lịch Trung Quốc cổ truyền: %4$s</string>
     <string name="format_month_day_week_solar_desc">%1$s %2$s, %3$s, ngày lễ: %4$s</string>
-    <string name="format_number_hour_desc">%s</string>
     <string name="format_solar_lunar_calendar_month_day_desc">Ngày lễ: %1$s, ngày theo lịch Trung Quốc cổ truyền: %2$s</string>
     <string name="format_week_day_style1">EE d</string>
     <string name="format_week_day_style1_desc">%1$s, ngày trong tháng: %2$s</string>
@@ -1077,16 +1060,12 @@
     <string name="has_mamual_hide_wallpaper">Ẩn</string>
     <string name="has_manual_hide_rear_screen">Hiển thị phía sau ẩn</string>
     <string name="head_portraits">Ảnh đại diện</string>
-    <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Calo</string>
     <string name="health_chart_sleep_time_format">%1$s giờ %2$s phút</string>
     <string name="health_chart_sleep_time_good">Đủ</string>
     <string name="health_chart_sleep_time_low">Không đủ</string>
     <string name="health_chart_sleep_time_normal">Bình thường</string>
     <string name="health_chart_sleep_time_very_good">Tốt</string>
-    <string name="health_chart_sport_time_schedule_format_desc">%1$s, %2$s</string>
-    <string name="health_chart_stand_schedule_format_desc">%1$s, %2$s</string>
-    <string name="health_chart_step_count_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_step_count_unit">Bước</string>
     <string name="health_no_data">Không có dữ liệu sức khỏe</string>
     <string name="health_sleep_desc">Thời gian ngủ %1$s, chất lượng giấc ngủ: %2$s</string>
@@ -1141,7 +1120,6 @@
     <string name="home_vh_enhance_permission_title">Cho phép truy cập ảnh</string>
     <string name="hot_first">Phổ biến trước</string>
     <string name="humidity_format">Độ ẩm %s</string>
-    <string name="humidity_format_with_unit">%s</string>
     <string name="i_know">Đã hiểu</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
     <string name="icon_pad_setting_find_more_title">Thêm biểu tượng</string>
@@ -1690,7 +1668,6 @@
     <string name="material_timepicker_pm">Chiều</string>
     <string name="material_timepicker_select_time">Chọn thời gian</string>
     <string name="material_timepicker_text_input_mode_description">Chuyển sang chế độ nhập văn bản cho trường nhập thời gian.</string>
-    <string name="max_usable_themes">%d+</string>
     <string name="message">Tin nhắn văn bản</string>
     <string name="message_sim_one">Tin nhắn SIM %d</string>
     <string name="message_sim_two">Tin nhắn SIM %d</string>
@@ -1939,7 +1916,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa đánh dấu</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Nhiều hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu được chọn: %1$s – Ngày kết thúc được chọn: %2$s</string>
@@ -1947,7 +1923,6 @@
     <string name="mtrl_picker_announce_current_selection_none">không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1961,7 +1936,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -2025,7 +1999,6 @@
     <string name="no_data">"Không thể kết nối mạng"</string>
     <string name="no_data_placeholder_single_line_string">-</string>
     <string name="no_data_placeholder_string">--</string>
-    <string name="no_data_placeholder_string_with_percent_sign">--%</string>
     <string name="no_data_placeholder_string_with_temperature_unit">--°</string>
     <string name="no_download_task">Không có gì ở đây</string>
     <string name="no_install_permission">"Bạn không có quyền cài đặt mục này"</string>
@@ -2042,7 +2015,6 @@
     <string name="no_related_wallpaper2">Không tìm thấy hình nền. Kiểm tra các kiến nghị của chúng tôi bên dưới</string>
     <string name="no_wallpaper">Chưa có mục nào ở đây</string>
     <string name="noon">Trưa</string>
-    <string name="normal_temperature_format">%1$s° %2$s</string>
     <string name="not_allow">Chưa cấp quyền</string>
     <string name="not_prompt_again">Không hiển thị lại</string>
     <string name="not_selected">Chưa chọn</string>
@@ -2128,7 +2100,6 @@
     <string name="payment_info">Thanh toán Mi</string>
     <string name="payment_instructions"><Data>Bằng cách hoàn tất thanh toán, bạn sẽ đồng ý với &lt;a href=\"%1$s\"&gt;Thông báo về mua hàng trong ứng dụng&lt;/a&gt;.</Data></string>
     <string name="payment_method">Phương thức thanh toán</string>
-    <string name="percent_sign">%</string>
     <string name="permission_desc">Để lưu chủ đề đã lưu và các mục khác</string>
     <string name="permission_pop_desc">Để có thể thay đổi tùy chọn cá nhân và lưu các mục đã tải xuống, trước tiên cho phép Chủ đề truy cập lưu trữ.</string>
     <string name="permission_pop_title">Yêu cầu quyền</string>
@@ -2420,7 +2391,6 @@
     <string name="resource_comment_average_score">Đánh giá</string>
     <string name="resource_comment_bad_comments">Tiêu cực</string>
     <string name="resource_comment_current_version">Phiên bản hiện tại</string>
-    <string name="resource_comment_date">%1$02d-%2$02d</string>
     <string name="resource_comment_detainment_fail">Hủy bỏ</string>
     <string name="resource_comment_detainment_msg">"Bạn chưa gửi bình luận. Hủy bỏ thay đổi?"</string>
     <string name="resource_comment_detainment_success">Ở lại</string>
@@ -2556,7 +2526,6 @@
     <string name="resource_pack_price_info">Giá gốc: %1$s</string>
     <string name="resource_pack_warning">"Bạn đã mua %1$d thành phần trong chủ đề này. Mua riêng các thành phần còn lại sẽ rẻ hơn."</string>
     <string name="resource_present">Quà tặng</string>
-    <string name="resource_price_format">(%1$s)</string>
     <string name="resource_price_free">Miễn phí</string>
     <string name="resource_price_unit"> Mi Credits</string>
     <string name="resource_purchase_common_error">Đã xảy ra lỗi, vui lòng thử lại</string>
@@ -2599,11 +2568,8 @@
     <string name="resource_search_color_hint_yellow">Vàng</string>
     <string name="resource_search_empt">Không tìm thấy kết quả</string>
     <string name="resource_search_history">Lịch sử tìm kiếm</string>
-    <string name="resource_search_hot_one">"%d. "</string>
     <string name="resource_search_hot_tag">Phổ biến</string>
-    <string name="resource_search_hot_three">"%d. "</string>
     <string name="resource_search_hot_title">Phổ biến</string>
-    <string name="resource_search_hot_two">"%d. "</string>
     <string name="resource_search_list_empty">"Không tìm thấy gì."</string>
     <string name="resource_search_recommend_title">Bạn cũng có thể thích</string>
     <string name="resource_see_more">Hiển thị tất cả</string>
@@ -2911,7 +2877,6 @@
     <string name="submission_successfully">Gửi thành công</string>
     <string name="subscription_service_shutdown_tip">Hình nền đã đăng ký không còn hiển thị do bạn đang sử dụng dịch vụ khác. Bạn có thể áp dụng lại hình nền đã đăng ký.</string>
     <string name="successfully_applied_wallpaper_tip">Áp dụng hình nền thành công</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -2923,7 +2888,6 @@
     <string name="super_wallpaper">Hình nền Siêu</string>
     <string name="super_wallpaper_apk_install">Cài đặt</string>
     <string name="super_wallpaper_dialog_content">Chế độ tiết kiệm pin sẽ tắt các tính năng động của hình nền.</string>
-    <string name="super_wallpaper_download_progress">%1$d%%</string>
     <string name="super_wallpaper_list_footer_text">Hãy theo dõi các bản phát hành mới của chúng tôi!</string>
     <string name="super_wallpaper_list_label">Hình nền Siêu</string>
     <string name="super_wallpaper_low_version_tip_push">Cập nhật Siêu hình nền lên phiên bản mới nhất để có thể tiếp tục sử dụng.</string>
@@ -2961,9 +2925,6 @@
     <string name="system_precust">Được cài sẵn</string>
     <string name="tab">Thẻ</string>
     <string name="tag_ad">Quảng cáo</string>
-    <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
-    <string name="talkback_ringtone_time_three">%1$s %2$s</string>
-    <string name="talkback_title_my_miwallpaper_resource">%1$s%2$d</string>
     <string name="task_already_exist">Nhiệm vụ này đã tồn tại</string>
     <string name="temperature_unit">°</string>
     <string name="ten_thousand_unit">vạn</string>
@@ -3117,7 +3078,6 @@
     <string name="theme_is_external_priority_storage_summary">Ứng dụng Chủ đề sẽ khởi động lại ngay lập tức để áp dụng cài đặt này.</string>
     <string name="theme_log_out">Đăng xuất</string>
     <string name="theme_multiple_button_title_customize">Tùy chỉnh</string>
-    <string name="theme_name">%1$s</string>
     <string name="theme_need_login_dialog_content">Đăng nhập vào Tài khoản Xiaomi của bạn để tiếp tục.</string>
     <string name="theme_no">Không</string>
     <string name="theme_not_include_module_desc">"Chủ đề này không chứa các mục sau: %s"</string>

@@ -147,7 +147,6 @@
     <string name="default_name">Mặc định</string>
     <string name="description_title">Chế độ im lặng</string>
     <string name="device_hongmi">Redmi</string>
-    <string name="device_name_with_ellipsize">%1$s…</string>
     <string name="device_pad">Mi Pad</string>
     <string name="device_poco_global">POCOPHONE</string>
     <string name="device_poco_india">POCO PHONE</string>
@@ -455,10 +454,8 @@
     <string name="morning">Sáng</string>
     <string name="motorola_phone">Điện thoại Motorola</string>
     <string name="mountainspring">Dòng suối</string>
-    <string name="multi_file_name">%1$s, %2$s</string>
     <string name="mute">Tắt tiếng</string>
     <string name="mw_guide_dialog_button_confirm">Tôi biết</string>
-    <string name="name_with_ellipsize">%1$s…%2$s</string>
     <string name="nearby_share">Chia sẻ lân cận</string>
     <string name="night_wakeup_notification_exit">Tắt</string>
     <string name="night_wakeup_notification_message">Điều chỉnh độ sáng để bảo vệ mắt</string>
@@ -538,7 +535,6 @@
     <string name="propotional_freeform_tip">Vì ứng dụng chưa thích ứng với cửa sổ nhỏ nên cửa sổ được hiển thị dưới dạng hiệu ứng tỷ lệ.</string>
     <string name="radar">Radar</string>
     <string name="raindrops">Mưa rơi</string>
-    <string name="ratio">%1$d%%</string>
     <string name="realme">realme</string>
     <string name="realme_phone">realme</string>
     <string name="reboot_confirm_title">Khởi động lại thiết bị ngay?</string>

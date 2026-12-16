@@ -806,7 +806,6 @@
     <string name="new_trans_intro_question_8_pad">%d. Tại sao lịch sử WeChat của tôi biến mất trên thiết bị mới?</string>
     <string name="new_trans_intro_question_8_phone">%d. Tại sao lịch sử WeChat của tôi biến mất trên thiết bị mới?</string>
     <string name="new_version_transfer_downloading">Đang cập nhật Mi Mover</string>
-    <string name="new_version_transfer_downloading_progress">%s</string>
     <string name="new_version_transfer_upgrading">Đang cập nhật…</string>
     <string name="new_wait_link_first">"1. Mở Mi Mover trên thiết bị cũ của bạn.\n2. Nhấn vào \"Tôi là người gửi\" và đợi một lát.\n3. Chọn điểm phát sóng sau trên thiết bị cũ."</string>
     <string name="new_wait_link_message_1">Vào Cài đặt, nhập \"Mi Mover\" vào thanh tìm kiếm, và chạm vào \"Mi Mover\" trong kết quả tìm kiếm.</string>
@@ -1161,7 +1160,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_compatibility_mode">Để sau</string>
     <string name="skip_transfer">Bỏ qua</string>
@@ -1220,7 +1218,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="subtitle_compatibility_mode">"Các ứng dụng sau không tương thích với kiến trúc %d-bit. Hãy bật chế độ tương thích ứng dụng để có thể truyền chúng."</string>
     <string name="succ_description">Hoàn thành</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_open_wlan">Mi Mover cần có quyền này để đảm bảo quá trình chuyển đổi diễn ra ổn định.</string>
     <string name="summary_request_alert_window_prem">Mi Mover cần có quyền này để đảm bảo quá trình chuyển đổi diễn ra ổn định.</string>
     <string name="summary_request_write_settings_prem">Mi Mover cần có quyền này để bật WLAN và tạo điểm phát sóng nhằm truyền tệp.</string>
@@ -1411,14 +1408,10 @@
     <string name="transfer_snap_old_sending">Đang gửi…</string>
     <string name="transfer_snap_old_waiting_backup">Đang đợi sao lưu…</string>
     <string name="transfer_snap_old_waiting_send">Đang đợi gửi…</string>
-    <string name="transfer_summary_backup_count_pair">%1$s (%2$s)</string>
     <string name="transfer_summary_interrupt_exception">Đang thử kết nối lại…</string>
     <string name="transfer_summary_new_finish">Đã nhận: %1$s | Thời gian: %2$s</string>
     <string name="transfer_summary_new_restoring">Đã chuyển thành công. Đang khôi phục dữ liệu…</string>
     <string name="transfer_summary_old_finish">Đã gửi: %1$s | Thời gian: %2$s</string>
-    <string name="transfer_summary_receiving_count_pair">%1$s (%2$s)</string>
-    <string name="transfer_summary_restoring_count_pair">%1$s (%2$s)</string>
-    <string name="transfer_summary_send_finish_succ_fail">%1$s (%2$s)</string>
     <string name="transfer_title_interrupt">Đang kết nối lại…</string>
     <string name="transfer_title_new_finish">Đã truyền thành công</string>
     <string name="transfer_title_new_receiving">Đang nhận…</string>

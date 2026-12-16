@@ -614,7 +614,6 @@
     <string name="sul_dialog_title">Tăng cường uplink</string>
     <string name="sul_switch_summary">Cải thiện phủ sóng tín hiệu yếu để gỡ lỗi. Hiệu quả thực tế phụ thuộc vào mạng nhà cung cấp của bạn.</string>
     <string name="sul_switch_title">Tăng cường uplink</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

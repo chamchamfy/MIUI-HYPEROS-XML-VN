@@ -92,11 +92,7 @@
     <string name="ad_click_or_swipe_install">Nhấn hoặc trượt lên để cài đặt App</string>
     <string name="ad_click_or_swipe_open">Nhấn hoặc trượt lên để mở App</string>
     <string name="ad_continue_download">Tiếp tục tải xuống</string>
-    <string name="ad_delimiter_4">%1$s | %2$s | %3$s | %4$s</string>
-    <string name="ad_delimiter_5">%1$s | %2$s | %3$s | %4$s | %5$s</string>
     <string name="ad_delimiter_5_version">%1$s | Phiên bản: %2$s | %3$s | %4$s | %5$s</string>
-    <string name="ad_delimiter_6">%1$s | %2$s | %3$s | %4$s | %5$s | %6$s</string>
-    <string name="ad_delimiter_7">%1$s | %2$s | %3$s | %4$s | %5$s | %6$s | %7$s</string>
     <string name="ad_download">Tải xuống</string>
     <string name="ad_download_continue">Tiếp tục</string>
     <string name="ad_download_now">Tải xuống</string>
@@ -239,7 +235,6 @@
     <string name="change_time">Chuyển đổi hình nền</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d / %2$d</string>
-    <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="check_internet">Kiểm tra cài đặt mạng và thử lại.</string>
     <string name="checked_talkback">Đã bật</string>
     <string name="chinese_day_1">Mùng 1</string>
@@ -582,10 +577,8 @@
     <string name="exo_download_paused_for_network">Đang chờ có mạng để tải xuống</string>
     <string name="exo_download_paused_for_wifi">Đang chờ có Wi-Fi để tải xuống</string>
     <string name="exo_download_removing">Đang xóa các mục đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mb/s</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -1229,13 +1222,11 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Đang chọn: %1$s</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn một ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1247,7 +1238,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng thời gian</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -2197,7 +2187,6 @@
     <string name="summary2">"Bằng cách sử dụng tính năng này, bạn đồng ý với &lt;font color="#37A5FF"&gt;&lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/font&gt;&lt;/a&gt; và &lt;font color="#37A5FF"&gt;&lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/font&gt;&lt;/a&gt; của chúng tôi. Tính năng này cần kết nối mạng để làm việc bình thường."</string>
     <string name="summary3">"Chào mừng bạn đến với Wallpaper Carousel! Tại đây, bạn có thể đăng ký các danh mục hình nền yêu thích và nhận hình ảnh mới trên màn hình khóa thường xuyên. Ứng dụng này cần kết nối internet và thu thập dữ liệu cá nhân cần thiết để hoạt động bình thường.&lt;br&gt;Để cung cấp các dịch vụ bổ sung, chúng tôi có thể yêu cầu quyền truy cập và lưu các mục vào bộ nhớ của thiết bị này.&lt;br&gt;Để hiểu rõ quyền của bạn với tư cách là người dùng cũng như cách chúng tôi sử dụng dữ liệu của bạn, vui lòng đọc và đồng ý với &lt;font color ='#37A5FF'&gt;&lt;a href='%1$s'&gt;Thỏa thuận người dùng&lt;/font&gt;&lt;/a&gt; và &lt;font color ='#37A5FF'&gt;&lt;a href='%2$s'&gt;Chính sách quyền riêng tư&lt;/font&gt;&lt;/a&gt; trước khi sử dụng ứng dụng này."</string>
     <string name="summary4">"Chào mừng bạn đến với Wallpaper Carousel! Tại đây, bạn có thể đăng ký các danh mục hình nền yêu thích và nhận hình ảnh mới trên màn hình khóa thường xuyên."</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_discovery">"Cách thú vị để mở khóa\nđiện thoại"</string>
     <string name="summary_international">"Bằng cách sử dụng tính năng này, bạn đồng ý với &lt;a href=\"%1$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Chính sách Riêng tư&lt;/a&gt; của chúng tôi. Tính năng này cần kết nối internet để làm việc bình thường."</string>
     <string name="sunday">Chủ nhật</string>
@@ -2231,7 +2220,6 @@
     <string name="taboola_withdraw_consent">Nếu bạn rút lại chấp thuận, dịch vụ Khóa tạp chí sẽ bị vô hiệu hóa.</string>
     <string name="tap_wallpaper">Chạm để xem hình nền</string>
     <string name="tb_collapse_desc">Ẩn menu "Chia sẻ"</string>
-    <string name="template_percent">%1$d%%.</string>
     <string name="temporary_not_available">"Tính năng này chưa khả dụng"</string>
     <string name="term_condition_detail">Nhận những hình ảnh tuyệt đẹp và những câu chuyện thú vị được gửi đến Màn hình khóa của bạn mỗi ngày. Tính năng này sẽ không sử dụng dữ liệu của bạn để cá nhân hóa mà không có sự chấp thuận của bạn. Đọc và đồng ý với &lt;a href=\"%1$s\"&gt;Chính sách Riêng tư&lt;/a&gt; và &lt;a href=\"%2$s\"&gt;Thỏa thuận Người dùng&lt;/a&gt; của nhà cung cấp nội dung bên thứ ba trước khi sử dụng tính năng này.</string>
     <string name="term_condition_message">Khóa tạp chí gửi những hình ảnh tuyệt đẹp và những câu chuyện thú vị đến Màn hình khóa của bạn mỗi ngày.</string>
@@ -2339,7 +2327,6 @@
     <string name="tuesday">Thứ ba</string>
     <string name="tuesday_short">Thứ 3</string>
     <string name="tuesday_shortest">Th 3</string>
-    <string name="txt_in_image_subscribe_info">%1$s / %2$s</string>
     <string name="unchecked_talkback">Đã tắt</string>
     <string name="understand_band_story">Tìm hiểu thêm</string>
     <string name="uninstall_introducation_text_desc">Wallpaper Carousel mang đến những hình ảnh chất lượng cao mới trực tiếp lên màn hình khóa của bạn. Hãy chắc chắn rằng bạn không cần các tính năng của nó trước khi gỡ cài đặt ứng dụng.</string>

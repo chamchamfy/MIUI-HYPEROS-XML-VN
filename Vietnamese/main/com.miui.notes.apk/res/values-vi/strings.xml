@@ -126,10 +126,7 @@
     <string name="ai_tag_emote_moderate">Trung bình</string>
     <string name="ai_tag_emote_more">Nhiều</string>
     <string name="ai_tag_emote_none">Không có</string>
-    <string name="ai_tag_show_comment">%1$s</string>
-    <string name="ai_tag_show_comment_num">%1$s</string>
     <string name="ai_tag_show_emoticons_num">Biểu tượng cảm xúc: %1$s</string>
-    <string name="ai_tag_show_word_len">%1$s</string>
     <string name="ai_tag_style_humorous">Hài hước</string>
     <string name="ai_tag_style_literary">Văn học</string>
     <string name="ai_tag_style_minimalist">Đơn giản</string>
@@ -261,7 +258,6 @@
     <string name="button_talkback">Nút</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_folder_name">Ghi chú cuộc gọi</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
@@ -275,7 +271,6 @@
     <string name="canvas_is_too_large_to_share">Mục này quá lớn để chia sẻ</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_in_todo_app">Xem nhiệm vụ</string>
     <string name="checkbox_talkback">Hộp kiểm</string>
     <string name="chemical_formula_trim">Phương trình cân bằng</string>
@@ -395,7 +390,6 @@
     <string name="creation_ai_recommend_keyword">Phong cách</string>
     <string name="creation_ai_recreate">Bắt đầu lại</string>
     <string name="creation_ai_text_limit">"Không thể nhập thêm văn bản"</string>
-    <string name="creation_color_picker_popup_alpha_text_progress">%1$s</string>
     <string name="creation_color_picker_popup_alpha_text_transparent">Độ mờ</string>
     <string name="creation_color_picker_popup_straw">Bộ chọn màu</string>
     <string name="creation_color_picker_popup_tab_grid">Lưới</string>
@@ -453,7 +447,6 @@
     <string name="creation_note_title">Tiêu đề</string>
     <string name="creation_page_size_16_9_h" formatted="false">%d:%d (Ngang)</string>
     <string name="creation_page_size_16_9_v" formatted="false">%d:%d (Dọc)</string>
-    <string name="creation_page_size_1_1" formatted="false">%d:%d</string>
     <string name="creation_page_size_custom">Tùy chỉnh</string>
     <string name="creation_page_size_custom_height">Chiều cao</string>
     <string name="creation_page_size_custom_millimeter">Milimét</string>
@@ -880,7 +873,6 @@
     <string name="lunar_chinese_holiday_815">Tết Trung Thu</string>
     <string name="lunar_chinese_holiday_909">Trùng Dương</string>
     <string name="lunar_day">Âm lịch %1$s</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="main_body">Toàn văn</string>
     <string name="manage_folders">Quản lý thư mục</string>
     <string name="material_clock_display_divider">:</string>
@@ -1127,7 +1119,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -1135,10 +1126,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -1149,7 +1138,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1561,9 +1549,7 @@
     <string name="repeat_mode_set_item_none">Không bao giờ</string>
     <string name="repeat_mode_set_item_normal_workday">Thứ Hai đến Thứ Sáu</string>
     <string name="repeat_mode_set_item_week">Mỗi tuần (%s)</string>
-    <string name="repeat_mode_set_item_week_detail">%s</string>
     <string name="repeat_mode_set_item_year">Mỗi năm (%s)</string>
-    <string name="repeat_mode_set_item_year_detail">%s</string>
     <string name="repeat_mode_set_item_year_detail_day">dd MMM</string>
     <string name="repeat_mode_set_title">Lặp lại</string>
     <string name="repeat_mode_week">Mỗi tuần</string>
@@ -1656,7 +1642,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="slider_talkback">Thanh trượt</string>
     <string name="snippet_audio_stub">Ghi chú giọng nói</string>
@@ -1730,7 +1715,6 @@
     <string name="suggested_delete">Gợi ý: Xóa "%1$s"</string>
     <string name="suggested_modifications">Gợi ý: Thay đổi "%1$s" thành "%2$s"</string>
     <string name="summary">Tóm tắt</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -2020,8 +2004,6 @@
     <string name="widget_size_item_title">Chọn kích thước</string>
     <string name="widget_size_not_support">Widget rất lớn không được hỗ trợ trên thiết bị này</string>
     <string name="widget_take_notes_title">Ghi chú</string>
-    <string name="widget_total_notes">%1$d</string>
-    <string name="widget_total_todo">%1$d</string>
     <string name="widget_under_privacy_mode">Không thể xem ghi chú khi ở chế độ Khách</string>
     <string name="word_count_limit">Chọn ít văn bản hơn và thử lại</string>
     <string name="xiaomi_account_agree_confirm_ok">Đăng nhập</string>

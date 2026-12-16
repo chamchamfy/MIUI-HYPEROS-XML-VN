@@ -154,10 +154,6 @@
         <item quantity="one">sau 1 phút</item>
         <item quantity="other">sau %d phút</item>
     </plurals>
-    <plurals name="label_duplicate_count_plurals">
-        <item quantity="one">(%1$d)</item>
-        <item quantity="other">(%1$d)</item>
-    </plurals>
     <plurals name="less_than_one_minute_ago">
         <item quantity="other">Vừa xong</item>
     </plurals>

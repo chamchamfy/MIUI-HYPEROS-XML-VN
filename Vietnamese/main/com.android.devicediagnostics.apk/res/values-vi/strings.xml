@@ -460,7 +460,6 @@
     <string name="failed_attempts_now_wiping_user">Quá nhiều lỗi. Hệ thống sẽ xóa người dùng này.</string>
     <string name="failed_to_open_app_settings_toast">Không thể mở cài đặt cho %1$s</string>
     <string name="feminine">Tiêu cực</string>
-    <string name="font_scale_percentage">%1$d%%</string>
     <string name="force_allow_on_external">Buộc các ứng dụng được phép ghi vào bộ nhớ ngoài</string>
     <string name="force_allow_on_external_summary">Cho phép mọi ứng dụng ghi vào bộ nhớ ngoài bất kể giá trị tệp kê khai (manifest)</string>
     <string name="force_msaa">Buộc kích hoạt 4x MSAA</string>
@@ -596,10 +595,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không chọn</string>
     <string name="mtrl_picker_cancel">Hủy bỏ</string>
     <string name="mtrl_picker_confirm">Chắc chắn</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Vui lòng chọn một ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -610,7 +607,6 @@
     <string name="mtrl_picker_out_of_range">Không nằm trong phạm vi cho phép: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
     <string name="mtrl_picker_range_header_title">Vui lòng chọn một phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu - ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -655,7 +651,6 @@
     <string name="picture_color_mode_desc">Sử dụng sRGB</string>
     <string name="pointer_location">Vị trí con trỏ</string>
     <string name="pointer_location_summary">Lớp phủ màn hình hiển thị dữ liệu cảm ứng hiện tại</string>
-    <string name="power_charging">%1$s - %2$s</string>
     <string name="power_charging_duration">%1$s - %2$s cần được sạc lại</string>
     <string name="power_charging_duration_v2">Đã sạc đầy trước %1$s - %2$s</string>
     <string name="power_charging_future_paused">%1$s - đang sạc</string>
@@ -679,10 +674,8 @@
     <string name="power_remaining_less_than_duration_only">Thời lượng pin còn lại dưới %1$s</string>
     <string name="power_remaining_more_than_subtext">Thời lượng pin còn lại hơn %1$s (%2$s)</string>
     <string name="power_remaining_only_more_than_subtext">Thời lượng pin còn lại hơn %1$s</string>
-    <string name="power_remaining_settings_home_page">%1$s - %2$s</string>
     <string name="power_suggestion_battery_run_out">Pin có thể hết trước %1$s</string>
     <string name="preference_copied">\"%1$s\" đã được sao chép vào bảng nhớ tạm.</string>
-    <string name="preference_summary_default_combination">%1$s/%2$s</string>
     <string name="private_dns_broken">Không thể truy cập máy chủ DNS riêng</string>
     <string name="private_dns_mode_off">Đóng cửa</string>
     <string name="private_dns_mode_opportunistic">Tự động</string>
@@ -1071,7 +1064,6 @@
     <string name="zen_alarm_warning">Bạn sẽ không nghe thấy cảnh báo tiếp theo trong %1$s</string>
     <string name="zen_alarm_warning_indef">Bạn sẽ không nghe thấy chuông báo tiếp theo trong %1$s trừ khi bạn tắt tính năng này trước thời điểm đó</string>
     <string name="zen_interruption_level_priority">Chỉ ưu tiên</string>
-    <string name="zen_mode_and_condition">%1$s. %2$s</string>
     <string name="zen_mode_do_not_disturb_name">Đừng làm phiền</string>
     <string name="zen_mode_duration_always_prompt_title">Hỏi mọi lúc</string>
     <string name="zen_mode_duration_settings_title">Khoảng thời gian</string>

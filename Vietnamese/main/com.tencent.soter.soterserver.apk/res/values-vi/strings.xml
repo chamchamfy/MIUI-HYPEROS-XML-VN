@@ -31,7 +31,6 @@
     <string name="bottomsheet_action_expand_halfway">Mở rộng một nửa</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chip_text">Nội dung chip</string>
     <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
     <string name="error_icon_content_description">Lỗi</string>
@@ -57,12 +56,10 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -74,7 +71,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>

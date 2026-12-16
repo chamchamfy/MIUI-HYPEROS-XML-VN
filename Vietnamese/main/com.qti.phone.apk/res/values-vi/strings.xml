@@ -48,7 +48,6 @@
 	<string name="subsidysimcard_selection_body_text">Đã phát hiện thẻ SIM mới, vui lòng chọn thẻ nào là thẻ chính.</string>
 	<string name="subsidysimcard_selection_dialog_button_ok">Đồng ý</string>
 	<string name="subsidysimcard_selection_dialog_title">Tùy chọn thẻ chính</string>
-	<string name="summary_collapsed_preference_list">%1$s、%2$s</string>
 	<string name="v7_preference_off">Tắt</string>
 	<string name="v7_preference_on">Bật</string>
 </resources>

@@ -131,10 +131,6 @@
         <item quantity="one">Đã tìm thấy %d mục mới cho bạn</item>
         <item quantity="other">Đã tìm thấy %d mục mới cho bạn</item>
     </plurals>
-    <plurals name="intercept_panel_img_text">
-        <item quantity="one">%d</item>
-        <item quantity="other">%d</item>
-    </plurals>
     <plurals name="intercept_panel_protection_total">
         <item quantity="one">Đã bảo vệ %d lần</item>
         <item quantity="other">Đã bảo vệ %d lần</item>
@@ -301,10 +297,6 @@
     <plurals name="vo_image_mark">
         <item quantity="one">%d hình ảnh</item>
         <item quantity="other">%d hình ảnh</item>
-    </plurals>
-    <plurals name="vo_short_video_play_count">
-        <item quantity="one">%s</item>
-        <item quantity="other">%s</item>
     </plurals>
     <plurals name="vo_source_comment">
         <item quantity="one">%1$s | %2$s bình luận</item>

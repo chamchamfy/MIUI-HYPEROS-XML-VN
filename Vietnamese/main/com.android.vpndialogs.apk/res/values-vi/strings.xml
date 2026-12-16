@@ -274,8 +274,6 @@
     <string name="open_app">Mở ứng dụng</string>
     <string name="pm">Buổi chiều</string>
     <string name="prompt">Yêu cầu kết nối</string>
-    <string name="sanitized_vpn_label">%1$s (%2$s)</string>
-    <string name="sanitized_vpn_label_with_ellipsis">%1$s… (%2$s)</string>
     <string name="saturday">Thứ bảy</string>
     <string name="saturday_short">Thứ 7</string>
     <string name="saturday_shortest">Th 7</string>

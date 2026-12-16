@@ -175,7 +175,6 @@
   <string name="base_na_tab_container_share_content">Có việc, tìm kiếm; không có, xem qua</string>
   <string name="bd_im_advisory_draft">Bản nháp</string>
   <string name="bd_im_advisory_last_message">Tin nhắn cuối cùng</string>
-  <string name="bd_im_advisory_session_state_show_str">[%s]</string>
   <string name="bd_im_check_earpiece">Âm thanh sẽ phát từ ống nghe</string>
   <string name="bd_im_fans_b_group">Nhóm người hâm mộ B1</string>
   <string name="bd_im_plugin_install_failed">Tải thất bại, vui lòng thử lại sau</string>
@@ -545,7 +544,6 @@
   <string name="dialog_webcall_common_title">Thông báo trang web</string>
   <string name="dir_name_empty">Tên thư mục không được để trống</string>
   <string name="discovery_beauty">Hình ảnh</string>
-  <string name="download_ad_button_short_download_progress">%1$s%</string>
   <string name="download_ad_button_short_install">Cài đặt</string>
   <string name="download_ad_button_short_open">Mở</string>
   <string name="download_ad_button_short_pause">Tạm dừng</string>
@@ -595,7 +593,6 @@
   <string name="fan_group_add_member">Thêm thành viên</string>
   <string name="fan_group_del_member">Xóa thành viên</string>
   <string name="fan_group_member">Thành viên nhóm</string>
-  <string name="fan_group_num">%d/%d</string>
   <string name="fan_group_set">Cài đặt trò chuyện nhóm</string>
   <string name="favor_dir_fragment_title">Thư mục yêu thích</string>
   <string name="favor_root_dir">Danh sách yêu thích</string>
@@ -894,7 +891,6 @@
   <string name="feed_video_rank_sort">Số %d</string>
   <string name="feed_video_share_content_default">Thế giới rộng lớn, cùng nhau khám phá</string>
   <string name="feed_video_share_to">Chia sẻ đến</string>
-  <string name="feed_video_tab_popup_space">%1$s</string>
   <string name="feed_video_toast_net_tip">Đã chuyển sang mạng không phải Wi-Fi</string>
   <string name="feed_widget_guide_btn_text">Thêm ngay</string>
   <string name="feed_widget_guide_subtitle">Thêm tiện ích tin tức vào màn hình chính</string>

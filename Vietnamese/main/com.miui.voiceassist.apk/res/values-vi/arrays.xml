@@ -64,65 +64,6 @@
         <item>Nhận diện màn hình</item>
         <item>không có</item>
     </string-array>
-    <string-array name="alphabet_table">
-        <item>A</item>
-        <item>B</item>
-        <item>C</item>
-        <item>D</item>
-        <item>E</item>
-        <item>F</item>
-        <item>G</item>
-        <item>H</item>
-        <item>I</item>
-        <item>J</item>
-        <item>K</item>
-        <item>L</item>
-        <item>M</item>
-        <item>N</item>
-        <item>O</item>
-        <item>P</item>
-        <item>Q</item>
-        <item>R</item>
-        <item>S</item>
-        <item>T</item>
-        <item>U</item>
-        <item>V</item>
-        <item>W</item>
-        <item>X</item>
-        <item>Y</item>
-        <item>Z</item>
-        <item>#</item>
-    </string-array>
-    <string-array name="alphabet_table_with_starred">
-        <item>!</item>
-        <item>A</item>
-        <item>B</item>
-        <item>C</item>
-        <item>D</item>
-        <item>E</item>
-        <item>F</item>
-        <item>G</item>
-        <item>H</item>
-        <item>I</item>
-        <item>J</item>
-        <item>K</item>
-        <item>L</item>
-        <item>M</item>
-        <item>N</item>
-        <item>O</item>
-        <item>P</item>
-        <item>Q</item>
-        <item>R</item>
-        <item>S</item>
-        <item>T</item>
-        <item>U</item>
-        <item>V</item>
-        <item>W</item>
-        <item>X</item>
-        <item>Y</item>
-        <item>Z</item>
-        <item>#</item>
-    </string-array>
     <string-array name="aqi_title">
         <item>Tốt</item>
         <item>Đạt yêu cầu</item>
@@ -155,14 +96,6 @@
         <item>Rất kém</item>
         <item>Nguy hại</item>
     </string-array>
-    <integer-array name="default_card_stroke_gradient_colors_dark">
-        <item>0x1fffffff</item>
-        <item>0x14ffffff</item>
-    </integer-array>
-    <integer-array name="default_card_stroke_gradient_colors_light">
-        <item>0x4dffffff</item>
-        <item>0x36ffffff</item>
-    </integer-array>
     <string-array name="im_window_tips_array">
         <item>Thời tiết ngày mai</item>
         <item>Thời tiết Bắc Kinh</item>
@@ -256,19 +189,6 @@
         <item>Luôn luôn</item>
         <item>Tắt</item>
     </string-array>
-    <string-array name="report_method_entry_values">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
-    </string-array>
-    <integer-array name="screen_recognition_blur_color">
-        <item>0x6b424242</item>
-        <item>0x4d787878</item>
-    </integer-array>
-    <integer-array name="screen_recognition_blur_mode">
-        <item>19</item>
-        <item>3</item>
-    </integer-array>
     <string-array name="task_summary_action_unsupported">
         <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Bật Bluetooth sau mười phút".</item>
         <item>Xin lỗi, hiện chưa hỗ trợ tác vụ hẹn giờ này. Hãy thử nói với tôi "Bật chế độ tối lúc mười giờ tối".</item>
@@ -286,12 +206,6 @@
         <item>Ô tô</item>
         <item>Xe đạp</item>
         <item>Đi bộ</item>
-    </string-array>
-    <string-array name="travel_mode_entry_values">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
-        <item>3</item>
     </string-array>
     <string-array name="weather_type">
         <item>Nắng</item>
@@ -338,38 +252,6 @@
         <item>Gió tây nam</item>
         <item>Gió tây</item>
         <item>Gió tây bắc</item>
-    </string-array>
-    <string-array name="weather_wind_direction_simple">
-        <item>B</item>
-        <item>ĐB</item>
-        <item>Đ</item>
-        <item>ĐN</item>
-        <item>N</item>
-        <item>TN</item>
-        <item>T</item>
-        <item>TB</item>
-    </string-array>
-    <string-array name="weather_wind_power">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
-        <item>3</item>
-        <item>4</item>
-        <item>5</item>
-        <item>6</item>
-        <item>7</item>
-        <item>8</item>
-        <item>9</item>
-        <item>10</item>
-        <item>11</item>
-        <item>12</item>
-    </string-array>
-    <string-array name="weather_wind_unit_replace">
-        <item>Cấp %1$s</item>
-        <item>%1$skm/giờ</item>
-        <item>%1$sm/s</item>
-        <item>%1$sdặm/giờ</item>
-        <item>%1$shải lý/giờ</item>
     </string-array>
     <string-array name="widget_picture_select_style">
         <item>Chụp ảnh</item>

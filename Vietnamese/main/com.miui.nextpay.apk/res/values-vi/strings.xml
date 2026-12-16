@@ -154,7 +154,6 @@
     <string name="bank_card_pan">Số thẻ ngân hàng</string>
     <string name="bank_card_password_input_tips">%1$s được cung cấp bởi dịch vụ kiểm soát bảo mật của UnionPay, chỉ dùng để xác minh ngân hàng</string>
     <string name="bank_card_result_delete_finish">Đã xóa thẻ ngân hàng thành công</string>
-    <string name="bank_card_tail_num">**** %1$s</string>
     <string name="bank_card_title">Mi Pay</string>
     <string name="bank_card_type_credit">Tín dụng</string>
     <string name="bank_card_type_debit">Ghi nợ</string>
@@ -205,7 +204,6 @@
     <string name="captcha">Mã xác minh</string>
     <string name="car_key_count">%1$d chìa khóa xe</string>
     <string name="card_balance_des">Số dư (CNY)</string>
-    <string name="card_balance_format">%1$.2f</string>
     <string name="card_balance_retry_query">Thử lại</string>
     <string name="card_default_card">Mặc định</string>
     <string name="card_detail_cards_from_other_equipment">Thẻ của tôi</string>
@@ -239,7 +237,6 @@
     <string name="card_intro_progress_bar_shift_in_hint">Đang chuyển dữ liệu thẻ…</string>
     <string name="card_issue_notice">Thông báo về thẻ</string>
     <string name="card_issue_notice_return">Quay lại</string>
-    <string name="card_issue_notice_title">%1$s</string>
     <string name="card_list_add_card_to_issue">Thêm thẻ giao thông</string>
     <string name="card_list_back">Quay lại danh sách thẻ</string>
     <string name="card_list_choose_card_to_issue">Chọn thẻ giao thông</string>
@@ -251,7 +248,6 @@
     <string name="card_list_notice_dialog_title">Thông báo</string>
     <string name="card_list_recommend_card_group_title">Theo thành phố</string>
     <string name="card_list_transfer">Chuyển thẻ</string>
-    <string name="card_list_user_notice_dialog_button_text">%1$s(%2$d)</string>
     <string name="card_more_card_list">Nhiều vé xe buýt hơn</string>
     <string name="card_nfc_recharge_realcard_unresolved_order">"Bạn đã hoàn tất thanh toán bằng thẻ %1$s.\nĐưa thẻ lại gần đầu đọc NFC của điện thoại để ghi lại thông tin."</string>
     <string name="card_nfc_recharge_success_hint">Vuốt thẻ một lần nữa để lấy thông tin mới nhất</string>
@@ -304,13 +300,10 @@
     <string name="card_record_mi_order">Mã đơn hàng Mi</string>
     <string name="card_record_refund_message">Yêu cầu hoàn tiền ngay?</string>
     <string name="card_record_retry_text">Thử lại</string>
-    <string name="card_record_status_unit_text">%1$.2f</string>
     <string name="card_record_text">Yêu cầu hoàn tiền</string>
     <string name="card_status_no_apply_privilege">"Bạn không thể yêu cầu thẻ lúc này."</string>
-    <string name="card_travel_info">%1$s-%2$s</string>
     <string name="card_travel_tips_end">Giao dịch thành công: %1$s CNY</string>
     <string name="card_travel_tips_end_default">%1$s: %2$s CNY</string>
-    <string name="card_travel_tips_end_default_no_amount">%1$s</string>
     <string name="card_travel_tips_end_details">%1$s -&gt; %2$s: %3$s CNY</string>
     <string name="card_travel_tips_end_details_no_amount">%1$s -&gt; %2$s</string>
     <string name="card_travel_tips_end_no_amount">Giao dịch thành công</string>
@@ -398,7 +391,6 @@
     <string name="common_back">Quay lại</string>
     <string name="common_content_description">Mô tả</string>
     <string name="confirm">OK</string>
-    <string name="consume_amount">-%1$.2f</string>
     <string name="copy">Sao chép</string>
     <string name="customer_service_select_picture">Chọn hình ảnh</string>
     <string name="data_loading">Vui lòng đợi…</string>
@@ -573,7 +565,6 @@
     <string name="identity_type_passport">Hộ chiếu</string>
     <string name="immedialety_login">Vui lòng đăng nhập</string>
     <string name="immediately_open">Bật NFC</string>
-    <string name="inapp_bank_card_format">%1$s%2$s (%3$s)</string>
     <string name="inapp_container_discount">Giảm giá</string>
     <string name="inapp_container_discount_amount_format">Đã giảm %1$.2f CNY</string>
     <string name="inapp_container_order_amount">Số tiền đơn hàng</string>
@@ -581,7 +572,6 @@
     <string name="inapp_container_pay_method">Phương thức thanh toán</string>
     <string name="inapp_input_trans_password">"Nhập mã PIN của thẻ ngân hàng"</string>
     <string name="inapp_order_amount">%1$.2fCNY</string>
-    <string name="inapp_pay_amount">%1$.2f</string>
     <string name="inapp_pay_amount_unit">CNY</string>
     <string name="inapp_pay_cancelled_by_use">Hủy thanh toán</string>
     <string name="inapp_pay_card_limit_alert">"Loại thẻ này không được hỗ trợ"</string>
@@ -592,7 +582,6 @@
     <string name="inapp_promotion_amount">-%1$.2fCNY</string>
     <string name="inapp_promotion_format">%1$d khuyến mãi</string>
     <string name="inapp_result_discount_amount">Số tiền giảm giá</string>
-    <string name="inapp_result_discount_amount_format">-%1$.2f</string>
     <string name="inapp_result_merchant_name">Tên nhà cung cấp</string>
     <string name="inapp_result_pay_success">Thanh toán thành công</string>
     <string name="input_phone_num_tip">Sửa số điện thoại bên phải</string>
@@ -746,7 +735,6 @@
     <string name="nfc_read_card_shop_name_default">Nhà cung cấp hoặc dịch vụ</string>
     <string name="nfc_read_card_support_list_tip"><u>Các thẻ được hỗ trợ</u></string>
     <string name="nfc_read_card_support_tip">Sử dụng thiết bị Mi của bạn ở bất kỳ nơi nào hỗ trợ NFC, từ ATM đến phương tiện công cộng.</string>
-    <string name="nfc_read_card_tail_num_hint">**** %1$s</string>
     <string name="nfc_read_card_trade_type_consume">Mua hàng</string>
     <string name="nfc_read_card_trade_type_deposit">Nạp tiền</string>
     <string name="nfc_read_card_trade_type_deposit_e_cash">Nạp tiền E-Cash</string>
@@ -756,7 +744,6 @@
     <string name="nfc_read_card_trans_card_details_title">Thẻ giao thông</string>
     <string name="nfc_read_card_trans_card_title">Thẻ giao thông</string>
     <string name="nfc_read_card_unable_identify_title">"Không nhận diện được thẻ"</string>
-    <string name="nfc_read_card_unit_yuan">%1$s</string>
     <string name="nfc_read_card_warning">Đưa thẻ lại gần đầu đọc NFC của điện thoại</string>
     <string name="nfc_read_card_warning_toast_move">Chờ đã!</string>
     <string name="nfc_read_card_warning_toast_unknown">Đã xảy ra lỗi</string>
@@ -808,7 +795,6 @@
     <string name="reading_tag_tips">Đang đọc thẻ…</string>
     <string name="receive_hint">Chưa nhận được mã xác minh?</string>
     <string name="recharge">Nạp tiền</string>
-    <string name="recharge_amount">+%1$.2f</string>
     <string name="recharge_invoice">Hóa đơn nạp tiền</string>
     <string name="refunding">Đang hoàn tiền…</string>
     <string name="required_permissions">;</string>
@@ -867,7 +853,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -982,7 +967,6 @@
     <string name="tour_ticket_apply_success_title">Đã yêu cầu hoàn %1$s CNY thành công.</string>
     <string name="tour_ticket_card_issuers">Hỗ trợ dịch vụ</string>
     <string name="tour_ticket_original_cost_of_ticket">Giá gốc</string>
-    <string name="tour_ticket_station_name_format">(%1$s)</string>
     <string name="tour_ticket_station_status_in">Đã nhập</string>
     <string name="tour_ticket_station_status_out">Còn lại</string>
     <string name="tour_ticket_validation_date">Hết hạn vào</string>
@@ -998,7 +982,6 @@
     <string name="trade_type_taxi">Xe taxi</string>
     <string name="trade_type_train">Tàu hỏa</string>
     <string name="trade_type_unknown">Không xác định</string>
-    <string name="trans_card_balance_reminder_content">¥%1$.2f</string>
     <string name="trans_card_balance_reminder_tips_left">(</string>
     <string name="trans_card_balance_reminder_tips_right">)</string>
     <string name="trans_card_balance_reminder_title">Số dư</string>

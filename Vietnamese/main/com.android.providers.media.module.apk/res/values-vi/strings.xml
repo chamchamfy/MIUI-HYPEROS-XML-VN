@@ -50,7 +50,6 @@
     <string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
     <string name="character_counter_content_description">Đã nhập %1$d trên %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="clear">Xóa</string>
     <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
     <string name="config_default_cloud_media_provider_package" />
@@ -91,7 +90,6 @@
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Chuyển đến năm hiện tại %1$d</string>
     <string name="mtrl_picker_navigate_to_year_description">Chuyển đến năm %1$d</string>
@@ -254,7 +252,6 @@
     <string name="sound_name_sway">Đu đưa</string>
     <string name="sound_name_wag">Thoảng qua</string>
     <string name="storage_description">Bộ nhớ cục bộ</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="transcode_alert_channel">Thông báo chuyển mã</string>
     <string name="transcode_cancel">Hủy</string>
     <string name="transcode_denied">"%s không thể xử lý tệp phương tiện"</string>

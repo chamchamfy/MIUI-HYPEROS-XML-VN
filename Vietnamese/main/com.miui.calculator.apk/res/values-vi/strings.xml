@@ -82,7 +82,6 @@
     <string name="cal_copy">Sao chép</string>
     <string name="cal_edit_mode">Chế độ chỉnh sửa</string>
     <string name="cal_paste">Dán</string>
-    <string name="cal_result_format">= %s</string>
     <string name="cal_text_copied">Đã sao chép văn bản</string>
     <string name="cancel">Hủy</string>
     <string name="card_individual_income_tax">Thuế TNCN (NDT)</string>
@@ -412,8 +411,6 @@
     <string name="global_search_key_word_figure">Đặc điểm tài chính</string>
     <string name="golbal_search_calculator_setting">Máy tính;Cài đặt máy tính;Cài đặt</string>
     <string name="golbal_search_path_calculator_setting">Ứng dụng hệ thống/Máy tính/Cài đặt</string>
-    <string name="gst_initial_value">%d</string>
-    <string name="gst_percentage">%s</string>
     <string name="heavenly_stems_bing">"Bính "</string>
     <string name="heavenly_stems_ding">"Đinh "</string>
     <string name="heavenly_stems_geng">"Canh "</string>
@@ -488,16 +485,6 @@
     <string name="item_title_vel_conversion">Tốc độ</string>
     <string name="item_title_volume_conversion">Âm lượng</string>
     <string name="item_title_weight_conversion">Khối lượng</string>
-    <string name="l_digit0">%d</string>
-    <string name="l_digit1">%d</string>
-    <string name="l_digit2">%d</string>
-    <string name="l_digit3">%d</string>
-    <string name="l_digit4">%d</string>
-    <string name="l_digit5">%d</string>
-    <string name="l_digit6">%d</string>
-    <string name="l_digit7">%d</string>
-    <string name="l_digit8">%d</string>
-    <string name="l_digit9">%d</string>
     <string name="l_name_discount">Giảm giá (Giảm %s)</string>
     <string name="label">MIUI.VN</string>
     <string name="label_about">Thông tin</string>
@@ -568,9 +555,7 @@
     <string name="loan_type_summary_lpr">LPR</string>
     <string name="loan_type_title">Tiêu chuẩn lãi suất</string>
     <string name="loan_unit">×10K</string>
-    <string name="localised_number">%d</string>
     <string name="locating_prompt">Đang định vị</string>
-    <string name="lpr_format">%1$s%% %2$s %3$s‱ = %4$s%%</string>
     <string name="lpr_info">Thông tin LPR</string>
     <string name="lpr_ok">Đã hiểu</string>
     <string name="lpr_tips_msg">"Bắt đầu từ ngày 8 tháng 10 năm 2019, lãi suất cho vay thương mại nhà ở cá nhân sẽ được tính theo lãi suất cho vay chuẩn (LPR) thay vì lãi suất chuẩn 4,9% trước đây. Hiện tại, lãi suất cuối cùng sẽ được xác nhận bằng cách cộng thêm điểm cơ sở LPR.\n\nLPR một năm và năm năm sẽ được công bố vào ngày 20 hàng tháng (có thể chậm do ngày nghỉ ngân hàng) trên trang web của Ngân hàng Nhân dân Trung Quốc."</string>
@@ -738,8 +723,6 @@
     <string name="pad_handwritten_floating_button_text">Nút tính toán viết tay</string>
     <string name="percent" />
     <string name="percentDesc">Phần trăm</string>
-    <string name="percentage">%</string>
-    <string name="percentage_formula">100+50%</string>
     <string name="percentage_key1">=100.5</string>
     <string name="percentage_key2">=150</string>
     <string name="perm_payment_dspt">Cho phép ứng dụng sử dụng dịch vụ Mi Pay</string>
@@ -897,7 +880,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="suggest_weight">Cân nặng đề xuất (kg)</string>
     <string name="suggest_weight_format">%1$s ~ %2$skg</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -1393,7 +1375,6 @@
     <string name="unit_meter">Mét</string>
     <string name="unit_myriads">×10K</string>
     <string name="unit_per_ten_thousand">‱</string>
-    <string name="unit_percentage">%</string>
     <string name="unit_pound">Pound</string>
     <string name="unit_year">Y</string>
     <string name="unit_year_format">Năm %s</string>

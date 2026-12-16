@@ -38,7 +38,6 @@
     <string name="auto_crop_save_1">Đang lưu…</string>
     <string name="auto_crop_save_2">Đang lưu</string>
     <string name="auto_crop_selection_hint">Đã chọn %1$d/%2$d</string>
-    <string name="auto_crop_size_former_latter">%1$s:%2$s</string>
     <string name="auto_crop_stop_saving">Chạm lại để hủy</string>
     <string name="auto_crop_title">Xiaomi ProCut</string>
     <string name="auto_crop_water_mark_description">Dấu chìm sẽ không được hiển thị trên ảnh được xử lý bằng Xiaomi ProCut. Vẫn sử dụng tính năng này?</string>
@@ -177,7 +176,6 @@
     <string name="friday_short">Th 6</string>
     <string name="friday">Thứ sáu</string>
     <string name="grant_permission_go_and_set_2">Cài đặt</string>
-    <string name="grant_permission_item">%s</string>
     <string name="grant_permission_remind_title">Yêu cầu quyền</string>
     <string name="grant_permission_storage">Cho phép ứng dụng này truy cập lưu trữ.</string>
     <string name="grant_permission_text">Chỉnh sửa Thư viện cần quyền sau để có thể hoạt động bình thường: %s. Chạm \"Cài đặt\" để cấp quyền.</string>
@@ -290,10 +288,8 @@
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại là: %1$s</string>
     <string name="mtrl_picker_cancel">Hủy bỏ</string>
     <string name="mtrl_picker_confirm">Chắc chắn</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Vui lòng chọn một ngày</string>
     <string name="mtrl_picker_date_header_unselected">ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
     <string name="mtrl_picker_invalid_format_use">Sử dụng: %1$s</string>
@@ -304,7 +300,6 @@
     <string name="mtrl_picker_out_of_range">Không nằm trong phạm vi cho phép: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
     <string name="mtrl_picker_range_header_title">Vui lòng chọn một phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">ngày bắt đầu - ngày kết thúc</string>
     <string name="mtrl_picker_save">cứu</string>
@@ -418,7 +413,6 @@
     <string name="sunday_shortest">Cn</string>
     <string name="sunday_short">Cn</string>
     <string name="sunday">Chủ nhật</string>
-    <string name="talkback_auto_crop_selection_hint">%1$s. %2$s.</string>
     <string name="talkback_ratio_16_9">Mười sáu chín</string>
     <string name="talkback_ratio_1_1">Một một</string>
     <string name="talkback_ratio_3_4">Ba bốn</string>

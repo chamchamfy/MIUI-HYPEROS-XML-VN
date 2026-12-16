@@ -110,7 +110,6 @@
     <string name="caption_text_size_small">S</string>
     <string name="cat_meow">Tiếng mèo kêu</string>
     <string name="character_counter_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="checkbox_text">Chuyển đổi</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
@@ -767,7 +766,6 @@
     <string name="stop_service_summary">Tắt điều khiển giọng nói</string>
     <string name="stop_tutorial">Thoát hướng dẫn</string>
     <string name="stop_voice_access_service">Tắt</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_mute_other">Khi tính năng này bật, bạn chỉ có thể nghe nội dung đã dịch</string>
     <string name="summary_mute_self">Khi tính năng này bật, người kia chỉ có thể nghe nội dung đã dịch</string>
     <string name="sunday">Chủ nhật</string>

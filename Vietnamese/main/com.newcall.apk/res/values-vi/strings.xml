@@ -76,7 +76,6 @@
     <string name="card">Thẻ liên hệ</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="clean_record">Xóa lịch sử</string>
     <string name="clear">Xóa</string>
     <string name="clear_history">Xóa lịch sử tin nhắn</string>
@@ -166,10 +165,8 @@
     <string name="exo_download_paused_for_network">Tải xuống đang chờ mạng</string>
     <string name="exo_download_paused_for_wifi">Tải xuống đang chờ WiFi</string>
     <string name="exo_download_removing">Đang xóa tệp đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -305,7 +302,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -313,7 +309,6 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -327,7 +322,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>

@@ -119,7 +119,6 @@
     <string name="copies_decrease">Giảm một bản sao</string>
     <string name="copies_increase">Tăng một bản sao</string>
     <string name="could_not_create_file">Không thể tạo tệp</string>
-    <string name="current_page_template">%1$d/%2$d</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
@@ -332,7 +331,6 @@
     <string name="printer">Máy in</string>
     <string name="printer_busy">Máy in đang bận</string>
     <string name="printer_error_msg">Lỗi máy in: %1$s</string>
-    <string name="printer_extended_description_template">%1$s - %2$s</string>
     <string name="printer_info_desc">Thông tin thêm về máy in này</string>
     <string name="printer_unavailable">Máy in không khả dụng</string>
     <string name="printing_in_progress">Đang in…</string>

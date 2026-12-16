@@ -25,7 +25,6 @@
     <string name="bottomsheet_drag_handle_content_description">Thanh kéo</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn %1$d/%2$d ký tự</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
     <string name="click_to_contact_financier">Để được trợ giúp đăng ký thiết bị của bạn, &lt;a href=%2$s&gt;hãy liên hệ với %1$s&lt;/a&gt;.</string>
     <string name="contact_provider_for_help">Để được trợ giúp, &lt;a href=%2$s&gt;hãy liên hệ với %1$s&lt;/a&gt;.</string>
@@ -77,7 +76,6 @@
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">ĐỒNG Ý</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Chuyển đến năm hiện tại %1$d</string>
     <string name="mtrl_picker_navigate_to_year_description">Chuyển đến năm %1$d</string>
@@ -128,7 +126,6 @@
     <string name="side_sheet_accessibility_pane_title">Bảng điều khiển bên</string>
     <string name="start">Bắt đầu</string>
     <string name="subsidy_program_header">"Bạn đang tham gia chương trình trợ giá của %1$s"</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="this_may_take_a_few_minutes">Quá trình này có thể mất vài phút</string>
     <string name="v7_preference_off">TẮT</string>
     <string name="v7_preference_on">BẬT</string>

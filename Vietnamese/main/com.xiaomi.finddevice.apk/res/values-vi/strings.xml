@@ -87,7 +87,6 @@
     <string name="change_share_device_dialog_title">Đã chuyển đổi thành công</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_for_updates">Kiểm tra bản cập nhật</string>
     <string name="check_for_updates_loading">Đang kiểm tra bản cập nhật…</string>
     <string name="chinese_day_1">Mùng 1</string>
@@ -202,7 +201,6 @@
     <string name="common_open_on_phone">Mở trên điện thoại</string>
     <string name="common_signin_button_text">Đăng nhập</string>
     <string name="common_signin_button_text_long">Đăng nhập bằng Google</string>
-    <string name="component_title">%1$s (%2$s)</string>
     <string name="content_preview_ratio">1:1</string>
     <string name="copy">Sao chép</string>
     <string name="date_format_ymd">dd/MM/yyyy</string>
@@ -315,7 +313,6 @@
     <string name="find_device_error_access_denied">Từ chối truy cập.</string>
     <string name="find_device_error_account_sys_timeout">"Không thể kết nối với Tài khoản Xiaomi."</string>
     <string name="find_device_error_account_unknown_error">Lỗi Tài khoản Xiaomi (%s).</string>
-    <string name="find_device_error_custom">%s</string>
     <string name="find_device_error_network">Lỗi mạng.</string>
     <string name="find_device_error_password_changed">Mật khẩu tài khoản đã được thay đổi gần đây.</string>
     <string name="find_device_error_server">Lỗi máy chủ (%s).</string>
@@ -589,7 +586,6 @@
     <string name="lost_mode_guide_context_title4">Hủy ghép nối Mi Pay</string>
     <string name="lost_mode_guide_title">Chế độ thất lạc</string>
     <string name="lost_mode_has_open_on">"Chế độ thất lạc đã bật từ" MM/dd/yyyy</string>
-    <string name="lost_mode_message_board_count">%1$d/%2$d</string>
     <string name="lost_mode_message_board_hint">"Nếu bạn tìm thấy thiết bị này, vui lòng liên hệ với tôi theo số điện thoại trên màn hình. Tôi đã làm mất và cần lấy lại. Xin cảm ơn rất nhiều!"</string>
     <string name="lost_mode_message_board_title">Thông báo</string>
     <string name="lost_mode_online_notification_hint">"Bật tính năng này khi không có vị trí gần nhất của thiết bị bị mất"</string>
@@ -615,7 +611,6 @@
     <string name="low_battery_locate_summary">Tự động báo cáo vị trí khi pin yếu</string>
     <string name="low_battery_locate_title">Báo cáo vị trí khi pin yếu</string>
     <string name="low_poewr">Pin yếu. Hãy thay pin sớm.</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="map_button_cancel">Hủy</string>
     <string name="map_button_confirm">Xác nhận</string>
     <string name="map_compass_east">Đ</string>
@@ -795,7 +790,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -803,10 +797,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -817,7 +809,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1092,7 +1083,6 @@
     <string name="please_input_thing_name">Nhập tên</string>
     <string name="please_replace_the_battery_in_time">Thay pin để tiếp tục sử dụng Tìm thiết bị</string>
     <string name="pm">Buổi chiều</string>
-    <string name="point">%1$s · %2$s</string>
     <string name="power_off_locate_summary">Báo cáo thông tin vị trí bằng cách nhấn nút Nguồn.\nThông tin vị trí có thể không được báo cáo khi kết nối mạng yếu.</string>
     <string name="power_off_locate_title">Báo cáo vị trí trước khi tắt nguồn</string>
     <string name="pre_privacy_policy">Chính sách quyền riêng tư</string>
@@ -1286,7 +1276,6 @@
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="some_one_device">Thiết bị của %1$s</string>
     <string name="some_thing_has_lost">%1$s không còn ở gần đây</string>
-    <string name="space_placeholder">%1$s”·“%2$s”</string>
     <string name="start_noise">Phát chuông báo thức</string>
     <string name="start_self_find">Bật Tìm thiết bị này</string>
     <string name="status_bar_notification_info_overflow">999+</string>
@@ -1303,7 +1292,6 @@
     <string name="stop_on_empty_captcha">Mã xác minh không được để trống</string>
     <string name="stop_on_empty_password">Mật khẩu không được để trống</string>
     <string name="stop_tag">Gỡ bỏ Xiaomi Tag</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

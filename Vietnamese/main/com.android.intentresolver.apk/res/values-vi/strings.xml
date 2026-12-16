@@ -49,7 +49,6 @@
     <string name="calendar_component_name" />
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -413,8 +412,6 @@
     <string name="more">Thêm</string>
     <string name="more_files">{count, plural, =1 {+ # tệp khác} other {+ # tệp khác} }</string>
     <string name="morning">Sáng</string>
-    <string name="multi_file_name">%1$s, %2$s</string>
-    <string name="name_with_ellipsize">%1$s…%2$s</string>
     <string name="navigation_menu">Menu điều hướng</string>
     <string name="night">Đêm</string>
     <string name="noApplications">Không có ứng dụng nào có thể thực hiện hành động này.</string>

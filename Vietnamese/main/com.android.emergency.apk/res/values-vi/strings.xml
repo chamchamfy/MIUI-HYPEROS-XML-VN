@@ -301,7 +301,6 @@
     <string name="cell_data_off_content_description">Dữ liệu di động tắt</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_length_format">%1$s trước</string>
     <string name="choose_profile">Chọn hồ sơ</string>
     <string name="clear">Xóa</string>
@@ -381,7 +380,6 @@
     <string name="disabled_by_admin_summary_text">Được quản trị viên kiểm soát</string>
     <string name="disabled_by_app_ops_text">Được kiểm soát bởi cài đặt hạn chế</string>
     <string name="disabled_in_phone_call_text">Không khả dụng khi đang gọi</string>
-    <string name="dob">(%1$s)</string>
     <string name="done">Xong</string>
     <string name="edit_info">Chỉnh sửa thông tin khẩn cấp</string>
     <string name="edit_user_info_message">Tên và ảnh bạn chọn sẽ hiển thị cho bất kỳ ai sử dụng thiết bị này.</string>
@@ -423,7 +421,6 @@
     <string name="failed_to_open_app_settings_toast">Mở cài đặt cho %1$s thất bại</string>
     <string name="fallback_emergency_number">112</string>
     <string name="feminine">Nữ</string>
-    <string name="font_scale_percentage">%1$d %%</string>
     <string name="force_allow_on_external">Buộc cho phép ứng dụng trên bộ nhớ ngoài</string>
     <string name="force_allow_on_external_summary">Cho phép bất kỳ ứng dụng nào được ghi vào bộ nhớ ngoài, bất kể giá trị trong manifest</string>
     <string name="force_msaa">Buộc 4x MSAA</string>
@@ -492,7 +489,6 @@
     <string name="local_backup_password_toast_confirmation_mismatch">Mật khẩu mới và xác nhận không khớp</string>
     <string name="local_backup_password_toast_success">Đã đặt mật khẩu sao lưu mới</string>
     <string name="local_backup_password_toast_validation_failure">Đặt mật khẩu sao lưu thất bại</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_loading_indicator_content_description">Đang tải</string>
     <string name="managed_user_title">Tất cả ứng dụng công việc</string>
     <string name="masculine">Nam</string>
@@ -560,7 +556,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -568,10 +563,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -582,7 +575,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -634,13 +626,11 @@
     <string name="osu_sign_up_failed">Không thể hoàn thành đăng ký. Nhấn để thử lại.</string>
     <string name="overlay_display_devices_title">Mô phỏng màn hình phụ</string>
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
-    <string name="phone_type_and_phone_number">%1$s • %2$s</string>
     <string name="physical_keyboard_title">Bàn phím vật lý</string>
     <string name="picture_color_mode">Chế độ màu ảnh</string>
     <string name="picture_color_mode_desc">Sử dụng sRGB</string>
     <string name="pointer_location">Vị trí con trỏ</string>
     <string name="pointer_location_summary">Lớp phủ màn hình hiển thị dữ liệu chạm hiện tại</string>
-    <string name="power_charging">%1$s - %2$s</string>
     <string name="power_charging_duration">%1$s - Còn %2$s đến khi đầy</string>
     <string name="power_charging_duration_v2">%1$s - Sạc đầy vào %2$s</string>
     <string name="power_charging_future_paused">%1$s - Đang sạc</string>
@@ -659,16 +649,13 @@
     <string name="power_remaining_charging_duration_only_v2">Sạc đầy vào %1$s</string>
     <string name="power_remaining_duration_only">Còn khoảng %1$s</string>
     <string name="power_remaining_duration_only_enhanced">Còn khoảng %1$s dựa trên cách dùng</string>
-    <string name="power_remaining_duration_only_short">%1$s</string>
     <string name="power_remaining_fast_charging_duration_only_v2">Sạc đầy vào %1$s</string>
     <string name="power_remaining_less_than_duration">Còn dưới %1$s (%2$s)</string>
     <string name="power_remaining_less_than_duration_only">Còn dưới %1$s</string>
     <string name="power_remaining_more_than_subtext">Còn hơn %1$s (%2$s)</string>
     <string name="power_remaining_only_more_than_subtext">Còn hơn %1$s</string>
-    <string name="power_remaining_settings_home_page">%1$s - %2$s</string>
     <string name="power_suggestion_battery_run_out">Pin có thể hết vào %1$s</string>
     <string name="preference_copied">\"%1$s\" đã sao chép vào bộ nhớ tạm.</string>
-    <string name="preference_summary_default_combination">%1$s / %2$s</string>
     <string name="private_dns_broken">Không thể truy cập máy chủ DNS riêng</string>
     <string name="private_dns_mode_off">Tắt</string>
     <string name="private_dns_mode_opportunistic">Tự động</string>
@@ -779,7 +766,6 @@
     <string name="sud_more_info">Thêm thông tin</string>
     <string name="sud_next_button_label">Tiếp theo</string>
     <string name="sud_skip_button_label">Bỏ qua</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_empty" />
     <string name="summary_placeholder"> </string>
     <string name="system_update_settings_list_item_title">Cập nhật hệ thống</string>
@@ -1056,7 +1042,6 @@
     <string name="zen_alarm_warning">"Bạn sẽ không nghe thấy báo thức tiếp theo %1$s"</string>
     <string name="zen_alarm_warning_indef">Bạn sẽ không nghe tiếng chuông tiếp theo %1$s trừ khi bạn tắt tính năng này trước đó</string>
     <string name="zen_interruption_level_priority">Chỉ ưu tiên</string>
-    <string name="zen_mode_and_condition">%1$s. %2$s</string>
     <string name="zen_mode_do_not_disturb_name">Không làm phiền</string>
     <string name="zen_mode_duration_always_prompt_title">Hỏi mỗi lần</string>
     <string name="zen_mode_duration_settings_title">Thời lượng</string>

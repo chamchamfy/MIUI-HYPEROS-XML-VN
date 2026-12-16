@@ -202,7 +202,6 @@
     <string name="button_unfold">Mở ra</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_sender">Gọi người gửi</string>
     <string name="can_not_send_by_rcs">"Không thể sử dụng Nhắn tin 5G"</string>
     <string name="can_not_view_group_chat_stranger">"Không thể xem chi tiết về người lạ."</string>
@@ -222,7 +221,6 @@
     <string name="change_duration_activity">Thay đổi thời lượng</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_link">Kiểm tra giao dịch</string>
     <string name="charge_tip_dialog_for_id">Cần gửi một tin nhắn SMS để kích hoạt Mi Message. Nhà mạng của bạn sẽ tính phí tin nhắn này.</string>
     <string name="charge_tip_dialog_for_in">Cần gửi một tin nhắn SMS để kích hoạt Smart Messaging. Nhà mạng của bạn sẽ tính phí tin nhắn này.</string>
@@ -593,10 +591,8 @@
     <string name="exo_download_failed">Không tải xuống được</string>
     <string name="exo_download_notification_channel_name">Tài nguyên đã tải xuống</string>
     <string name="exo_download_removing">Đang xóa các mục đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mb/s</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -646,7 +642,6 @@
     <string name="festival_networking_desc">Tính năng này cần phải kết nối Internet để làm việc bình thường.</string>
     <string name="festival_networking_title">Thông báo</string>
     <string name="festival_never_remind">Không hiển thị lại</string>
-    <string name="festival_sms_category_count_format">(%s)</string>
     <string name="festival_sms_loading">Đang tải…</string>
     <string name="fetion_prefix">[Fetion]</string>
     <string name="file_create_time">Đã tạo:</string>
@@ -656,7 +651,6 @@
     <string name="file_size">Kích thước:</string>
     <string name="file_title">Tên:</string>
     <string name="file_width_height">Kích thước:</string>
-    <string name="flatshow_page_no">%1$d</string>
     <string name="flight">Chuyến bay</string>
     <string name="fmt_chinese_date">e Tháng N</string>
     <string name="fmt_date">D</string>
@@ -1066,7 +1060,6 @@
     <string name="mtrl_timepicker_confirm">Đồng ý</string>
     <string name="multimedia_message">Tin nhắn đa phương tiện</string>
     <string name="multimedia_notification">Thông báo tin nhắn đa phương tiện</string>
-    <string name="mx2_type_description">[%s]</string>
     <string name="mx_activate_allow_notice">Một tin nhắn SMS có thể được yêu cầu để kích hoạt dịch vụ gọi thoại và tin nhắn miễn phí. Nhà cung cấp sẽ tính phí tin nhắn này. Bên cạnh đó, dịch vụ này cần truy cập dữ liệu di động để làm việc bình thường.</string>
     <string name="mx_activate_dlg_title">Kích hoạt Tin nhắn Mi</string>
     <string name="mx_activate_dlg_title_ex">Kích hoạt Tin nhắn Mi &amp; Hội thoại</string>
@@ -1198,7 +1191,6 @@
     <string name="notification_failed_multiple">"Không thể gửi %s tin nhắn"</string>
     <string name="notification_failed_multiple_title">Tin nhắn chưa gửi</string>
     <string name="notification_group_name">Nhắn tin</string>
-    <string name="notification_multiple">[%s]</string>
     <string name="notification_multiple_title">Tin nhắn mới</string>
     <string name="notification_seen">Đánh dấu là đã đọc</string>
     <string name="number_add_hint">Nhập số điện thoại</string>
@@ -1490,7 +1482,6 @@
     <string name="rcs_chatbot_net_error">"Không thể kết nối mạng. Kiểm tra cài đặt mạng của bạn và thử lại."</string>
     <string name="rcs_chatbot_no_waring">Tắt tiếng thông báo tin nhắn</string>
     <string name="rcs_chatbot_normal_message">Bạn đã nhận được một tin nhắn. Nhấn để xem chi tiết.</string>
-    <string name="rcs_chatbot_notification">%s</string>
     <string name="rcs_chatbot_permission_agree">Cho phép</string>
     <string name="rcs_chatbot_permission_disagree">"Không cho phép"</string>
     <string name="rcs_chatbot_permission_settings">Cài đặt bổ sung</string>
@@ -1540,7 +1531,6 @@
     <string name="rcs_chatdetail_send_messge">Gửi tin nhắn</string>
     <string name="rcs_chatdetail_special_chabot_tip">Không thể thêm chatbot này vào danh sách chặn</string>
     <string name="rcs_chatlist_scan_error">Không thể đọc mã QR này</string>
-    <string name="rcs_conversation_rcs_tip">%s</string>
     <string name="rcs_create_new_group">Tạo nhóm chat</string>
     <string name="rcs_download">Tải xuống</string>
     <string name="rcs_dspt">Gửi và nhận tin nhắn bằng WLAN hoặc mạng di động</string>
@@ -1665,7 +1655,6 @@
     <string name="received_at_time">Đã nhận lúc: %1s</string>
     <string name="received_label">"Đã nhận: "</string>
     <string name="recent_label">Liên hệ gần đây</string>
-    <string name="recipient_editor_count_format">%d</string>
     <string name="recipient_label">"Người nhận: "</string>
     <string name="recipients_contain_sub_sim_number">Có vẻ có số SIM phụ trong số người nhận. Gửi tin nhắn này bằng SIM phụ.</string>
     <string name="recipients_over_size">Quá nhiều người nhận.</string>
@@ -1857,7 +1846,6 @@
     <string name="send_success">Đã gửi thành công</string>
     <string name="send_to">Người nhận:</string>
     <string name="send_to_count">Đã gửi %1$s tin nhắn</string>
-    <string name="send_to_index_contact">%1$s/%2$s</string>
     <string name="sent_at_time">Đã gửi lúc: %1s</string>
     <string name="sent_label">"Đã gửi: "</string>
     <string name="service_abandon_alert">Chú ý</string>
@@ -1980,7 +1968,6 @@
     <string name="soundrecorder_not_found">Cài Recorder trước</string>
     <string name="sp_category_all">Tất cả tin nhắn dịch vụ</string>
     <string name="sp_category_bank">Tin nhắn thông báo ngân hàng</string>
-    <string name="sp_category_title_prefix">%s</string>
     <string name="sp_conversation_title">Thông báo</string>
     <string name="sp_mark_as_read">Đánh dấu tất cả các tin nhắn là đã đọc?</string>
     <string name="sp_mark_as_read_menu_title">Đánh dấu là đã đọc</string>
@@ -2022,7 +2009,6 @@
     <string name="subject_label">"Tiêu đề: "</string>
     <string name="subscribe">"Đăng ký"</string>
     <string name="success_login">Đăng nhập thành công</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_pref_cm_smart_sms">Mẫu thẻ, số dịch vụ SMS, và nhiều hơn nữa.</string>
     <string name="sunday">"Chủ Nhật"</string>
     <string name="sunday_short">"CN"</string>

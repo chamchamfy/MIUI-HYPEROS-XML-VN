@@ -130,7 +130,6 @@
     <string name="download_confirm_dialog_content_mb">Mô hình này có dung lượng %d MB. Bạn có muốn tải xuống và cài đặt ngay không?</string>
     <string name="download_confirm_dialog_title">Cài đặt mô hình lớn trên thiết bị trước</string>
     <string name="download_paused">Tiếp tục</string>
-    <string name="download_progress">%s</string>
     <string name="download_progress_dialog_title">Đang tải mô hình trên thiết bị</string>
     <string name="download_progress_notifaction_pause_title">Đã tạm dừng tải xuống</string>
     <string name="early_morning">Buổi sáng</string>

@@ -493,10 +493,8 @@
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại là: %1$s</string>
     <string name="mtrl_picker_cancel">Hủy bỏ</string>
     <string name="mtrl_picker_confirm">Xác nhận</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Vui lòng chọn một ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
     <string name="mtrl_picker_invalid_format_use">Sử dụng: %1$s</string>
@@ -507,7 +505,6 @@
     <string name="mtrl_picker_out_of_range">Không nằm trong phạm vi cho phép: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
     <string name="mtrl_picker_range_header_title">Vui lòng chọn một phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu - ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -947,7 +944,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="softap_connect_fail_message">"Không thể kết nối"</string>
     <string name="softap_dialog_cancel">Hủy</string>
@@ -986,7 +982,6 @@
     <string name="sub_screen_lock_message">"Mở khóa điện thoại của bạn\nđể tiếp tục"</string>
     <string name="subscreen_exception_hint">"Thiết bị chưa được cập nhật lên phiên bản mới nhất. Lỗi hiển thị có thể xảy ra."</string>
     <string name="subscreen_multi_window_tips">"Không hỗ trợ hiển thị theo chiều dọc. Vui lòng chuyển về hiển thị theo chiều ngang."</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

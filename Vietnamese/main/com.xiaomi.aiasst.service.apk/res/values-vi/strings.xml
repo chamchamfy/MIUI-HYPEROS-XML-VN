@@ -273,7 +273,6 @@
     <string name="card_content_descriptor">Thẻ</string>
     <string name="change_tts_no_net">Vui lòng kết nối Internet và sau đó chuyển âm báo!</string>
     <string name="character_counter_content_description">Đã vượt quá giới hạn ký tự %1$d của %2$d</string>
-    <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="check_hello_text_failed">Lời chào của bạn có chứa các điều khoản bất hợp pháp. Thay đổi lời chào của bạn.</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -960,7 +959,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="stranger_callin_detail">Cho phép AI phản hồi cuộc gọi từ người lạ</string>
     <string name="stranger_calls">Cuộc gọi từ người lạ</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday_shortest">Cn</string>
     <string name="sunday_short">Cn</string>
     <string name="sunday">Chủ nhật</string>
@@ -1064,7 +1062,6 @@
     <string name="type_xiaoai_manual_pick">Nhận hàng thủ công</string>
     <string name="typed_reply_common_phrases">Cụm từ chuyển văn bản thành giọng nói</string>
     <string name="un_read_no_content">[%d] Tin nhắn chưa nghe</string>
-    <string name="un_read_title">[%1$d] %2$s</string>
     <string name="un_select">Tắt</string>
     <string name="uncreate">Đừng tạo</string>
     <string name="unknown_number">Số không xác định</string>

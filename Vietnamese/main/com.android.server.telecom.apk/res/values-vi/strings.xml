@@ -896,7 +896,6 @@
     <string name="power_suggestion_battery_run_out">Pin có thể hết vì %1$s</string>
     <string name="power_suggestion_extend_battery">Tăng thời lượng pin %1$s</string>
     <string name="preference_copied">\"%1$s\" đã sao chép vào clipboard.</string>
-    <string name="preference_summary_default_combination">%1$s / %2$s</string>
     <string name="private_dns_broken">Không thể truy cập máy chủ DNS Riêng tư</string>
     <string name="private_dns_mode_off">Tắt</string>
     <string name="private_dns_mode_opportunistic">Tự động</string>

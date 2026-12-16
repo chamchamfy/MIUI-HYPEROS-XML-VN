@@ -68,7 +68,6 @@
 	<string name="incall_error_missing_voicemail_number">Số thư thoại không xác định.</string>
 	<string name="low_memory">Dung lượng lưu trữ điện thoại đã đầy. Vui lòng xóa một số tập tin để tạo không gian.</string>
 	<string name="menu_4g_conference_call">Cuộc gọi hội nghị 4G</string>
-	<string name="more_string">+%1$d</string>
 	<string name="number_of_recipients">5</string>
 	<string name="participants_left">Thêm tối đa %1$s người tham gia</string>
 	<string name="pick_too_many_recipients">Quá nhiều người nhận</string>

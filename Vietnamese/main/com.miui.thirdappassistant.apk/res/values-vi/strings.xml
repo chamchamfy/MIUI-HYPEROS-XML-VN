@@ -134,8 +134,6 @@
     <string name="dialog_content_message_anr_test_a">%1$s không phản hồi do lỗi hệ thống. Khởi động lại và liên hệ với bộ phận hỗ trợ khách hàng trong %1$s.</string>
     <string name="dialog_content_message_anr_test_b">%1$s không phản hồi. Khởi động lại ứng dụng để tiếp tục sử dụng.</string>
     <string name="dialog_content_message_auto_update_path">Bạn có thể bật tính năng tự động cập nhật trong cài đặt GetApps.</string>
-    <string name="dialog_content_message_emergency_solution">%s,</string>
-    <string name="dialog_content_message_emergency_solution_detail">%s.</string>
     <string name="dialog_content_message_exception_result_guide">Xem lịch sử</string>
     <string name="dialog_content_message_func_path">Đường dẫn: Cài đặt &gt; Ứng dụng &gt; Quản lý ứng dụng &gt; Cài đặt &gt; %s</string>
     <string name="dialog_content_message_gc">"%s gặp sự cố về bộ nhớ và có thể bị giật lag hoặc thoát đột ngột nếu bạn tiếp tục sử dụng. Khởi động lại ứng dụng để thử khắc phục sự cố. "</string>
@@ -443,7 +441,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">Chủ Nhật</string>
     <string name="sunday_shortest">Mặt Trời</string>

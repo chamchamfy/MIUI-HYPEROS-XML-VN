@@ -383,7 +383,6 @@
     <string name="bokeh_talkback_item_region_auto">Vùng được chọn tự động</string>
     <string name="bokeh_talkback_item_region_circle">Vùng được chọn hình tròn</string>
     <string name="bokeh_talkback_item_region_line">Vùng được chọn giữa các đường song song</string>
-    <string name="bokeh_talkback_seekbar_progress">%1$s %2$d</string>
     <string name="bokeh_tips_alg_error">"Không hỗ trợ bokeh"</string>
     <string name="bokeh_tips_alg_error_v2">"Không hỗ trợ bokeh. Hãy thử ảnh khác."</string>
     <string name="bokeh_user_guide_description">Sử dụng hiệu ứng làm mờ nền bằng AI để làm nổi bật chủ thể</string>
@@ -415,7 +414,6 @@
     <string name="cd_zidingyianniu">Nút tùy chỉnh kích thước hình ảnh</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trong số %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="checked">Đã chọn</string>
     <string name="checked_something">Đã chọn %s</string>
     <string name="chinese_day_1">Mùng 1</string>
@@ -705,8 +703,6 @@
     <string name="description_tab_save_editor_operate">Lịch sử chỉnh sửa</string>
     <string name="description_title">Tổng quan tính năng</string>
     <string name="dest_title">Tiêu đề đích</string>
-    <string name="detail_hms">%1$d:%2$02d:%3$02d</string>
-    <string name="detail_ms">%1$02d:%2$02d</string>
     <string name="device_offline">Thiết bị kia đang ngoại tuyến. Bắt đầu lại.</string>
     <string name="device_status_failed">Không thể gửi</string>
     <string name="device_status_sending">Đang gửi…</string>
@@ -1130,15 +1126,11 @@
     <string name="friday_shortest">T6</string>
     <string name="functions_are_being_developed">Tính năng này sẽ sớm khả dụng. Hãy theo dõi!</string>
     <string name="gallery_frame_cutout_tag">GalleryFrameCutoutTag</string>
-    <string name="gallery_frame_default_brand_format">%s </string>
-    <string name="gallery_frame_default_loc_format" formatted="false">%s%s  %s%s</string>
-    <string name="gallery_frame_default_model_format">%s</string>
     <string name="gallery_frame_default_param_format" formatted="false">%s  f/%s  %s  ISO%s</string>
     <string name="gallery_frame_default_time_format">yyyy.MM.dd  HH:mm:ss</string>
     <string name="grant_permission_go_and_set">Đặt</string>
     <string name="grant_permission_go_and_set_2">Cài đặt</string>
     <string name="grant_permission_go_and_set_3">Cài đặt</string>
-    <string name="grant_permission_item">\"%s\"</string>
     <string name="grant_permission_no_permission_x">Cần quyền: %s</string>
     <string name="grant_permission_remind_title">Cần quyền</string>
     <string name="grant_permission_shortcut">Hãy cho phép ứng dụng này tạo lối tắt trên màn hình chính trước.</string>
@@ -1243,7 +1235,6 @@
     <string name="loading">Đợi một chút…</string>
     <string name="loading_text_format" formatted="false">Đang xóa thông tin cá nhân khỏi ảnh (%d/%d)…</string>
     <string name="loading_video_compress_lib">Đang tải plugin nén video…</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="magic_add_full">Bạn có thể thêm tối đa %1$d người</string>
     <string name="magic_background">Nền</string>
     <string name="magic_bitmap_damaged">Tệp hình ảnh bị lỗi</string>
@@ -1573,7 +1564,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -1581,10 +1571,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -1595,7 +1583,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1615,7 +1602,6 @@
     <string name="mtrl_switch_thumb_path_name">Hình tròn</string>
     <string name="mtrl_timepicker_cancel">Hủy</string>
     <string name="mtrl_timepicker_confirm">OK</string>
-    <string name="multi_file_name">%1$s, %2$s</string>
     <string name="name_split">, </string>
     <string name="nav_app_bar_navigate_up_description">Điều hướng lên</string>
     <string name="nav_app_bar_open_drawer_description">Mở ngăn điều hướng</string>
@@ -1744,12 +1730,8 @@
     <string name="photo_editor_crop_outpaint_process_tips">Đang tạo ảnh…</string>
     <string name="photo_editor_crop_outpaint_ratio_name">Tỷ lệ</string>
     <string name="photo_editor_crop_reset">Đặt lại</string>
-    <string name="photo_editor_crop_rotation_decimal_format">%s°</string>
-    <string name="photo_editor_crop_rotation_format">%d°</string>
-    <string name="photo_editor_crop_size_former_latter" formatted="false">%d:%d</string>
     <string name="photo_editor_crop_size_free">Tùy chỉnh</string>
     <string name="photo_editor_crop_size_landscape_fullscreen">Toàn màn hình ↔</string>
-    <string name="photo_editor_crop_size_movie" formatted="false">%1.2f:%d</string>
     <string name="photo_editor_crop_size_origin">Bản gốc</string>
     <string name="photo_editor_crop_size_portrait_fullscreen">Toàn màn hình ↕</string>
     <string name="photo_editor_dialog_checkbox_text">"Không hiển thị lại"</string>
@@ -2003,11 +1985,6 @@
     <string name="photo_editor_save_option_dialog_description_setting_path">Bạn có thể thay đổi cài đặt của mình trong Thêm &gt; Cài đặt tính năng &gt; Tùy chọn lưu.</string>
     <string name="photo_editor_save_option_dialog_message">Sau khi bạn chọn "Thay thế", bạn vẫn có thể khôi phục ảnh gốc. Sau khi bạn chọn "Ghi nhớ lựa chọn này", bạn vẫn có thể thay đổi phương pháp lưu mặc định bất kỳ lúc nào trong Thêm &gt; Cài đặt tính năng.</string>
     <string name="photo_editor_save_option_dialog_title">Chọn cách lưu</string>
-    <string name="photo_editor_save_quality_100_percent">100%</string>
-    <string name="photo_editor_save_quality_20_percent">20%</string>
-    <string name="photo_editor_save_quality_40_percent">40%</string>
-    <string name="photo_editor_save_quality_60_percent">60%</string>
-    <string name="photo_editor_save_quality_80_percent">80%</string>
     <string name="photo_editor_saving">Đang lưu…</string>
     <string name="photo_editor_setting_algorithm_info_audio_large_model_1_algorithm_name">Thuật toán mô hình lớn tạo âm thanh Xiaomi-1</string>
     <string name="photo_editor_setting_algorithm_info_audio_large_model_1_record_number">Số đăng ký: 网信算备110108916280901250103号</string>
@@ -2253,8 +2230,6 @@
     <string name="pref_wm_address_title">Vị trí</string>
     <string name="pref_wm_border_location_title">Vị trí viền</string>
     <string name="pref_wm_content_scaled_title">Kích thước nội dung</string>
-    <string name="pref_wm_content_transparency_slider_end_label">%d</string>
-    <string name="pref_wm_content_transparency_slider_start_label">%d</string>
     <string name="pref_wm_content_transparency_title">Độ trong suốt</string>
     <string name="pref_wm_custom_icon_delete_desc">Xóa hình mờ tùy chỉnh %d</string>
     <string name="pref_wm_custom_icon_item_desc">Ảnh hình mờ tùy chỉnh %d</string>
@@ -2324,7 +2299,6 @@
     <string name="privacy_permission_request_negative">Hạn chế</string>
     <string name="privacy_permission_request_positive">Cho phép</string>
     <string name="privacy_permission_request_title">Cần quyền</string>
-    <string name="progress" formatted="false">%s%</string>
     <string name="project_id">Kiểm thử trình chỉnh sửa thư viện</string>
     <string name="projection_screen_project_in_screening">"Bạn đang sử dụng thiết bị để truyền phát màn hình"</string>
     <string name="realme_phone">Điện thoại Realme</string>
@@ -2513,7 +2487,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="sky_dynamic">Động</string>
     <string name="sky_night">Buổi tối</string>
@@ -2608,7 +2581,6 @@
     <string name="sub_discard_confirm_message">Lưu thay đổi?</string>
     <string name="sub_discard_negative_btn">Hủy</string>
     <string name="sub_discard_positive_btn">Lưu</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -3268,7 +3240,6 @@
     <string name="vlog_crop_4_3">4:3</string>
     <string name="vlog_crop_9_16">9:16</string>
     <string name="vlog_crop_free">Tùy chỉnh</string>
-    <string name="vlog_crop_rotation_format">%d°</string>
     <string name="vlog_crop_title">Cắt</string>
     <string name="vlog_download_btn">Tải xuống</string>
     <string name="vlog_download_cloud_file_retry">"Không thể tải các mục từ đám mây. Hãy thử lại."</string>
@@ -3605,7 +3576,6 @@
     <string name="vlog_template_yundong">Thể thao</string>
     <string name="vlog_template_zhiyu">Thuốc</string>
     <string name="vlog_text_editor">Chỉnh sửa văn bản</string>
-    <string name="vlog_title_degree_x">%d°</string>
     <string name="vlog_track_add_audio">Chạm để thêm nhạc</string>
     <string name="vlog_track_add_caption">Chạm để thêm văn bản</string>
     <string name="vlog_track_description">Chỉnh sửa văn bản, hình ảnh và âm thanh tại một nơi</string>

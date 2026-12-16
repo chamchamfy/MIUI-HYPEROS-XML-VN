@@ -462,7 +462,6 @@
     <string name="ai_input_model_change">Chuyển đổi chế độ nhập bằng bàn phím giọng nói</string>
     <string name="ai_local_search">Xu hướng địa phương bằng AI</string>
     <string name="ai_local_search_info">Với Xu hướng địa phương bằng AI, bạn có thể tìm thấy những món ăn ngon và địa điểm thú vị trong khu vực của mình. Khám phá những điểm tham quan mới ngay gần nhà!</string>
-    <string name="ai_local_search_trend">%1$s%2$s</string>
     <string name="ai_msg_edit">Chỉnh sửa</string>
     <string name="ai_network_error">Lỗi mạng</string>
     <string name="ai_push_more">Xem thêm tin tức liên quan</string>
@@ -904,7 +903,6 @@
     <string name="bookshelf__cloud_books_view__deleting">Đang xóa...</string>
     <string name="bookshelf__cloud_books_view__uploading_schedule">Đang tải lên %s</string>
     <string name="bookshelf__discount__label">Mới nhất %d chương</string>
-    <string name="bookshelf__discount__time_label">%02d:%02d</string>
     <string name="bookshelf__duplicate_category_name">Đã tồn tại nhóm có cùng tên trên kệ sách</string>
     <string name="bookshelf__empty_view__go_to_store">Đến Thành phố sách</string>
     <string name="bookshelf__empty_view__shelf_wait_fill">Kệ sách trống đang chờ bạn lấp đầy</string>
@@ -944,7 +942,7 @@
     <string name="bookshelf__general_shared__update">Cập nhật</string>
     <string name="bookshelf__general_shared__upload_need_account">Tải lên sách yêu cầu tài khoản Xiaomi, vui lòng đăng nhập và thử lại</string>
     <string name="bookshelf__list_item__added_time">Thêm %s vào kệ sách</string>
-    <string name="bookshelf__list_item__discount">Mua với giá %d%</string>
+    <string name="bookshelf__list_item__discount">Mua với giá %d%%</string>
     <string name="bookshelf__list_item__new_chapter">Cập nhật đến: %s</string>
     <string name="bookshelf__list_item__purchased">Đã mua</string>
     <string name="bookshelf__list_item_menu_view__change_group">Di chuyển vào nhóm</string>
@@ -1140,7 +1138,6 @@
     <string name="channels_finish">Hoàn tất</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trong số %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_search_engine">Vui lòng nhập địa chỉ công cụ tìm kiếm hợp lệ!</string>
     <string name="check_security_tip_cta_user_agreement">Điều khoản sử dụng Hệ điều hành Xiaomi</string>
     <string name="check_security_tip_privacy_policy">Chính sách bảo mật</string>
@@ -2012,10 +2009,8 @@
     <string name="exo_download_paused_for_network">Tải xuống đang chờ mạng</string>
     <string name="exo_download_paused_for_wifi">Tải xuống đang chờ WiFi</string>
     <string name="exo_download_removing">Đang xóa các tệp đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Đơn kênh</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -2153,7 +2148,6 @@
     <string name="extract_with_no_app">Không tìm thấy ứng dụng để mở tệp này</string>
     <string name="extracted_files">Các tệp đã giải nén</string>
     <string name="facebook_application_id" />
-    <string name="fast_app_card_bottom_text">%s  %s</string>
     <string name="fast_search_title">Tìm kiếm nhanh</string>
     <string name="favorite">Yêu thích</string>
     <string name="feed_live_sdk_init_failed_toast">Tải thất bại, vui lòng thử lại sau</string>
@@ -2173,7 +2167,6 @@
     <string name="fiction_feed__shelf_mall_title">Kệ sách của tôi</string>
     <string name="fifteen_days_ago">15 ngày trước</string>
     <string name="file">Tệp</string>
-    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="file_dir">Thay đổi thư mục</string>
     <string name="file_miss_message">Có cần xóa lịch sử không?</string>
     <string name="file_miss_title">Tệp đã bị xóa hoặc di chuyển</string>
@@ -2334,7 +2327,6 @@
     <string name="gallery_atlas_save">Lưu</string>
     <string name="gallery_atlas_set_wallpaper">Đặt làm hình nền</string>
     <string name="gallery_atlas_share">Chia sẻ</string>
-    <string name="gallery_atlas_title">%d / %d</string>
     <string name="gallery_copy_link_toast">Đã sao chép URL thành công</string>
     <string name="gallery_dialog_confirm">Đã hiểu</string>
     <string name="gallery_dialog_content">Nhấn giữ một hình ảnh hoặc sử dụng menu để chuyển sang chế độ Thư viện.</string>
@@ -2423,8 +2415,6 @@
     <string name="general__shared__author_related">Các tác phẩm khác của tác giả</string>
     <string name="general__shared__back">Quay lại</string>
     <string name="general__shared__before_s">%s trước</string>
-    <string name="general__shared__book_name">《%s》</string>
-    <string name="general__shared__book_title_marks">《%s》</string>
     <string name="general__shared__bookshelf">Giá sách</string>
     <string name="general__shared__boy_fiction">Tiểu thuyết mạng nam</string>
     <string name="general__shared__buy">Mua</string>
@@ -2488,7 +2478,6 @@
     <string name="general__shared__happy">Khám phá</string>
     <string name="general__shared__hard_working">Đang xử lý, vui lòng đợi…</string>
     <string name="general__shared__has_ad">Có quảng cáo?</string>
-    <string name="general__shared__hour_formatter">%1$02d:%2$02d:%3$02d</string>
     <string name="general__shared__https_error">Không thể thiết lập kết nối mạng. Tắt mã hóa HTTPS có thể cải thiện tình trạng này, nhưng sẽ làm giảm mức độ bảo mật của việc truyền dữ liệu. Bạn có muốn tắt mã hóa HTTPS không?</string>
     <string name="general__shared__https_error_cancel">Không tắt</string>
     <string name="general__shared__https_error_ok">Tắt</string>
@@ -2517,7 +2506,6 @@
     <string name="general__shared__male">Nam</string>
     <string name="general__shared__menu">Menu</string>
     <string name="general__shared__mi_pay_error">Thanh toán thất bại, mã lỗi MB%d</string>
-    <string name="general__shared__minute_formatter">%1$02d:%2$02d</string>
     <string name="general__shared__mipay">Thanh toán bằng Mibi</string>
     <string name="general__shared__month_day">Ngày d tháng M</string>
     <string name="general__shared__month_day_hour_min">Ngày d tháng M H:mm</string>
@@ -3289,7 +3277,7 @@
     <string name="live_in_loading_failed">Tải thất bại, vui lòng thử lại sau~</string>
     <string name="live_loading_text">Đang tải nội dung trực tiếp</string>
     <string name="live_qpon_action_text">Mua ngay</string>
-    <string name="live_qpon_discount_coupon">%1$s% phiếu giảm giá</string>
+    <string name="live_qpon_discount_coupon">%1$s%% phiếu giảm giá</string>
     <string name="live_qpon_value_coupon">%1$s đồng phiếu giảm giá</string>
     <string name="live_stream_safety_tip">Lưu ý an toàn: Chúng tôi sẽ thực hiện kiểm tra trực tuyến 24 giờ cho nội dung trực tiếp. Bất kỳ thông tin vi phạm pháp luật, vi phạm quy định, khiêu dâm, bạo lực hoặc nội dung xấu sẽ bị khóa phòng trực tiếp tùy theo mức độ nghiêm trọng.</string>
     <string name="live_stream_welcome">Chào mừng đến phòng trực tiếp</string>
@@ -3376,7 +3364,6 @@
     <string name="low_memory_error">Không thể hoàn thành thao tác trước đó do thiếu bộ nhớ</string>
     <string name="low_memory_toast">Không thể sử dụng Trình duyệt do không đủ bộ nhớ</string>
     <string name="low_risk_webpage_tips">Trang web hiện tại có thể có rủi ro</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_ref_typeface_plain_regular">phông chữ không chân</string>
     <string name="m3_sys_motion_easing_standard_accelerate">Đường cong cubic-bezier(0.3, 0, 1, 1)</string>
     <string name="m3_sys_motion_easing_standard_decelerate">Đường cong cubic-bezier(0, 0, 0, 1)</string>
@@ -3609,7 +3596,6 @@
     <string name="micloud_sync_complete">Đã đồng bộ với Xiaomi Cloud</string>
     <string name="micloud_sync_disabled">Bật đồng bộ với Xiaomi Cloud</string>
     <string name="micloud_sync_running">Đang đồng bộ…</string>
-    <string name="mid_ad_title">%s…</string>
     <string name="midnight">Đêm</string>
     <string name="mine_file">Tệp của tôi</string>
     <string name="mine_novel_guide_highlight_text">Sách của tôi</string>
@@ -3884,7 +3870,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -3892,10 +3877,8 @@
     <string name="mtrl_picker_announce_current_selection_none">không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -3906,7 +3889,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -4346,7 +4328,6 @@
     <string name="navigate_feedback_dislike_tips">Điều này sẽ giảm các đề xuất video như vậy.</string>
     <string name="navigate_feedback_input_report_label">Các lý do khác</string>
     <string name="navigate_feedback_report">Báo cáo</string>
-    <string name="navigate_feedback_report_input_length">%1$d/100</string>
     <string name="navigate_feedback_report_input_tips">Để lại câu hỏi của bạn, chúng tôi sẽ xử lý ngay khi có thể</string>
     <string name="navigate_feedback_report_success">Báo cáo thành công</string>
     <string name="navigate_feedback_report_title">Lý do báo cáo</string>
@@ -4494,7 +4475,6 @@
     <string name="notification_channel_name">Tiểu thuyết trình duyệt</string>
     <string name="notification_channel_name_local_push">Thông báo trình duyệt</string>
     <string name="notification_downloading">Đang tải...</string>
-    <string name="notification_downloading_status">%s %s</string>
     <string name="notification_incognito_tab">Tab ẩn danh</string>
     <string name="novel_description">Sách</string>
     <string name="novel_description_search">Sách</string>
@@ -5348,7 +5328,6 @@
     <string name="privacy_agreement">Thỏa thuận Người dùng</string>
     <string name="privacy_date_format_day">d MMMM, EEEE</string>
     <string name="privacy_date_format_full">dd/MM/yyyy EEEE</string>
-    <string name="privacy_date_title_other_year">%1$s – %2$s</string>
     <string name="privacy_date_title_today">Hôm nay – %1$s</string>
     <string name="privacy_date_title_unknown">Ngày không xác định</string>
     <string name="privacy_download_now">Tải xuống riêng tư</string>
@@ -5644,7 +5623,6 @@
     <string name="reading__idea_detail_view__comment_count">%d phản hồi</string>
     <string name="reading__idea_detail_view__empty">Chưa có phản hồi</string>
     <string name="reading__idea_detail_view__title">Chi tiết ý tưởng</string>
-    <string name="reading__idea_input_view__count_limit">%1$d/%2$d</string>
     <string name="reading__idea_input_view__empty">Bạn chưa nhập nội dung nào</string>
     <string name="reading__idea_input_view__private">Chỉ mình tôi thấy</string>
     <string name="reading__idea_input_view__public">Người khác có thể thấy</string>
@@ -5920,7 +5898,6 @@
     <string name="reading__shared__note_title_author">(Tác giả: %1$s)</string>
     <string name="reading__shared__page_loading">Đang tải, vui lòng đợi…</string>
     <string name="reading__shared__page_loading_b">Đang tải…</string>
-    <string name="reading__shared__page_num_with_total_pages">%1$d / %2$d</string>
     <string name="reading__shared__pages_left">Chương này còn lại %1$d trang</string>
     <string name="reading__shared__phone_permission">Để mở sách bình thường, vui lòng cấp quyền thông tin cho điện thoại</string>
     <string name="reading__shared__pull_all_on_wifi">Tự động tải xuống các chương có thể đọc khi kết nối WLAN</string>
@@ -6473,8 +6450,6 @@
     <string name="short_story_stream_load_no_work">Không có kết nối mạng</string>
     <string name="short_story_stream_loading">Đang tải...</string>
     <string name="short_video_ad_app_default_app_name">Đề xuất nền tảng</string>
-    <string name="short_video_ad_app_developer">%1$s</string>
-    <string name="short_video_ad_app_developer_with_divider">| %1$s</string>
     <string name="short_video_ad_app_introduction">Giới thiệu</string>
     <string name="short_video_ad_app_introduction_with_divider">| Giới thiệu</string>
     <string name="short_video_ad_app_permission">Quyền</string>
@@ -6886,9 +6861,7 @@
     <string name="store__fiction_recommend_view__ranking_title2">Bảng xếp hạng nữ</string>
     <string name="store__fiction_recommend_view__ranking_title3">Bảng toàn bộ</string>
     <string name="store__fiction_recommend_view__ranking_title4">Bảng tăng nhanh</string>
-    <string name="store__fiction_recommend_view__relative_category">[ %s ]</string>
     <string name="store__fiction_recommends_list_view__title">Sách toàn bộ được chọn</string>
-    <string name="store__home_read_history__lastread">《%s》</string>
     <string name="store__home_title_view__sales">Khu vực khuyến mãi</string>
     <string name="store__home_view__boy">Nam</string>
     <string name="store__home_view__category">Phân loại</string>
@@ -6919,7 +6892,6 @@
     <string name="store__mi_live__need_update">Tham gia trắc nghiệm cần cập nhật plugin, nhấn để cập nhật</string>
     <string name="store__mi_live__update_failed">Cập nhật thất bại, vui lòng thử lại sau</string>
     <string name="store__mi_live__updating">Đang cập nhật</string>
-    <string name="store__payment_choose_view__book_name_middle">«%s»</string>
     <string name="store__payment_choose_view__book_name_multi_book_postfix">Chờ %d cuốn sách phẩm</string>
     <string name="store__payment_choose_view__book_name_prefix">Tên sản phẩm:</string>
     <string name="store__payment_choose_view__book_name_serial_chapter_postfix">Một số chương</string>
@@ -7184,7 +7156,6 @@
     <string name="suggestion_topic_subtitle_hyphen">Tiêu điểm</string>
     <string name="suggestion_topic_subtitle_navtitle_hyphen">·</string>
     <string name="suggestion_translation_more">Xem thêm</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_command_mode">Bật để vào Chế độ dòng lệnh</string>
     <string name="summary_from_net">Đang tóm tắt trang web</string>
     <string name="summary_use_sandbox_domain">Bật để sử dụng miền Sandbox</string>
@@ -7777,9 +7748,6 @@
     <string name="vod_player_menu_video_adapter_normal">Bình thường</string>
     <string name="vod_player_menu_video_adapter_stretch">Kéo dài</string>
     <string name="vod_player_menu_video_size">Kích thước hình ảnh:</string>
-    <string name="vod_player_menu_video_size_100">\100%</string>
-    <string name="vod_player_menu_video_size_50">\50%</string>
-    <string name="vod_player_menu_video_size_75">\75%</string>
     <string name="vod_player_no_subtitle">Hiện chưa có phụ đề, chúng tôi sẽ cập nhật liên tục</string>
     <string name="vod_player_subtitle">Cài đặt phụ đề</string>
     <string name="vod_player_subtitle_adjust">Điều chỉnh phụ đề</string>
@@ -8172,7 +8140,6 @@
     <string name="xl_sdk_browser_private_space_task_title">Tệp riêng tư</string>
     <string name="xl_video_cache_title">Bộ nhớ đệm video</string>
     <string name="xpan_empty_local_file">Chưa có %s</string>
-    <string name="xpan_file_desc">%s %s</string>
     <string name="xpan_folder_desc">%d mục %s</string>
     <string name="xpan_option_fail_comm_toast">Thao tác không thành công, vui lòng thử lại sau</string>
     <string name="xpan_search">Tìm kiếm</string>

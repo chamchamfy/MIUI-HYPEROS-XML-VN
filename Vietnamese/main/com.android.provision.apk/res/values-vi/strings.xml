@@ -306,7 +306,6 @@
     <string name="font_settings_sub_title">Chọn phông chữ hệ thống</string>
     <string name="font_settings_title">Cài đặt phông chữ</string>
     <string name="font_size_title">Kích thước chữ</string>
-    <string name="font_use_case_number_example">%1$d %2$d %3$d %4$d %5$d %6$d %7$d %8$d %9$d %10$d</string>
     <string name="font_use_case_symbol_example">@ # % &amp; * () _ + - =</string>
     <string name="font_use_case_text_example">Nội dung</string>
     <string name="font_use_case_title_example">Tiêu đề</string>
@@ -930,7 +929,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="study_full_screen_gesture_text">Tìm hiểu các cử chỉ điều hướng</string>
     <string name="sub_screen_boot_tip">Hoàn tất cài đặt trên màn hình chính</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_not_set">Chưa đặt</string>
     <string name="summary_sim_card">Thẻ %1$d</string>
     <string name="summary_sim_card_with_operator">Thẻ %1$d: %2$s</string>

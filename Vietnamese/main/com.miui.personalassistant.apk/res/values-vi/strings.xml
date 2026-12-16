@@ -1673,8 +1673,6 @@
     <string name="greeting_setting_brief">Nhận thông tin thời tiết và nhắc nhở về các sự kiện, báo thức và sinh nhật vào mỗi buổi sáng và buổi tối</string>
     <string name="greeting_title_morning">Chào buổi sáng!</string>
     <string name="greeting_title_night">Chào buổi tối!</string>
-    <string name="greeting_weather_desc_from_to">%1$s - %2$s</string>
-    <string name="greeting_weather_desc">%1$s %2$s %3$s %4$s</string>
     <string name="greeting_weather_prefix_moring">Hôm nay</string>
     <string name="greeting_weather_prefix_night">Ngày mai</string>
     <string name="greeting_weather_prefix_saturday">Thứ Bảy</string>
@@ -2129,7 +2127,6 @@
     <string name="mtrl_picker_a11y_next_month">Chuyển tới tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Tới tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại là: %1$s</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Vui lòng chọn một ngày</string>
     <string name="mtrl_picker_date_header_unselected">ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột đại diện cho các ngày trong tuần: %1$s</string>
@@ -2141,7 +2138,6 @@
     <string name="mtrl_picker_out_of_range">Không nằm trong phạm vi cho phép: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
     <string name="mtrl_picker_range_header_title">Vui lòng chọn một phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">ngày bắt đầu - ngày kết thúc</string>
     <string name="mtrl_picker_save">cứu</string>
@@ -2293,9 +2289,6 @@
     <string name="pa_accessibility_picker_widget_detail_widget_add_to_minus_desktop">Tiện ích đã chọn. Thả để thêm mục này vào App vault.</string>
     <string name="pa_accessibility_picker_widget_group_all" formatted="false">Cửa hàng tiện ích Kiểm tra để xem %s tất cả các nhóm tiện ích Nhấp đúp để xem %s tất cả các nhóm tiện ích</string>
     <string name="pa_accessibility_picker_widget_group_item" formatted="false">Cửa hàng widget %s đã được chọn. Bấm đúp để vào phần giới thiệu widget. Nó chứa %s loại vật dụng.</string>
-    <string name="pa_accessibility_picker_widget_item_add_to_desktop">%s</string>
-    <string name="pa_accessibility_picker_widget_item_add_to_minus_desktop">%s</string>
-    <string name="pa_accessibility_picker_widget_item_add_to_third">%s</string>
     <string name="pa_accessibility_picker_widget_maml_detail_edit_add_to_minus_desktop">Nhấp đúp để chỉnh sửa tiện ích này</string>
     <string name="pa_accessibility_stack_desc">Nhóm widget, trượt lên hoặc xuống để chuyển đổi widget trong nhóm</string>
     <string name="pa_accessibility_stack_enter">Tiện ích đã được nhập vào nhóm tiện ích</string>
@@ -2632,7 +2625,6 @@
     <string name="pa_guide_dialog_sure">Tôi biết</string>
     <string name="pa_guide_dialog_title">Kiểm tra kho tiện ích của chúng tôi</string>
     <string name="pa_half_day_time">H:mm</string>
-    <string name="pa_home_head_time_format">%2$s | %1$s</string>
     <string name="pa_horizontal_center">Căn giữa theo chiều ngang</string>
     <string name="pa_horizontal_left">theo chiều ngang sang trái</string>
     <string name="pa_horizontal_right">theo chiều ngang bên phải</string>
@@ -2816,7 +2808,6 @@
     <string name="pa_picker_item_retry">Tải mạng không thành công, vui lòng thử lại sau.</string>
     <string name="pa_picker_list_app_footer_classic_widget">Tiện ích Android</string>
     <string name="pa_picker_list_app_title">Ứng dụng tiện ích hỗ trợ</string>
-    <string name="pa_picker_list_app_widget_count">%s</string>
     <string name="pa_picker_list_load_complete">Chạm để tải thêm</string>
     <string name="pa_picker_list_load_end">Không còn mục nào nữa</string>
     <string name="pa_picker_list_load_failed">Tải mạng không thành công, vui lòng thử lại sau.</string>
@@ -3103,11 +3094,9 @@
     <string name="pa_travel_12306_checkbox_can_be_selected">Không nhắc lại có thể kiểm tra được</string>
     <string name="pa_travel_12306_checkbox_selected">Đừng nhắc lại là đã kiểm tra</string>
     <string name="pa_travel_12306_dialog_a11y_buttons_tip">Có thể nhấp vào nút hủy và có thể nhấp vào nút hủy liên kết.</string>
-    <string name="pa_travel_12306_dialog_a11y_content_desc">%1$s, %2$s, %3$s, %4$s</string>
     <string name="pa_travel_12306_dialog_desc">Liên kết tài khoản %s để cung cấp dịch vụ nhắc nhở và hiển thị hành trình đường sắt chính thức</string>
     <string name="pa_travel_12306_dialog_dontRemind">Đừng nhắc lại</string>
     <string name="pa_travel_12306_dialog_negative">Hủy bỏ</string>
-    <string name="pa_travel_12306_dialog_paysuc_content_desc">%1$s, %2$s, %3$s</string>
     <string name="pa_travel_12306_dialog_positive">Đi đến ràng buộc</string>
     <string name="pa_travel_12306_dialog_title">Bật lời nhắc theo thời gian thực cho các chuyến tàu</string>
     <string name="pa_travel_accessibility_arri_cross_day" formatted="false">%s đến %s sau %d ngày.</string>
@@ -3269,7 +3258,6 @@
     <string name="pa_travel_manual_record_label_flight_no">chuyến bay</string>
     <string name="pa_travel_manual_record_label_seat">ghế</string>
     <string name="pa_travel_manual_record_label_train_no">số tàu</string>
-    <string name="pa_travel_manual_time_format" formatted="false">%s: %s</string>
     <string name="pa_travel_manual_toast_acquire_travel_info_failed">Ngoại lệ tải dữ liệu, vui lòng nhập lại thông tin</string>
     <string name="pa_travel_manual_toast_check_dept_date">Hành trình vượt quá %1$d ngày sẽ được tự động hiển thị %2$d ngày trước khi khởi hành</string>
     <string name="pa_travel_manual_toast_check_required_arr_airport">Sân bay đến là bắt buộc, vui lòng tiếp tục điền vào</string>
@@ -3294,7 +3282,6 @@
     <string name="pa_travel_maritime_rescue">cứu hộ biển</string>
     <string name="pa_travel_near_accessibility_all_trip">Xem tất cả hành trình</string>
     <string name="pa_travel_near_travel_info_bottom" formatted="false">%s %s khởi hành</string>
-    <string name="pa_travel_near_travel_info_top" formatted="false">%s | %s</string>
     <string name="pa_travel_near_travel_tip">Hành trình sẽ khởi hành trong vòng %d giờ</string>
     <string name="pa_travel_notification_action_boarding_pass">thẻ lên máy bay</string>
     <string name="pa_travel_notification_action_car_order">Gọi xe</string>
@@ -4190,7 +4177,6 @@
     <string name="stock_web_bottom_text">Mở máy khách để xem thêm thông tin</string>
     <string name="stock_web_lable">Cổ phiếu</string>
     <string name="study_parent">Học tập</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday_shortest">CN</string>
     <string name="sunday_short">CN</string>
     <string name="sunday">Chủ Nhật</string>

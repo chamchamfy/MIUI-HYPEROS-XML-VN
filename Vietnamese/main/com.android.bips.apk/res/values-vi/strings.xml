@@ -55,7 +55,6 @@
     <string name="printer_bad_certificate">Chứng chỉ không hợp lệ</string>
     <string name="printer_busy">Đang bận</string>
     <string name="printer_check">Kiểm tra máy in</string>
-    <string name="printer_description">%1$s – %2$s</string>
     <string name="printer_door_open">Cửa mở</string>
     <string name="printer_jammed">Tắc giấy</string>
     <string name="printer_low_on_ink">Hết mực</string>
@@ -76,7 +75,6 @@
     <string name="saved_printers">Máy in đã lưu</string>
     <string name="searching">Đang tìm kiếm…</string>
     <string name="security">Bảo mật</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="title_activity_add_printer">Thêm máy in</string>
     <string name="unreadable_input">Không thể đọc tài liệu</string>
     <string name="v7_preference_off">TẮT</string>

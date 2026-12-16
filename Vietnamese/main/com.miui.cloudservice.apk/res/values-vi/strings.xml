@@ -346,7 +346,6 @@
     <string name="e2ee_exit_account_button_exit">Đăng xuất</string>
     <string name="e2ee_exit_account_subtitle">Bạn sắp đăng xuất khỏi thiết bị cuối cùng hiện đang kết nối liên kết với Tài khoản Xiaomi của mình. Bạn sẽ cần sử dụng khóa màn hình hoặc khóa bảo mật để đăng nhập lại và truy cập dữ liệu của bạn lưu trong đám mây. Hoặc, chạm vào "Tắt" bên dưới để tắt Bảo vệ dữ liệu nâng cao.</string>
     <string name="e2ee_exit_account_title">Đang đăng xuất</string>
-    <string name="e2ee_exit_many_devices_hint">%1$s %2$s</string>
     <string name="e2ee_load_failed">Máy chủ đang bận. Vui lòng đợi một hoặc hai phút rồi thử lại.</string>
     <string name="e2ee_loading">Vui lòng đợi…</string>
     <string name="e2ee_loading_close">Đang tắt…</string>
@@ -1083,7 +1082,6 @@
     <string name="micloud_preference_cloud_space_share">Chia sẻ bộ nhớ đám mây</string>
     <string name="micloud_preference_cloud_sync_wlan_only">Chỉ đồng bộ khi kết nối Wi-Fi</string>
     <string name="micloud_preference_cloud_sync_wlan_only_china">Chỉ đồng bộ khi kết nối WLAN</string>
-    <string name="micloud_preference_gallery_detail">%1$s, %2$s</string>
     <string name="micloud_preference_get_more_cloud_space">Nhận thêm bộ nhớ đám mây để sao lưu kịp thời</string>
     <string name="micloud_preference_idle_sync">Đồng bộ khi thiết bị nhàn rỗi</string>
     <string name="micloud_preference_idle_sync_desc">Chỉ đồng bộ khi màn hình tắt và thiết bị đang sạc</string>
@@ -1735,7 +1733,6 @@
     <string name="sub_sync_item_sms_title_wifi_only">Chỉ dùng Wi-Fi để đồng bộ MMS</string>
     <string name="sub_sync_item_sms_title_wifi_only_china">Chỉ dùng WLAN để đồng bộ MMS</string>
     <string name="success_upgraded_space">Đã thêm %s</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

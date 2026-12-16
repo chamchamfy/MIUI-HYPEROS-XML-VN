@@ -137,8 +137,6 @@
     <string name="btn_pausable">Tạm dừng</string>
     <string name="btn_paused">Đang tạm dừng</string>
     <string name="btn_pending">Chờ</string>
-    <string name="btn_price">￥%1$s</string>
-    <string name="btn_progress">%1$d%%</string>
     <string name="btn_resume">Tiếp tục</string>
     <string name="btn_retry">Thử lại</string>
     <string name="btn_update">Nâng cấp</string>
@@ -172,7 +170,6 @@
     <string name="channel_name">Thông báo tải xuống</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="child_room_cancel">Hủy</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
@@ -407,10 +404,8 @@
     <string name="exo_download_paused_for_network">Tải xuống đang chờ mạng</string>
     <string name="exo_download_paused_for_wifi">Tải xuống đang chờ WiFi</string>
     <string name="exo_download_removing">Đang xóa các tệp đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Mono</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">CC</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -984,14 +979,12 @@
     <string name="hr_game_desc">Giới thiệu sản phẩm</string>
     <string name="hr_game_developer">Nhà phát triển: %s</string>
     <string name="hr_game_duration">Đã chơi %s phút</string>
-    <string name="hr_game_filing_info">%s</string>
     <string name="hr_game_list_card_count">%s trò chơi</string>
     <string name="hr_game_no_filing">Chưa tìm thấy thông tin đăng ký</string>
     <string name="hr_game_play_times">Đã chơi %s lần</string>
     <string name="hr_game_privacy_policy">《Chính sách quyền riêng tư》</string>
     <string name="hr_game_privacy_policy1">Chính sách quyền riêng tư</string>
     <string name="hr_game_privacy_protocol">《Thỏa thuận quyền riêng tư》</string>
-    <string name="hr_game_protocol" formatted="false">%s %s</string>
     <string name="hr_game_start_now">Khởi động ngay</string>
     <string name="hr_game_user_protocol">《Điều khoản người dùng》</string>
     <string name="hr_game_version">Phiên bản: %s</string>
@@ -1013,7 +1006,6 @@
     <string name="hr_player_error">Tải thất bại</string>
     <string name="hr_player_not_wifi">Hiện tại không phải mạng WIFI, vui lòng chú ý mức tiêu thụ dữ liệu</string>
     <string name="hr_random_play">Chơi ngẫu nhiên</string>
-    <string name="hr_ranking_number">%d</string>
     <string name="hr_recent_game_guide">Trò chơi đã chơi gần đây</string>
     <string name="hr_recent_play_v2_source_times">%1$s · Đã chơi %2$s lần</string>
     <string name="hr_search">Tìm kiếm</string>
@@ -1105,7 +1097,6 @@
     <string name="login_verify_code_count_down">Chưa nhận được mã xác minh? Lấy lại (%ds)</string>
     <string name="login_verify_code_failed"><Data>Không nhận được mã xác minh? &lt;a href=%1$s&gt;Gửi lại&lt;/a&gt;</Data></string>
     <string name="login_verify_has_send">Mã xác minh đã được gửi đến</string>
-    <string name="login_verify_has_send_num">+86%s</string>
     <string name="lucky_back">Quay lại Trợ lý Lì xì</string>
     <string name="lucky_result_title">Lì xì</string>
     <string name="m3c_bottom_sheet_collapse_description">Thu gọn trang tính dưới cùng</string>
@@ -1232,7 +1223,6 @@
     <string name="mine_logout">Đăng xuất</string>
     <string name="mine_mine_game">Trò chơi của tôi</string>
     <string name="mine_nick_name_empty">Tên người dùng không được để trống</string>
-    <string name="mine_nick_name_max_length">%d/12</string>
     <string name="mine_nick_name_repeat">Tên người dùng đã được sử dụng</string>
     <string name="mine_nick_name_tip">Đặt một tên người dùng riêng</string>
     <string name="mine_people_play">Mọi người đang chơi</string>
@@ -1419,12 +1409,10 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1436,7 +1424,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1808,7 +1795,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="size_unit_byte">%1$sB</string>
     <string name="size_unit_kilobyte">%1$sKB</string>
@@ -1887,7 +1873,6 @@
     <string name="state_off">Tắt</string>
     <string name="state_on">Bật</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

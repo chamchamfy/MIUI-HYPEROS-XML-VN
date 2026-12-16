@@ -181,7 +181,6 @@
     <string name="bh_goto_granted">Cấp quyền</string>
     <string name="bh_goto_open">Chưa được cấp</string>
     <string name="bh_goto_set">Đặt</string>
-    <string name="bh_greeting_user">%1$s</string>
     <string name="bh_help_and_feedback">Trợ giúp và phản hồi</string>
     <string name="bh_hour">Giờ</string>
     <string name="bh_i_got_it">Đã hiểu</string>
@@ -280,7 +279,6 @@
     <string name="bh_stop_result">"Bạn sẽ không thể quản lý gói cước nhà mạng hoặc mua thêm dữ liệu và phút gọi nếu tắt Dịch vụ Nhà mạng Mi. Vẫn tắt?"</string>
     <string name="bh_system_recommend">Gợi ý của hệ thống</string>
     <string name="bh_system_recommend_des">"Khi tắt gợi ý cá nhân hóa, bạn vẫn sẽ thấy cùng số lượng quảng cáo như khi bật tính năng này, nhưng chúng sẽ không liên quan đến bạn bằng"</string>
-    <string name="bh_tag">*%1$s</string>
     <string name="bh_tag_phones">Số điện thoại thường dùng</string>
     <string name="bh_tags_number_exceed">"Không thể lưu thêm số điện thoại"</string>
     <string name="bh_tb">TB</string>
@@ -349,7 +347,6 @@
     <string name="caching_vcard_title">Đang lưu</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="callAgain">Gọi lần nữa</string>
     <string name="callBack">Gọi lại</string>
     <string name="callDetailTitle">Chi tiết cuộc gọi</string>
@@ -375,7 +372,6 @@
     <string name="call_limit">Hạn chế cuộc gọi</string>
     <string name="call_limit_content">"Không thể gọi “%s”. Bạn chỉ có thể gọi các số điện thoại trong danh bạ liên hệ được phê duyệt của mình."</string>
     <string name="call_log_empty_gecode">-</string>
-    <string name="call_log_item_count_and_date">(%1$d) %2$s</string>
     <string name="call_log_new_header">Mới</string>
     <string name="call_log_old_header">Cũ hơn</string>
     <string name="call_main">Gọi chính</string>
@@ -469,7 +465,6 @@
     <string name="callrecordview_menu_delete_accepted">Xóa cuộc gọi đã trả lời</string>
     <string name="callrecordview_menu_delete_all">Xóa lịch sử cuộc gọi</string>
     <string name="callrecordview_menu_delete_called">Xóa cuộc gọi đi</string>
-    <string name="callrecordview_menu_delete_confirm">%s?</string>
     <string name="callrecordview_menu_delete_missed">Xóa cuộc gọi nhỡ</string>
     <string name="callrecordview_menu_delete_new">Xóa lịch sử cuộc gọi của liên hệ mới</string>
     <string name="callrecordview_menu_delete_one">Xóa khỏi lịch sử cuộc gọi</string>
@@ -618,8 +613,6 @@
     <string name="cloud_state_syncing">Đã đồng bộ với Xiaomi Cloud</string>
     <string name="cloud_upgrade_recommend">"Không thể đồng bộ hóa danh bạ do dung lượng lưu trữ đám mây không đủ. Nâng cấp gói lưu trữ đám mây của bạn."</string>
     <string name="cold_dews">Hàn Lộ</string>
-    <string name="combined_title_and_miprofile_swaped">%1$s, %2$s</string>
-    <string name="combined_title_and_miprofile_swaped_huge_mode">"%1$s\n%2$s"</string>
     <string name="comma">Dấu phẩy</string>
     <string name="composer_failed_to_get_database_infomation">"Không thể lấy thông tin cơ sở dữ liệu."</string>
     <string name="composer_has_no_exportable_contact">Không có danh bạ nào để xuất. Nếu bạn có danh bạ trên thiết bị, một số nhà cung cấp dữ liệu có thể không cho phép xuất danh bạ từ thiết bị.</string>
@@ -1070,7 +1063,6 @@
     <string name="friday">Thứ Sáu</string>
     <string name="friday_short">T6</string>
     <string name="friday_shortest">T6</string>
-    <string name="from_account_format">%1$s</string>
     <string name="full_name">Tên</string>
     <string name="gallery">Thư viện</string>
     <string name="generic_no_account_prompt">Giữ liên hệ của bạn được an toàn kể cả khi mất điện thoại, hãy đồng bộ với một dịch vụ trực tuyến.</string>
@@ -1639,7 +1631,6 @@
     <string name="notification_new_voicemail_ticker">Thư thoại mới từ %1$s</string>
     <string name="notification_title_export">Xuất liên hệ</string>
     <string name="notification_title_import">Nhập liên hệ</string>
-    <string name="notification_voicemail_callers_list">%1$s, %2$s</string>
     <string name="openDialKeyboard">Bàn phím</string>
     <string name="open_contact">Xem liên hệ</string>
     <string name="open_dial_pad_description">Mở bàn phím quay số</string>
@@ -1655,7 +1646,6 @@
     <string name="option_view_contact">Xem</string>
     <string name="option_view_group">Xem</string>
     <string name="organizationLabelsGroup">Vị trí</string>
-    <string name="organization_company_and_title">%1$s-%2$s</string>
     <string name="other_contacts">Liên hệ khác</string>
     <string name="other_phone">Điện thoại khác</string>
     <string name="partys_day">Ngày thành lập Đảng</string>
@@ -1876,7 +1866,6 @@
     <string name="private_num">Số riêng tư</string>
     <string name="profileSavedErrorToast">"Không thể lưu thay đổi hồ sơ của tôi"</string>
     <string name="profileSavedToast">Đã lưu hồ sơ</string>
-    <string name="profile_binded_numbers">%s</string>
     <string name="profile_delete_toast">Đã xóa hồ sơ thành công</string>
     <string name="profile_display_name">Thiết lập hồ sơ của tôi</string>
     <string name="profile_name">Hồ sơ của tôi</string>
@@ -2097,7 +2086,6 @@
     <string name="six_letter">MNO</string>
     <string name="slight_cold">Tiểu Hàn</string>
     <string name="slight_heat">Tiểu Thử</string>
-    <string name="smart_group_action_bar_title">%1$s: %2$s (%3$s)</string>
     <string name="smart_group_company_label">Công ty</string>
     <string name="smart_group_company_unavailable">Không có thông tin công ty</string>
     <string name="smart_group_frequency_1">Trong tháng qua</string>
@@ -2202,7 +2190,6 @@
     <string name="stopping_the_heat">Xử Thử</string>
     <string name="strequentList">Yêu thích</string>
     <string name="success_message_import_from_account">Đã nhập liên hệ</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_kind_title">Tóm tắt</string>
     <string name="summer_begins">Lập Hạ</string>
     <string name="summer_solstice">Hạ Chí</string>

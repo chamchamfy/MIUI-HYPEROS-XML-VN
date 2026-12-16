@@ -141,7 +141,6 @@
     <string name="average_cycle_days">Chu kỳ trung bình</string>
     <string name="average_menstruation_days">Số ngày hành kinh trung bình</string>
     <string name="back_to_today">trở lại hôm nay</string>
-    <string name="begin_schedule_about">%1$s</string>
     <string name="birthday_born">Ngày sinh</string>
     <string name="birthday_calendar_display_name">Nhắc nhở sinh nhật</string>
     <string name="birthday_event_description_a_week_ago">Một tuần trước</string>
@@ -393,7 +392,6 @@
     <string name="date_picker_label_month">mặt trăng</string>
     <string name="date_picker_label_year">Năm</string>
     <string name="date_picker_lunar">Lịch âm</string>
-    <string name="date_time_fmt">%1$s, %2$s</string>
     <string name="date_time_picker_dialog_title">Đặt ngày và giờ</string>
     <string name="date_today">" (hôm nay)"</string>
     <string name="date_view">Ngày</string>
@@ -1169,7 +1167,6 @@
     <string name="month">Tháng</string>
     <string name="more_details">Thêm thông tin</string>
     <string name="more_match">Thêm sự kiện</string>
-    <string name="more_string">+%1$d</string>
     <string name="more">Thêm</string>
     <string name="morning">Sáng</string>
     <string name="movie_card_read_more">Đọc thêm</string>
@@ -1205,7 +1202,6 @@
     <string name="mtrl_picker_toggle_to_day_selection">Chạm để chuyển sang chọn một ngày</string>
     <string name="mtrl_picker_toggle_to_text_input_mode">Chuyển sang chế độ nhập văn bản</string>
     <string name="mtrl_picker_toggle_to_year_selection">Chạm để chuyển sang chọn một năm</string>
-    <string name="mtrl_slider_range_content_description">%1$s - %2$s</string>
     <string name="n_day_before">Ngày trước</string>
     <string name="n_day_later">Ngày sau</string>
     <string name="n_week_first">Đầu tiên</string>
@@ -1606,7 +1602,6 @@
     <string name="repeat_custom_prompt_sentence">Sự kiện sẽ lặp lại %1$s</string>
     <string name="repeat_custom_prompt_splitter">", "</string>
     <string name="repeat_custom_string_prefix">Tùy chỉnh</string>
-    <string name="repeat_custom_string_suffix">" (%1$s)"</string>
     <string name="repeat_end_label">Dừng lặp lại sau</string>
     <string name="repeat_end_times_unit">" lần"</string>
     <string name="repeat_interval_dialog_title">Mỗi %1$s</string>
@@ -1631,7 +1626,6 @@
     <string name="repeat_lunar_yearly_detail">Năm âm lịch (%1$s)</string>
     <string name="repeat_lunar_yearly">âm lịch hàng năm</string>
     <string name="repeat_month_day_splitter">" "</string>
-    <string name="repeat_week_info">" %1$s %2$s"</string>
     <string name="repeats_label">Lặp lại</string>
     <string name="response_maybe">Có thể</string>
     <string name="response_no">Không</string>
@@ -1833,7 +1827,6 @@
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="solar_to_lunar_chinese_calendar">Dương lịch sang Âm lịch</string>
     <string name="solar_to_lunar">Lịch dương sang lịch âm</string>
-    <string name="spec_agenda_day_and_month">%1$s/ %2$s</string>
     <string name="spec_agenda_view">lịch trình đặc biệt</string>
     <string name="spring_begins_tradition">Lập xuân</string>
     <string name="spring_begins">Lập Xuân</string>
@@ -1868,7 +1861,6 @@
     <string name="subtitle_record_and_start_predict">Ghi lại kỳ kinh nguyệt để dự tính khi nào kỳ tiếp theo bắt đầu</string>
     <string name="subtitle_stick_record">Ghi lại kỳ của bạn để dự đoán được chính xác hơn</string>
     <string name="suggestions_and_feedback">Đề xuất và phản hồi</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_import_by_caldav_v1">Hỗ trợ iCloud và các tài khoản CalDav khác để nhập lịch trình</string>
     <string name="summary_import_by_caldav">Chúng tôi hỗ trợ tài khoản CalDAV từ Feishu và iCloud</string>
     <string name="summary_import_by_dingd_v1">Nhập lịch từ DingTalk</string>
@@ -2097,7 +2089,6 @@
     <string name="travel_reminder_minutes_labels_days">%d ngày trước</string>
     <string name="travel_reminder_minutes_labels_hours">%d giờ trước</string>
     <string name="travel_seat_number_text">Số ghế</string>
-    <string name="travel_time_range_hours_mins">%1$s %2$s</string>
     <string name="travel_train_number_text">Tàu hỏa</string>
     <string name="travel_train_station">Nhà ga</string>
     <string name="trip_card_flight_primary">Chuyến bay %1$s  %2$s - %3$s</string>

@@ -495,7 +495,6 @@
     <string name="status_bar_setting">Thanh trạng thái</string>
     <string name="summary_aggregate_default">Thông báo quảng cáo và các nội dung liên quan sẽ được gom nhóm</string>
     <string name="summary_aggregate_home">"Thông báo đẩy sẽ không được gom nhóm"</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_disable_float_notification">"Thông báo nổi không được phép"</string>
     <string name="summary_disable_lockscreen_notification">"Thông báo trên màn hình khóa không được phép"</string>
     <string name="summary_disable_show_badge_notification">"Huy hiệu thông báo không được phép"</string>

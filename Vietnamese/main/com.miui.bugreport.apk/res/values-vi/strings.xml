@@ -125,7 +125,6 @@
     <string name="bugreport_tool_log_toast_generate_bugreport">Đang tạo báo cáo lỗi (mất khoảng một phút)</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -567,7 +566,6 @@
     <string name="find_psw">Quên mật khẩu</string>
     <string name="first_fragment_label">Phân đoạn đầu tiên</string>
     <string name="first_position">2#</string>
-    <string name="floor">%1$s#</string>
     <string name="fmt_chinese_date">e Tháng N</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -1612,7 +1610,6 @@
     <string name="suggest_upload_log_dialog_title">Tải lên nhật ký liên quan</string>
     <string name="suggestion">Gợi ý</string>
     <string name="suggestion_description">Thêm mô tả ở đây</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

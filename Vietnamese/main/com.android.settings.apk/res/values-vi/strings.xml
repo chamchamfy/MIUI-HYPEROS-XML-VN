@@ -30,8 +30,6 @@
     <string name="a11y_volume_keys_shortcut_unassigned_setting_unavailable_summary">Để dùng tính năng này, hãy bật phím tắt của phím âm lượng trên trang của một tính năng hỗ trợ tiếp cận</string>
     <string name="aaid_info">"\n\"Nhận dạng quảng cáo\" là ID cố định duy nhất cho thiết bị của bạn. Nhà cung cấp sử dụng chúng để chọn nội dung quảng cáo hữu ích cho bạn."</string>
     <string name="abc_action_bar_home_description">Về trang chính</string>
-    <string name="abc_action_bar_home_description_format">%1$s, %2$s</string>
-    <string name="abc_action_bar_home_subtitle_description_format">%1$s, %2$s, %3$s</string>
     <string name="abc_action_bar_up_description">Vuốt lên</string>
     <string name="abc_action_menu_overflow_description">Thêm tùy chọn</string>
     <string name="abc_action_mode_done">Hoàn thành</string>
@@ -59,7 +57,6 @@
     <string name="abc_shareactionprovider_share_with_application">Chia sẻ với %s</string>
     <string name="abc_slice_error">"Không thể kết nối"</string>
     <string name="abc_slice_more">Thêm</string>
-    <string name="abc_slice_more_content">+ %1$d</string>
     <string name="abc_slice_permission_allow">Cho phép</string>
     <string name="abc_slice_permission_checkbox">Cho phép %1$s hiển thị các lát cắt từ bất kì ứng dụng nào</string>
     <string name="abc_slice_permission_deny">Từ chối</string>
@@ -1228,8 +1225,6 @@
     <string name="app_name">làm mờ</string>
     <string name="app_name_label">Ứng dụng</string>
     <string name="app_name_na">Mức sử dụng dữ liệu</string>
-    <string name="app_names_concatenation_template_2">%1$s, %2$s</string>
-    <string name="app_names_concatenation_template_3">%1$s, %2$s, %3$s</string>
     <string name="app_not_found_dlg_text">Không tìm thấy ứng dụng trong danh sách ứng dụng đã cài đặt.</string>
     <string name="app_not_found_dlg_title" />
     <string name="app_notification_block_summary">Không bao giờ hiển thị các thông báo này</string>
@@ -2156,7 +2151,6 @@
     <string name="battery_saver_on_summary">Bật</string>
     <string name="battery_saver_pref_auto_routine_summary">Sẽ bật dựa trên thói quen của bạn</string>
     <string name="battery_saver_schedule_settings_title">Đặt lịch trình</string>
-    <string name="battery_saver_seekbar_title">%1$s</string>
     <string name="battery_saver_seekbar_title_placeholder">Bật</string>
     <string name="battery_saver_sticky_description_new">Trình tiết kiệm pin sẽ tắt khi pin sạc trên mức %1$s</string>
     <string name="battery_saver_sticky_title_new">Tắt khi đã sạc</string>
@@ -2170,7 +2164,6 @@
     <string name="battery_settings_title">Pin</string>
     <string name="battery_since_reset">Sử dụng pin từ khi đặt lại</string>
     <string name="battery_since_unplugged">Sử dụng pin từ khi tháo đầu cắm</string>
-    <string name="battery_state_and_duration">%1$s • %2$s</string>
     <string name="battery_stats_camera_on_label">Máy ảnh bật</string>
     <string name="battery_stats_charging_label">Sạc</string>
     <string name="battery_stats_duration">%1$s từ khi tháo đầu cắm</string>
@@ -2264,7 +2257,6 @@
     <string name="battery_usage_chart_graph_hint">Mức pin trong 24 giờ qua</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge">Mức pin kể từ lần sạc đầy gần nhất</string>
     <string name="battery_usage_chart_label_now">bây giờ</string>
-    <string name="battery_usage_day_and_hour">%1$s %2$s</string>
     <string name="battery_usage_for_background_time">Chạy ngầm: %s</string>
     <string name="battery_usage_for_total_time">Tổng: %s</string>
     <string name="battery_usage_less_than_percent">&lt; %1$s</string>
@@ -2277,13 +2269,10 @@
     <string name="battery_usage_since_last_full_charge">kể từ lần sạc đầy gần nhất</string>
     <string name="battery_usage_spinner_view_by_apps">Xem theo ứng dụng</string>
     <string name="battery_usage_spinner_view_by_systems">Xem theo hệ thống</string>
-    <string name="battery_usage_status_time_info_and_battery_level">%1$s, %2$s %3$s</string>
     <string name="battery_usage_system_apps">Ứng dụng hệ thống</string>
     <string name="battery_usage_time_am">SA</string>
-    <string name="battery_usage_time_info_and_battery_level">%1$s %2$s</string>
     <string name="battery_usage_time_pm">CH</string>
     <string name="battery_usage_timestamps_content_description">%1$s đến %2$s</string>
-    <string name="battery_usage_timestamps_hyphen">%1$s - %2$s</string>
     <string name="battery_usage_total_less_than_one_minute">Tổng: ít hơn một phút</string>
     <string name="battery_usage_uninstalled_apps">Ứng dụng đã gỡ cài đặt</string>
     <string name="battery_usage_without_time" />
@@ -2559,7 +2548,6 @@
     <string name="bluetooth_connect_access_dialog_title">Kết nối với thiết bị Bluetooth?</string>
     <string name="bluetooth_connect_access_notification_content">Một thiết bị muốn kết nối. Nhấn để biết chi tiết.</string>
     <string name="bluetooth_connect_access_notification_title">Thiết bị Bluetooth khả dụng</string>
-    <string name="bluetooth_connect_battery_state">%1$s %2$s</string>
     <string name="bluetooth_connect_failed">Không thể kết nối. Thử lại.</string>
     <string name="bluetooth_connect_settings">Kết nối</string>
     <string name="bluetooth_connect_specific_profiles_title">Kết nối với…</string>
@@ -3346,7 +3334,6 @@
     <string name="calendar_component_name" />
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="calendar_date_picker_panel_label_year">năm</string>
     <string name="calendar_remind">Sự kiện</string>
     <string name="calendar_sound_dialog_title">Chọn âm thanh lịch</string>
@@ -3601,7 +3588,6 @@
     <string name="channel_notifications_off_desc">Theo yêu cầu của bạn, Android đang chặn danh mục thông báo này xuất hiện trên thiết bị này</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_animation_style_lollipop">Luồng</string>
     <string name="charge_animation_style_none">Tắt</string>
     <string name="charge_animation_style_summary">Chọn hiệu ứng sạc ưa thích trên màn hình khóa</string>
@@ -5218,7 +5204,6 @@
     <string name="dndm_auto_button_title">Lặp lại thời gian không làm phiền</string>
     <string name="dndm_auto_setting_group">Đã lên lịch</string>
     <string name="dndm_auto_time_setting">Đặt thời gian</string>
-    <string name="dndm_auto_time_setting_summary">%1$s-%2$s</string>
     <string name="dndm_auto_time_turn_off">Đến</string>
     <string name="dndm_auto_time_turn_off_title">Tự động tắt Không làm phiền</string>
     <string name="dndm_auto_time_turn_on">Từ</string>
@@ -5241,7 +5226,6 @@
     <string name="dndm_vip_call_setting_detal">Luôn nhận cuộc gọi từ ngoại lệ</string>
     <string name="dndm_vip_call_setting_title">Ngoại lệ</string>
     <string name="dndm_vip_call_summary_contact">Tất cả</string>
-    <string name="dndm_vip_call_summary_custom">%d</string>
     <string name="dndm_vip_call_summary_none">Chạm để định cấu hình</string>
     <string name="dndm_vip_list_all">Tất cả</string>
     <string name="dndm_vip_list_contact">Tất cả liên hệ</string>
@@ -5322,7 +5306,6 @@
     <string name="double_tap_power_for_camera_title">Mở nhanh máy ảnh</string>
     <string name="double_tap_power_lockscreen_shortcut_tip_description">%1$s cũng là lối tắt trên màn hình khóa. Nhấn để thay đổi.</string>
     <string name="double_tap_power_lockscreen_shortcut_tip_title">Thay đổi lối tắt trên màn hình khóa?</string>
-    <string name="double_tap_power_summary">%1$s / %2$s</string>
     <string name="double_tap_power_target_action_category">Nhấn đúp nút nguồn để mở</string>
     <string name="double_tap_power_title">Nhấn đúp nút nguồn</string>
     <string name="double_tap_power_wallet_action_summary">Mở Ví</string>
@@ -6417,7 +6400,6 @@
     <string name="font_cta_alert_title">Điều khoản và điều kiện</string>
     <string name="font_preview_text_content">"Văn bản ví dụ: Xiaomi không ngừng tạo ra những sản phẩm tuyệt vời với mức giá trung thực để mọi người trên thế giới có thể tận hưởng cuộc sống tốt đẹp hơn thông qua công nghệ tiên tiến."</string>
     <string name="font_preview_text_content_new">"Văn bản ví dụ:\nXiaomi không ngừng nỗ lực phát triển tạo ra những sản phẩm tuyệt vời với mức giá trung thực để cho mọi người trên thế giới tận hưởng cuộc sống tốt hơn thông qua công nghệ tiên tiến."</string>
-    <string name="font_scale_percentage">%1$d %%</string>
     <string name="font_setting_title">Kiểu chữ</string>
     <string name="font_setting_weight_toast">"Phông chữ hiện tại không hỗ trợ điều chỉnh độ đậm"</string>
     <string name="font_settings_jump">Hỗ trợ tiếp cận &gt; Kích thước hiển thị</string>
@@ -6504,7 +6486,6 @@
     <string name="forgot_password_text">Họ có thể giúp bạn đặt lại mã PIN, hình mở khóa hoặc mật khẩu</string>
     <string name="forgot_password_title">Liên hệ với quản trị viên CNTT của bạn</string>
     <string name="format_ext4_failure_toast">Không thể định dạng lại và xóa phân vùng dữ liệu sang ext4.</string>
-    <string name="format_hour_minute">%1$s:%2$s</string>
     <string name="format_month_day_style2">d/M</string>
     <string name="format_month_day_week">dd MMM, EEE</string>
     <string name="forward_arrow_content_desc">Mở bản minh họa tính năng Liên lạc khẩn cấp qua vệ tinh</string>
@@ -7570,11 +7551,8 @@
     <string name="ipv4_congertion_xontrol_chose">TCP congestion-avoidance algorithm</string>
     <string name="item_system_app">Ứng dụng hệ thống</string>
     <string name="item_view_role_description">Tab</string>
-    <string name="join_many_items_first">%1$s, %2$s</string>
     <string name="join_many_items_last">%1$s và %2$s</string>
-    <string name="join_many_items_middle">%1$s, %2$s</string>
     <string name="join_two_items">%1$s và %2$s</string>
-    <string name="join_two_unrelated_items">%1$s, %2$s</string>
     <string name="kddi_nfc_category_title">NFC/Thiết bị ví điện tử</string>
     <string name="kddi_nfc_disabled_summary">Không khả dụng vì NFC/Osaifu-keitai đã bị tắt</string>
     <string name="kddi_nfc_quick_toggle_summary">Bật chức năng NFC/Osaifu-keitai</string>
@@ -8666,7 +8644,6 @@
     <string name="lyra_auto_connect_summary_v2">Các máy tính bảng và máy tính ở gần đã đăng nhập vào cùng một tài khoản sẽ tự động sử dụng mạng của điện thoại bạn khi không có internet</string>
     <string name="lyra_auto_connect_title">Tự động bật điểm phát sóng</string>
     <string name="lyra_auto_connect_title_v2">Tự động chia sẻ</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_loading_indicator_content_description">Đang tải</string>
     <string name="m3_overflow_linear_layout_button_content_description">Trình đơn mục bổ sung</string>
     <string name="m3c_bottom_sheet_collapse_description">Thu gọn bảng dưới</string>
@@ -9017,7 +8994,6 @@
     <string name="memory_usage">Mức sử dụng bộ nhớ</string>
     <string name="memory_usage_apps">Bộ nhớ được ứng dụng sử dụng</string>
     <string name="memory_usage_apps_summary">{count, plural, =1 {1 ứng dụng đã sử dụng bộ nhớ trong {time} qua} other {# ứng dụng đã sử dụng bộ nhớ trong {time} qua} }</string>
-    <string name="memory_use_running_format">%1$s / %2$s</string>
     <string name="memory_use_summary">%1$s bộ nhớ trung bình được sử dụng trong 3 giờ qua</string>
     <string name="memorycard_calculating">Đang tính toán…</string>
     <string name="memtag_footer">Bạn sẽ cần khởi động lại thiết bị để bật hoặc tắt tính năng bảo vệ bộ nhớ nâng cao. Khi bật tính năng này, thiết bị của bạn có thể chạy chậm hơn.</string>
@@ -9906,7 +9882,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -9915,10 +9890,8 @@
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
     <string name="mtrl_picker_date_format">dd MMM,yyyy</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_header_prompt">Chọn một ngày</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
@@ -9933,7 +9906,6 @@
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
     <string name="mtrl_picker_range_header_prompt">Chọn một khoảng ngày</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -10271,7 +10243,6 @@
     <string name="nfc_notification_mode_title">Nhắc nhở đọc thẻ NFC</string>
     <string name="nfc_p2p_mode">Chế độ P2P</string>
     <string name="nfc_p2p_mode_summary">Gửi hoặc nhận nội dung ứ.dụng</string>
-    <string name="nfc_payment_app_and_desc">%1$s - %2$s</string>
     <string name="nfc_payment_btn_text_set_deault">Đặt mặc định</string>
     <string name="nfc_payment_btn_text_update">Cập nhật</string>
     <string name="nfc_payment_default">Chọn thẻ mặc định</string>
@@ -10584,7 +10555,6 @@
     <string name="notification_control_center_new">Thông báo &amp; Thanh trạng thái</string>
     <string name="notification_conversation_add_to_home">Thêm vào Màn hình chính</string>
     <string name="notification_conversation_important">Ưu tiên</string>
-    <string name="notification_conversation_summary">%1$s • %2$s</string>
     <string name="notification_conversation_summary_low">Không có âm thanh hoặc rung và hiển thị ở vị trí thấp hơn trong phần hội thoại</string>
     <string name="notification_dashboard_summary">Lịch sử thông báo, hội thoại</string>
     <string name="notification_display_settings">Kéo xuống thông báo</string>
@@ -10728,7 +10698,6 @@
     <string name="notifications_categories_off">{count, plural, =1 {# danh mục đã tắt} other {# danh mục đã tắt} }</string>
     <string name="notifications_disabled">Tắt</string>
     <string name="notifications_enabled">Bật</string>
-    <string name="notifications_enabled_with_info">%1$s / %2$s</string>
     <string name="notifications_hidden">Không ở trên màn hình khóa</string>
     <string name="notifications_label">Thông báo</string>
     <string name="notifications_no_peeking">Không có xem nhanh</string>
@@ -11497,7 +11466,6 @@
     <string name="power_cell">Mạng di động</string>
     <string name="power_center">Tối ưu hóa pin</string>
     <string name="power_charge_remaining">%1$s để sạc đầy</string>
-    <string name="power_charging">%1$s - %2$s</string>
     <string name="power_charging_duration">%1$s - Còn %2$s nữa sẽ đầy</string>
     <string name="power_charging_duration_ac">%1$s - %2$s cần sạc đầy từ AC</string>
     <string name="power_charging_duration_usb">%1$s - %2$s cần sạc đầy từ USB</string>
@@ -11574,7 +11542,6 @@
     <string name="power_remaining_charging_duration_only_v2">Đầy vào lúc %1$s</string>
     <string name="power_remaining_duration_only">Còn khoảng %1$s</string>
     <string name="power_remaining_duration_only_enhanced">Còn khoảng %1$s dựa trên mức sử dụng của bạn</string>
-    <string name="power_remaining_duration_only_short">%1$s</string>
     <string name="power_remaining_duration_only_shutdown_imminent">Điện thoại có thể tắt sớm</string>
     <string name="power_remaining_duration_shutdown_imminent">Điện thoại có thể tắt sớm (%1$s)</string>
     <string name="power_remaining_fast_charging_duration_only_v2">Đầy vào lúc %1$s</string>
@@ -11582,7 +11549,6 @@
     <string name="power_remaining_less_than_duration_only">Còn dưới %1$s</string>
     <string name="power_remaining_more_than_subtext">Còn hơn %1$s (%2$s)</string>
     <string name="power_remaining_only_more_than_subtext">Còn hơn %1$s</string>
-    <string name="power_remaining_settings_home_page">%1$s - %2$s</string>
     <string name="power_screen">Màn hình</string>
     <string name="power_service">Dịch vụ</string>
     <string name="power_settings_title">Hiệu suất hệ thống</string>
@@ -11594,7 +11560,6 @@
     <string name="power_usage_detail_screen_time">Thời gian bật màn hình</string>
     <string name="power_usage_enhanced_debug">Còn %1$s (Ước tính ML mới)</string>
     <string name="power_usage_history">Mức sử dụng pin</string>
-    <string name="power_usage_level_and_status">%1$s - %2$s</string>
     <string name="power_usage_list_summary">Mức sử dụng ứng dụng kể từ khi sạc đầy (cách đây ^1)</string>
     <string name="power_usage_list_summary_device">Sử dụng thiết bị kể từ khi sạc đầy (^1 trước)</string>
     <string name="power_usage_not_available">Không có dữ liệu sử dụng pin.</string>
@@ -11649,7 +11614,6 @@
     <string name="preference_key_brightness_level">Độ sáng</string>
     <string name="preference_of_system_locale_summary">Mặc định hệ thống</string>
     <string name="preference_of_system_locale_title">Ngôn ngữ hệ thống</string>
-    <string name="preference_summary_default_combination">%1$s / %2$s</string>
     <string name="preference_toggle_nfc_dnd_mode_summary">"Không nhận bất kỳ thông báo nào về thẻ NFC không xác định"</string>
     <string name="preferred_app_settings">Mặc định</string>
     <string name="preferred_app_settings_default">Mặc định</string>
@@ -11756,7 +11720,6 @@
     <string name="print_failed_state_title_template">Lỗi máy in %1$s</string>
     <string name="print_feature_state_off">Tắt</string>
     <string name="print_feature_state_on">Bật</string>
-    <string name="print_job_summary">"%1$s %2$s"</string>
     <string name="print_jobs_summary">{count, plural, =1 {1 tác vụ in} other {# tác vụ in} }</string>
     <string name="print_menu_item_add_printer">Thêm máy in</string>
     <string name="print_menu_item_add_printers">Thêm máy in</string>
@@ -13746,11 +13709,9 @@
     <string name="serve_assistant">Thông báo</string>
     <string name="server_name_title">Tên máy chủ</string>
     <string name="service_background_processes">Còn trống %1$s</string>
-    <string name="service_client_name">%1$s</string>
     <string name="service_foreground_processes">Đã sử dụng %1$s</string>
     <string name="service_manage">Thiết lập</string>
     <string name="service_manage_description">%1$s: hiện đang được sử dụng. Nhấn vào Cài đặt để kiểm soát.</string>
-    <string name="service_process_name">%1$s</string>
     <string name="service_restarting">Đang khởi động lại</string>
     <string name="service_started_by_app">Được khởi chạy bởi ứng dụng.</string>
     <string name="service_stop">Dừng</string>
@@ -14185,8 +14146,6 @@
     <string name="six_digit_password">Mã PIN %1$d chữ số</string>
     <string name="size_byte">B</string>
     <string name="size_compat">Căn giữa</string>
-    <string name="size_compat1">%1$d:%2$d</string>
-    <string name="size_compat2">%1$d:%2$d</string>
     <string name="size_embedded">Cửa sổ song song</string>
     <string name="size_full">Toàn màn hình</string>
     <string name="size_fullscreen">Toàn màn hình</string>
@@ -14194,7 +14153,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_anyway_button_label">Vẫn bỏ qua</string>
     <string name="skip_label">Bỏ qua</string>
@@ -14980,7 +14938,6 @@
     <string name="sud_qrcode_pause_animation">tạm dừng ảnh động</string>
     <string name="sud_qrcode_resume_animation">tiếp tục ảnh động</string>
     <string name="sud_setup_progress_indicator_icon_description">Chỉ báo tiến trình thiết lập</string>
-    <string name="sud_setup_progress_percentage">%1$s%%</string>
     <string name="sud_skip_button_label">Bỏ qua</string>
     <string name="suggest_unrestrict_max_aspect_ratio_title">Các ứng dụng này hoạt động tốt nhất ở chế độ toàn màn hình</string>
     <string name="suggested_app_locales_title">Ngôn ngữ gợi ý</string>
@@ -15002,18 +14959,15 @@
     <string name="suggestions_title_v2">Đề xuất cho bạn</string>
     <string name="sum_carrier_select">Chọn nhà cung cấp dịch vụ mạng</string>
     <string name="summary_add_satellite_setting">Tìm hiểu thêm</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_divider_text">", "</string>
     <string name="summary_empty" />
     <string name="summary_err_backup_encrypting">Đăng nhập vào Tài khoản Mi.</string>
     <string name="summary_err_backup_no_network">Không thể kết nối mạng</string>
     <string name="summary_err_restore_encrypting">Không thể khôi phục. Đảm bảo bản sao lưu này được tạo ra bằng Tài khoản Mi của bạn.</string>
     <string name="summary_err_restore_no_network">Không thể kết nối mạng</string>
-    <string name="summary_font_size">%1$s</string>
     <string name="summary_font_size_v2">Điều chỉnh kích thước văn bản, hình ảnh và biểu tượng</string>
     <string name="summary_placeholder" />
     <string name="summary_quick_control_all_devices">Hiển thị các điều khiển cho TV, loa và ô tô ở gần trong Trung tâm điều khiển</string>
-    <string name="summary_range_symbol_combination">%1$s - %2$s</string>
     <string name="summary_range_verbal_combination">%1$s đến %2$s</string>
     <string name="summary_satellite_connection_guide">Điện thoại của bạn sẽ tự động kết nối với vệ tinh. Để có kết nối tốt nhất, hãy giữ tầm nhìn thông thoáng lên bầu trời.</string>
     <string name="summary_satellite_connection_guide_for_manual_type">Nếu bạn không có mạng di động, bạn sẽ thấy tùy chọn sử dụng nhắn tin qua vệ tinh.</string>
@@ -15104,7 +15058,6 @@
     <string name="supervision_recovery_email_added">Đã thêm email khôi phục</string>
     <string name="supervision_recovery_email_updated">Đã cập nhật email khôi phục</string>
     <string name="supervision_recovery_email_verified">Đã xác minh email khôi phục</string>
-    <string name="supervision_remaining_supported_apps_count">+%d</string>
     <string name="supervision_role_holder_warning">"%1$s sẽ quản lý và giám sát thiết bị này.\n\n%1$s có thể quản lý các chế độ kiểm soát của cha mẹ, chẳng hạn như chặn ứng dụng và giới hạn nội dung."</string>
     <string name="supervision_set_up_pin_preference_title">Thiết lập mã PIN cho chế độ kiểm soát của cha mẹ</string>
     <string name="supervision_settings_summary">Hạn chế nội dung &amp; các giới hạn khác</string>
@@ -17142,7 +17095,6 @@
     <string name="wifi_calling_off_explanation_2" />
     <string name="wifi_calling_pref_managed_by_carrier">Cài đặt quản lý bởi nhà cung cấp</string>
     <string name="wifi_calling_roaming_mode_dialog_title">Ưu tiên roaming</string>
-    <string name="wifi_calling_roaming_mode_summary">%1$s</string>
     <string name="wifi_calling_roaming_mode_title">Ưu tiên roaming</string>
     <string name="wifi_calling_settings_activation_instructions">Kích hoạt Gọi qua Wi-Fi</string>
     <string name="wifi_calling_settings_title">Gọi qua WLAN</string>
@@ -18139,7 +18091,6 @@
     <string name="zen_mode_all_visual_interruptions">Tắt</string>
     <string name="zen_mode_allow_all_notifications">Cho phép tất cả thông báo</string>
     <string name="zen_mode_always">Luôn luôn</string>
-    <string name="zen_mode_and_condition">%1$s. %2$s</string>
     <string name="zen_mode_app_set_behavior">"Không thể thay đổi các cài đặt này ngay bây giờ. Một ứng dụng (%1$s) đã tự động bật Không làm phiền với hành vi tùy chỉnh."</string>
     <string name="zen_mode_apps_all_apps">Tất cả</string>
     <string name="zen_mode_apps_bypassing_list_count">%d thêm</string>
@@ -18212,7 +18163,6 @@
     <string name="zen_mode_calls_footer">Để đảm bảo các cuộc gọi được phép phát ra âm thanh, hãy kiểm tra xem thiết bị đã được đặt ở chế độ rung hay chưa</string>
     <string name="zen_mode_calls_header">Cuộc gọi có thể gây gián đoạn</string>
     <string name="zen_mode_calls_list">cuộc gọi</string>
-    <string name="zen_mode_calls_summary_one">%1$s</string>
     <string name="zen_mode_calls_summary_two">%1$s và %2$s</string>
     <string name="zen_mode_calls_title">Cuộc gọi</string>
     <string name="zen_mode_choose_rule_type">Chọn loại lịch trình</string>
@@ -18270,7 +18220,6 @@
     <string name="zen_mode_events_summary">Từ các sự kiện lịch sắp tới</string>
     <string name="zen_mode_events_title">Cho phép sự kiện</string>
     <string name="zen_mode_forever">Cho đến khi bạn tắt</string>
-    <string name="zen_mode_format_status_and_trigger">%1$s • %2$s</string>
     <string name="zen_mode_from_all_conversations">Tất cả cuộc trò chuyện</string>
     <string name="zen_mode_from_all_conversations_second">tất cả cuộc trò chuyện</string>
     <string name="zen_mode_from_anyone">Bất kỳ ai</string>
@@ -18337,7 +18286,6 @@
     <string name="zen_mode_people_repeat_callers">Người gọi lặp lại có thể làm gián đoạn</string>
     <string name="zen_mode_people_some">Một số người có thể làm gián đoạn</string>
     <string name="zen_mode_phone_calls">Cuộc gọi</string>
-    <string name="zen_mode_plus_n_items">+%d</string>
     <string name="zen_mode_priority_settings_title">Chỉ cho phép ưu tiên</string>
     <string name="zen_mode_qs_set_behavior">"Không thể thay đổi các cài đặt này ngay lúc này. Chế độ Không làm phiền đã được bật thủ công với hành vi tùy chỉnh."</string>
     <string name="zen_mode_reminders">Nhắc nhở</string>
@@ -18372,7 +18320,6 @@
     <string name="zen_mode_rule_not_found_text">Không tìm thấy quy tắc.</string>
     <string name="zen_mode_rule_rename_button">Đổi tên</string>
     <string name="zen_mode_rule_summary_enabled_combination">Bật / %1$s</string>
-    <string name="zen_mode_rule_summary_provider_combination">"%1$s %2$s"</string>
     <string name="zen_mode_rule_type">Loại quy tắc</string>
     <string name="zen_mode_rule_type_unknown">Không xác định</string>
     <string name="zen_mode_schedule_alarm_summary">Lịch trình sẽ tắt khi báo thức reo</string>
@@ -18441,7 +18388,6 @@
     <string name="zen_mode_summary_alarms_only_by_time">Chuyển sang chỉ báo thức cho đến %1$s</string>
     <string name="zen_mode_summary_alarms_only_indefinite">Chuyển sang chỉ báo thức vô thời hạn</string>
     <string name="zen_mode_summary_always">Chuyển sang luôn làm gián đoạn</string>
-    <string name="zen_mode_summary_combination">%1$s: %2$s</string>
     <string name="zen_mode_system">Âm thanh chạm</string>
     <string name="zen_mode_system_list">âm thanh chạm</string>
     <string name="zen_mode_system_list_first">Âm thanh chạm</string>
@@ -18511,12 +18457,10 @@
     <string name="zone_auto_title">Đặt múi giờ tự động</string>
     <string name="zone_auto_title_summary">Đặt tự động dựa trên mạng di động gần bạn</string>
     <string name="zone_change_to_from_dst">%1$s bắt đầu lúc %2$s.</string>
-    <string name="zone_info_exemplar_location_and_offset">%1$s (%2$s)</string>
     <string name="zone_info_footer">Sử dụng %1$s. %2$s bắt đầu lúc %3$s.</string>
     <string name="zone_info_footer_first_sentence">Sử dụng %1$s. %2$s</string>
     <string name="zone_info_footer_no_dst">Sử dụng %1$s. Không áp dụng giờ mùa hè</string>
     <string name="zone_info_footer_second_sentence">%1$s bắt đầu vào %2$s.</string>
-    <string name="zone_info_offset_and_name">%2$s (%1$s)</string>
     <string name="zone_list_menu_sort_alphabetically">Sắp xếp theo thứ tự alphabet</string>
     <string name="zone_list_menu_sort_by_timezone">Sắp xếp theo múi giờ</string>
     <string name="zone_menu_by_offset">Chọn theo độ lệch UTC</string>

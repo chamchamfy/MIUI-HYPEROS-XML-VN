@@ -622,7 +622,6 @@
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển về tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -634,7 +633,6 @@
     <string name="mtrl_picker_out_of_range">Nằm ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn dải ô</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -887,7 +885,6 @@
     <string name="phone_calling">Quay số</string>
     <string name="phone_driving_mode_default_music_title">Chưa có thông tin bài hát</string>
     <string name="phone_empty_call_log">Đơn vị này hiện không có bản ghi cuộc gọi. Nếu muốn gọi điện, bạn chỉ cần nói "Gọi cho bố"</string>
-    <string name="phone_label_with_info">%1$s · %2$s</string>
     <string name="phone_map_nav_tips_title">Chuyển sang điều hướng ô tô?</string>
     <string name="phone_map_switch_car_nav">công tắc</string>
     <string name="phone_no_answered_call_log">Đơn vị này chưa nhận được cuộc gọi nào</string>
@@ -1106,7 +1103,6 @@
     <string name="start_record_txt_text">bắt đầu</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="success_note_text">Tuyệt vời, quá trình ghi âm đã hoàn tất!</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday_shortest">Cn</string>
     <string name="sunday_short">Cn</string>
     <string name="sunday">Chủ nhật</string>

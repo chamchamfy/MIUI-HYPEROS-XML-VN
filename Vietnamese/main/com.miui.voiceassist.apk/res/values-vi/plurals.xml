@@ -29,10 +29,6 @@
         <item quantity="one">%d phút trước</item>
         <item quantity="other">%d phút trước</item>
     </plurals>
-    <plurals name="choose_witch">
-        <item quantity="one">%d</item>
-        <item quantity="other">%d</item>
-    </plurals>
     <plurals name="half_hour_ago">
         <item quantity="other">Nửa giờ trước</item>
     </plurals>

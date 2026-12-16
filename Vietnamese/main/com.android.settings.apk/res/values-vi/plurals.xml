@@ -644,10 +644,6 @@
         <item quantity="one">%d bit/mẫu</item>
         <item quantity="other">%d bit/mẫu</item>
     </plurals>
-    <plurals name="string_int">
-        <item quantity="one">%d</item>
-        <item quantity="other">%d</item>
-    </plurals>
     <plurals name="string_int_hour">
         <item quantity="one">%d giờ</item>
         <item quantity="other">%d giờ</item>

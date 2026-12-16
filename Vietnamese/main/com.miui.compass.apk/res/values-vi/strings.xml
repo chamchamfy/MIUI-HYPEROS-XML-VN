@@ -36,7 +36,6 @@
     <string name="allow">Cho phép</string>
     <string name="allowed">Đã cấp</string>
     <string name="altitude_format">%.1f m</string>
-    <string name="altitude_longitude_Degree_format" formatted="false">"%d°%d'%d\""</string>
     <string name="altitude_title">Độ cao</string>
     <string name="altitude_uncalibrate_cancel">Hủy</string>
     <string name="altitude_uncalibrate_msg">"Không thể hiệu chuẩn độ cao một cách chính xác nếu không có GPS hoặc kết nối dữ liệu di động."</string>
@@ -44,7 +43,6 @@
     <string name="altitude_uncalibrate_tip">Dữ liệu chưa được hiệu chuẩn</string>
     <string name="altitude_unit">m</string>
     <string name="am">SA</string>
-    <string name="angle">%.0f</string>
     <string name="app_description_content">"La bàn là ứng dụng hệ thống. Bạn sẽ không thể sử dụng nó để kiểm tra hướng, tọa độ và các chức năng khác sau khi gỡ cài đặt."</string>
     <string name="app_description_title">Gỡ cài đặt Compass?</string>
     <string name="app_label">La bàn</string>
@@ -380,7 +378,6 @@
     <string name="preference_privacy_policy">Xem Chính sách bảo mật</string>
     <string name="preference_privacy_setting">Bảo mật</string>
     <string name="preference_privacy_title">Chính sách bảo mật</string>
-    <string name="pressure">%.1f</string>
     <string name="pressure_format">"%.1f hPa"</string>
     <string name="pressure_title">Áp suất</string>
     <string name="pressure_unit">hPa</string>
@@ -417,7 +414,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">"%1$s, %2$s"</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">Mặt trời</string>
     <string name="sunday_shortest">Mặt trời</string>

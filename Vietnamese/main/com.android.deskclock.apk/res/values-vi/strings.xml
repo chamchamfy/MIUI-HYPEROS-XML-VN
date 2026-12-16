@@ -97,7 +97,6 @@
     <string name="auto_silence_summary">Đặt thời gian sau đó báo thức và bộ đếm thời gian sẽ tắt tiếng</string>
     <string name="auto_silence_title">Tự động tắt tiếng</string>
     <string name="back">Thoát</string>
-    <string name="battery_charging_level">%d%%</string>
     <string name="bedtime">Giờ đi ngủ</string>
     <string name="bedtime_analysis_more">Thêm dữ liệu</string>
     <string name="bedtime_banner_desc">Giấc ngủ đều đặn là quan trọng</string>
@@ -133,7 +132,6 @@
     <string name="bottomsheet_drag_handle_content_description">Thanh kéo</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -148,7 +146,6 @@
     <string name="channel_name_timer">Bộ đếm thời gian</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_theme_app_install">Đảm bảo ứng dụng Chủ đề đã cài đặt trên thiết bị.</string>
     <string name="check_voice_assist_app_version">Cập nhật Mi AI lên phiên bản mới nhất.</string>
     <string name="chinese_day_1">Mùng 1</string>
@@ -396,7 +393,6 @@
     <string name="hour_unit">Giờ +</string>
     <string name="hours">%d giờ</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
-    <string name="index_in_shift_alarms_today">%1$s | %2$s</string>
     <string name="install_news_app_error">Chuyển hướng thất bại</string>
     <string name="install_weather_app_error">"Không thể tải ứng dụng"</string>
     <string name="install_weather_app_loading">Vui lòng đợi một chút…</string>
@@ -415,7 +411,6 @@
     <string name="label_input_hint">Nhập nhãn</string>
     <string name="label_pref_summary">Nhãn</string>
     <string name="lap">Vòng</string>
-    <string name="lap_index">%02d</string>
     <string name="lap_num">Bấm giờ</string>
     <string name="last_step">Quay lại</string>
     <string name="legal_off_day">Ngày lễ công cộng</string>
@@ -443,12 +438,9 @@
     <string name="life_post_wake_up_item_acumu_day_title">Số ngày</string>
     <string name="life_post_wake_up_item_percentage_title">Người hâm mộ Xiaomi phía sau bạn</string>
     <string name="life_post_wake_up_item_time_title">Thời gian thức dậy</string>
-    <string name="life_post_wake_up_percentage_sign">%</string>
     <string name="life_post_wake_up_percentage_title">Người hâm mộ Xiaomi phía sau bạn</string>
     <string name="life_post_wake_up_time_title">Thời gian thức dậy</string>
     <string name="life_post_weather_degree_invalid">--</string>
-    <string name="life_post_weather_description">%1$s, %2$s, %3$s</string>
-    <string name="life_post_weather_description_secondary">%1$s,%2$s,%3$s</string>
     <string name="life_post_weather_invalid">Chạm để lấy thông tin thời tiết</string>
     <string name="life_post_weather_no_network">Kết nối mạng để cập nhật thông tin thời tiết</string>
     <string name="life_post_weather_temperature_centigrade">°</string>
@@ -467,7 +459,6 @@
     <string name="lunar_chinese_holiday_715">Tết Trung Nguyên</string>
     <string name="lunar_chinese_holiday_815">Tết Trung Thu</string>
     <string name="lunar_chinese_holiday_909">Tết Trùng Cửu</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="material_clock_display_divider">:</string>
     <string name="material_clock_toggle_content_description">Chọn AM hoặc PM</string>
     <string name="material_hour_24h_suffix">%1$s giờ</string>
@@ -493,18 +484,6 @@
     <string name="menu_item_sort_by_name">Sắp xếp theo tên</string>
     <string name="midnight">Đêm</string>
     <string name="minute">1 phút</string>
-    <string name="minute_spinner_fifteen">%d</string>
-    <string name="minute_spinner_fifty">%d</string>
-    <string name="minute_spinner_fifty_five">%d</string>
-    <string name="minute_spinner_five" formatted="false">%d%d</string>
-    <string name="minute_spinner_forty">%d</string>
-    <string name="minute_spinner_forty_five">%d</string>
-    <string name="minute_spinner_ten">%d</string>
-    <string name="minute_spinner_thirty">%d</string>
-    <string name="minute_spinner_thirty_five">%d</string>
-    <string name="minute_spinner_twenty">%d</string>
-    <string name="minute_spinner_twenty_five">%d</string>
-    <string name="minute_spinner_zero" formatted="false">%d%d</string>
     <string name="minutes">%d phút</string>
     <string name="miuix_access_state_desc">Đã chọn</string>
     <string name="miuix_accessibility_title">Tiêu đề</string>
@@ -674,7 +653,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -682,10 +660,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -696,7 +672,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -745,7 +720,6 @@
     <string name="other_settings">Cài đặt bổ sung</string>
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
     <string name="pause">Tạm dừng</string>
-    <string name="percentage_sign">%</string>
     <string name="permission_desc">Chi tiết quyền</string>
     <string name="permission_granted">Đã cấp</string>
     <string name="permission_rejected">Chưa cấp</string>
@@ -765,11 +739,6 @@
     <string name="remark_hint">Nhập nhãn</string>
     <string name="remind_ringtone">Nhạc chuông</string>
     <string name="repeat_count">Số lần</string>
-    <string name="repeat_count_value_five_new">%d</string>
-    <string name="repeat_count_value_one_new">%d</string>
-    <string name="repeat_count_value_ten_new">%d</string>
-    <string name="repeat_count_value_three_new">%d</string>
-    <string name="repeat_count_value_two_new">%d</string>
     <string name="repeat_type">Lặp lại</string>
     <string name="reset">Đặt lại</string>
     <string name="rest">Nghỉ ngơi</string>
@@ -787,8 +756,6 @@
     <string name="ringtone_permission_still_denied_toast">Cấp quyền trước</string>
     <string name="ringtone_weather">Báo thức thời tiết</string>
     <string name="ringtone_week">Báo thức thiên nhiên</string>
-    <string name="ruler_view_text" formatted="false">%d%d</string>
-    <string name="ruler_view_text_one">%d</string>
     <string name="saturday">Thứ bảy</string>
     <string name="saturday_short">Thứ 7</string>
     <string name="saturday_shortest">Th 7</string>
@@ -816,7 +783,6 @@
     <string name="settings">Cài đặt</string>
     <string name="shift_alarm">Báo thức ca làm việc</string>
     <string name="shift_alarm_duration">Chu kỳ</string>
-    <string name="shift_alarm_info">%1$s, %2$s</string>
     <string name="shift_alarm_start_time">Bắt đầu</string>
     <string name="shift_information">Lịch ca làm việc</string>
     <string name="shortcut_new_alarm">Đặt báo thức</string>
@@ -835,7 +801,6 @@
     <string name="shutdown_alarm_title">Báo thức khi tắt máy</string>
     <string name="side_sheet_accessibility_pane_title">Bảng bên</string>
     <string name="silent_alarm_summary">Im lặng</string>
-    <string name="skip_alarm_date_format">%1$s (%2$s)</string>
     <string name="skip_alarm_once_hint">Tắt một lần vào %s</string>
     <string name="sleep_analysis">Thống kê</string>
     <string name="sleep_analysis_chart_date_format">dd/MM</string>
@@ -847,8 +812,6 @@
     <string name="sleep_duration_no_data">Chưa có đủ dữ liệu</string>
     <string name="sleep_duration_recommendation">Hầu hết mọi người cần ngủ từ 7 đến 9 giờ mỗi ngày</string>
     <string name="sleep_duration_recommendation_new" formatted="false">Hầu hết mọi người cần từ %d đến %d giờ ngủ mỗi đêm</string>
-    <string name="sleep_duration_text">%1$s %2$s</string>
-    <string name="sleep_duration_text_avg">%1$s %2$s</string>
     <string name="sleep_no_disturbance">Chế độ Không làm phiền</string>
     <string name="sleep_no_disturbance_desc">Chuyển sang chế độ Không làm phiền cho đến khi bạn thức dậy</string>
     <string name="sleep_no_record_text">Bắt đầu theo dõi giấc ngủ của bạn để xem thống kê</string>
@@ -861,7 +824,6 @@
     <string name="sleep_record_no_data">Thống kê của bạn sẽ xuất hiện ở đây sau khi Xiaomi Health phân tích đủ dữ liệu</string>
     <string name="sleep_remind">Nhắc giờ đi ngủ</string>
     <string name="sleep_time">Ngủ say</string>
-    <string name="sleep_wake_time">%1$s-%2$s</string>
     <string name="slider_text">Trượt lên để tắt</string>
     <string name="slider_text_new">Vuốt lên để dừng</string>
     <string name="snooze_alarm_alert">Báo động lặp lại cho đến %s</string>
@@ -872,22 +834,10 @@
     <string name="snooze_count_entries_ten">%d lần</string>
     <string name="snooze_count_entries_three">%d lần</string>
     <string name="snooze_count_entries_two">%d lần</string>
-    <string name="snooze_count_values_five">%d</string>
-    <string name="snooze_count_values_one">%d</string>
-    <string name="snooze_count_values_ten">%d</string>
-    <string name="snooze_count_values_three">%d</string>
-    <string name="snooze_count_values_two">%d</string>
     <string name="snooze_duration">Tạm hoãn</string>
     <string name="snooze_duration_count">Số lần tạm hoãn</string>
     <string name="snooze_duration_title">Tạm hoãn</string>
     <string name="snooze_duration_value">Khoảng cách (phút)</string>
-    <string name="snooze_duration_value_fifteen_new">%d</string>
-    <string name="snooze_duration_value_five_new">%d</string>
-    <string name="snooze_duration_value_one_new">%d</string>
-    <string name="snooze_duration_value_ten_new">%d</string>
-    <string name="snooze_duration_value_thirty_new">%d</string>
-    <string name="snooze_duration_value_twenty_five_new">%d</string>
-    <string name="snooze_duration_value_twenty_new">%d</string>
     <string name="snooze_interval_entries_fifteen">%d phút</string>
     <string name="snooze_interval_entries_five">%d phút</string>
     <string name="snooze_interval_entries_one">%d phút</string>
@@ -895,13 +845,6 @@
     <string name="snooze_interval_entries_thirty">%d phút</string>
     <string name="snooze_interval_entries_twenty">%d phút</string>
     <string name="snooze_interval_entries_twenty_five">%d phút</string>
-    <string name="snooze_interval_values_fifteen">%d</string>
-    <string name="snooze_interval_values_five">%d</string>
-    <string name="snooze_interval_values_one">%d</string>
-    <string name="snooze_interval_values_ten">%d</string>
-    <string name="snooze_interval_values_thirty">%d</string>
-    <string name="snooze_interval_values_twenty">%d</string>
-    <string name="snooze_interval_values_twenty_five">%d</string>
     <string name="solar_chinese_holiday_1001">Quốc khánh</string>
     <string name="solar_chinese_holiday_101">Tết Dương lịch</string>
     <string name="solar_chinese_holiday_1031">Đêm Halloween</string>
@@ -971,7 +914,6 @@
     <string name="stopwatch_running_format_nomal">Vòng %d</string>
     <string name="stopwatch_running_notification">Đồng hồ bấm giờ</string>
     <string name="stopwatch_title">Đồng hồ bấm giờ</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -1033,10 +975,6 @@
     <string name="time_picker_label_minute">M</string>
     <string name="time_picker_label_second">Giây</string>
     <string name="time_settings">Cài đặt đồng hồ</string>
-    <string name="time_view" formatted="false">%02d:%02d.%02d</string>
-    <string name="time_view_with_hour" formatted="false">%02d:%02d:%02d.%02d</string>
-    <string name="time_view_with_hour_span" formatted="false">%02d:%02d:%02d%02d</string>
-    <string name="time_view_with_span" formatted="false">%02d:%02d%02d</string>
     <string name="timer_alarm_cancel_pad">Chạm vào màn hình để tắt báo thức</string>
     <string name="timer_alarm_dot_matrix_label">HẸN GIỜ</string>
     <string name="timer_alert_alert_silenced">Hẹn giờ im lặng sau %1$s.</string>
@@ -1065,7 +1003,6 @@
     <string name="timer_desc_use_brush_teeth">Đánh răng</string>
     <string name="timer_desc_use_facial_mask">Mặt nạ</string>
     <string name="timer_desc_use_sleep">Ngủ</string>
-    <string name="timer_display" formatted="false">%02d:%02d:%02d</string>
     <string name="timer_end_island">Đã dừng bộ đếm thời gian</string>
     <string name="timer_end_time">Bộ đếm thời gian sẽ dừng lúc %s</string>
     <string name="timer_end_time_format">HH:mm MMM dd</string>
@@ -1095,7 +1032,6 @@
     <string name="timer_title">Bộ đếm thời gian</string>
     <string name="timezone_exist_error_message">"Bạn đã đang hiển thị múi giờ đó"</string>
     <string name="timezone_null_massage">Chưa có gì ở đây</string>
-    <string name="timezone_search_zero">%d</string>
     <string name="today">Hôm nay</string>
     <string name="tomorrow">Ngày mai</string>
     <string name="tuesday">Thứ ba</string>
@@ -1131,9 +1067,6 @@
     <string name="volume_button_setting_desc">Gán chức năng cho nút Nguồn và nút Tăng/Giảm âm lượng</string>
     <string name="volume_button_setting_summary">Cài đặt chức năng phím âm lượng khi báo thức</string>
     <string name="volume_button_setting_title">Nút âm lượng</string>
-    <string name="volume_button_setting_values1">%d</string>
-    <string name="volume_button_setting_values2">%d</string>
-    <string name="volume_button_setting_values3">%d</string>
     <string name="wake_up_alert">Báo thức</string>
     <string name="wake_up_alert_desc">Phát âm thanh báo thức vào giờ thức dậy</string>
     <string name="wake_up_ringtone">Nhạc chuông báo thức</string>
@@ -1158,7 +1091,6 @@
     <string name="worldclock_resident_city_text_detail">Đồng hồ đôi đang bật</string>
     <string name="worldclock_search_city">Chọn thành phố</string>
     <string name="worldclock_second_time">Thời gian trong %s</string>
-    <string name="worldclock_second_time_new">%s</string>
     <string name="worldclock_title">Đồng hồ</string>
     <string name="worldclock_world_time">Múi giờ</string>
     <string name="worldcolock_date_display_prefix">Hiện tại:</string>

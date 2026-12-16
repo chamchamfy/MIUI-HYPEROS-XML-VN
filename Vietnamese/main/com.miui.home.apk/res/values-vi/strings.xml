@@ -244,7 +244,6 @@
     <string name="buffering">Đang tải…</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -279,7 +278,6 @@
     <string name="change_wallpaper">Thay đổi</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_result_title">Kết quả kiểm tra-%s</string>
     <string name="checked_database_list_title">Kiểm tra danh sách cơ sở dữ liệu</string>
     <string name="children_folder_title">Trẻ em</string>
@@ -738,8 +736,6 @@
     <string name="layout_guide_tip_title">Bạn có thể quay lại bố trí ban đầu bằng một chạm</string>
     <string name="layout_guide_title">Cách xóa Ngăn ứng dụng</string>
     <string name="layout_preview_apply">Áp dụng</string>
-    <string name="layout_preview_button_description">%1$d×%2$d</string>
-    <string name="layout_preview_button_ui_display">%1$d×%2$d</string>
     <string name="layout_preview_cancel">Hủy</string>
     <string name="layout_upgrade_toast_button">Đã hiểu</string>
     <string name="layout_upgrade_toast_message">Bố cục Màn hình chính của bạn đã được cập nhật bởi thuật toán động mới của chúng tôi. Các hàng và cột trên Màn hình chính đã được điều chỉnh để cung cấp không gian linh hoạt hơn và cải thiện khả năng hiển thị các thành phần.</string>
@@ -761,7 +757,6 @@
     <string name="lock_screen_success_message">Đã áp dụng làm màn hình khóa</string>
     <string name="lock_screen_wallpaper">Hình nền màn hình khóa</string>
     <string name="lunar_chinese_holiday_815">Tết Trung Thu</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="maml_download_dialog_cancel_text">Chờ Wi-Fi</string>
     <string name="maml_download_dialog_cancel_text_china">Chờ WLAN</string>
     <string name="maml_download_dialog_checkbox_text">"Không hiển thị lại trong %d phút"</string>
@@ -936,7 +931,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -944,10 +938,8 @@
     <string name="mtrl_picker_announce_current_selection_none">không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -958,7 +950,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng thời gian</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1085,7 +1076,6 @@
     <string name="ota_layout_adjustment_button_text">Tôi biết</string>
     <string name="out_of_space">Màn hình chính này không còn đủ chỗ</string>
     <string name="pa_need_download_talkback">"\"%s\" chưa được tải xuống"</string>
-    <string name="pair_icon_name">%1$s | %2$</string>
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
     <string name="perfect_icons_switch_summary">Dựng hiệu ứng trên biểu tượng ứng dụng bên thứ ba</string>
     <string name="perfect_icons_switch_title">Hiệu ứng biểu tượng toàn bộ</string>
@@ -1347,7 +1337,6 @@
     <string name="status_paused">Đã tạm dừng</string>
     <string name="status_pending">Đang chờ</string>
     <string name="suggestions">Kiến nghị</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">Chủ Nhật</string>

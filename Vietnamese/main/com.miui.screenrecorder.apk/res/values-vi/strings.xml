@@ -415,7 +415,6 @@
     <string name="stop_recording">Dừng ghi hình</string>
     <string name="storage_location">Bộ nhớ</string>
     <string name="storage_location_summary">Chọn tùy chọn bộ nhớ mong muốn</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -466,7 +465,6 @@
     <string name="time_picker_dialog_title">Đặt giờ</string>
     <string name="time_picker_label_hour">H</string>
     <string name="time_picker_label_minute">M</string>
-    <string name="timer_format">%s</string>
     <string name="to_open">Cài đặt</string>
     <string name="today">Hôm nay</string>
     <string name="tomorrow">Ngày mai</string>

@@ -83,7 +83,6 @@
     <string name="call_notification_screening_text">Lọc cuộc gọi đến</string>
     <string name="character_counter_content_description">Đã nhập %1$d trên %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -429,7 +428,6 @@
     <string name="miui_guide_dialog_button_positive_text">Tôi biết</string>
     <string name="miui_guide_dialog_message">Âm thanh phương tiện (nhạc, video, v.v.) sẽ vẫn được phát trong chế độ Im lặng. Bạn có thể thay đổi trong Cài đặt.</string>
     <string name="miui_ringer_count_down">Đếm ngược</string>
-    <string name="miui_ringer_count_down_time">%s</string>
     <string name="miui_ringer_standard">Im lặng</string>
     <string name="miui_ringer_standard_description">Tắt chuông cuộc gọi đến và thông báo</string>
     <string name="miui_ringer_status_close">Tắt</string>
@@ -573,7 +571,6 @@
     <string name="mtrl_picker_confirm">OK</string>
     <string name="mtrl_picker_date_header_title">Chọn một Ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -783,14 +780,11 @@
     <string name="state_video_cast">Truyền video qua Xiaomi Smart Play</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_bar_setting_title">Trung tâm điều khiển &amp; thanh trạng thái</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
     <string name="super_volume_initial_remind_toast">Tăng âm lượng đang bật. Thiết bị của bạn có thể nóng lên và tiêu thụ nhiều năng lượng hơn.</string>
     <string name="super_volume_nearly_full_toast">Tăng âm lượng đang bật</string>
-    <string name="super_volume_text">200%</string>
-    <string name="super_volume_text_percent">%</string>
     <string name="super_volume_toast">Tăng âm lượng đang bật</string>
     <string name="switch_bar_off">Tắt</string>
     <string name="switch_bar_on">Bật</string>

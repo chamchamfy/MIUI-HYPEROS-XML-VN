@@ -49,7 +49,6 @@
   <string name="download_info_start_deleted_tasks">Xóa tệp đã tải xuống</string>
   <string name="download_no_application">Không có ứng dụng nào hỗ trợ định dạng này</string>
   <string name="download_no_application_title">Không thể mở tệp</string>
-  <string name="download_percent">%d%%</string>
   <string name="download_queued">Trong hàng đợi</string>
   <string name="download_remaining">Còn %s</string>
   <string name="download_running">Đang xử lý</string>
@@ -64,7 +63,6 @@
   <string name="downloading_empty">Trống</string>
   <string name="editmode_menu_delete">Xóa</string>
   <string name="enter_garbage_clean">Dọn dẹp bộ nhớ trong.</string>
-  <string name="fileSizeSuffix">%1$s %2$s</string>
   <string name="gigabyteShort">GB</string>
   <string name="insufficient_space">Không đủ bộ nhớ</string>
   <string name="kilobyteShort">KB</string>

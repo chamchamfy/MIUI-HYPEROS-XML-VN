@@ -426,7 +426,6 @@
     <string name="analyzer_network_retry_kill_process"><u>Buộc dừng tiến trình hiện tại</u></string>
     <string name="analyzer_network_retry_reopen">. Sau đó, bắt đầu gỡ lỗi lại.</string>
     <string name="analyzer_notice_copy_success">Sao chép thành công</string>
-    <string name="analyzer_notice_min_warn_error_message_tips">%1$s, %2$s</string>
     <string name="analyzer_outer_view_warning">Quá nhiều view được vẽ ra ngoài màn hình. Hãy sử dụng tải lười.</string>
     <string name="analyzer_outer_view_warning_toast">Quá nhiều view nằm ngoài màn hình (đánh dấu màu xanh).</string>
     <string name="analyzer_page_switch_time">Thời gian trang</string>
@@ -680,7 +679,6 @@
     <string name="calculate_price_default_error">Lỗi tính giá, vui lòng thử lại sau</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="cancel">Hủy</string>
     <string name="cancel_msg_sub_fail">Không thể hoàn tất yêu cầu. Vui lòng thử lại.</string>
     <string name="cancel_msg_sub_success">Bạn đã hủy đăng ký %s. Đăng ký lại trong Cài đặt &gt; Đăng ký thông báo.</string>
@@ -691,7 +689,6 @@
     <string name="change_password">Thay đổi mật khẩu</string>
     <string name="character_counter_content_description">Đã nhập %1$d trên %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinapay_pay_result_title">Kết quả thanh toán từ SDK UnionPay:</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
@@ -855,7 +852,6 @@
     <string name="custom_more_menu_item_restart_title">Bắt đầu lại</string>
     <string name="custom_more_menu_item_settings_title">Cài đặt</string>
     <string name="custom_more_menu_item_share_title">Chia sẻ</string>
-    <string name="customize_loading_text">%1$s %2$s %3$s</string>
     <string name="customize_loading_text_prefix">Đang tải</string>
     <string name="customize_loading_text_suffix">(Kích thước: %1$s MB)</string>
     <string name="darkModeSetting">Cài đặt chế độ tối</string>
@@ -1938,11 +1934,9 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1954,7 +1948,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi ngày</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -2389,7 +2382,6 @@
     <string name="protocal_dialog_confirm">Đồng ý</string>
     <string name="protocal_dialog_title">Lưu ý</string>
     <string name="ps_camera_roll">Phim máy ảnh</string>
-    <string name="ps_camera_roll_num">%1$s (%2$d)</string>
     <string name="ps_cancel">Hủy</string>
     <string name="ps_completed">Đã hoàn thành</string>
     <string name="ps_confirm">Xác nhận</string>
@@ -2411,7 +2403,6 @@
     <string name="ps_photograph">Chụp ảnh</string>
     <string name="ps_please_select">Vui lòng chọn</string>
     <string name="ps_preview">Xem trước</string>
-    <string name="ps_preview_image_num">%1$d/%2$d</string>
     <string name="ps_preview_num">Xem trước (%1$d)</string>
     <string name="ps_prompt">Thông báo</string>
     <string name="ps_prompt_image_content">Bạn có muốn lưu ảnh vào điện thoại không?</string>
@@ -2684,7 +2675,6 @@
     <string name="subscribe_dialog_keep_chioce">Ghi nhớ lựa chọn của tôi</string>
     <string name="subscribe_dialog_request">%s yêu cầu gửi các loại thông báo sau:</string>
     <string name="subscribed_games">Đăng ký trò chơi nhanh</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -2900,7 +2890,6 @@
     <string name="swanapp_hover_dialog_title">Quyền cửa sổ nổi hệ thống chưa được bật</string>
     <string name="swanapp_icon_next_to_title">Biểu tượng</string>
     <string name="swanapp_image_pages">%1$d ảnh</string>
-    <string name="swanapp_launch_err_toast_format">"%1$s\n(%2$s)"</string>
     <string name="swanapp_left_back_icon">Nút quay lại</string>
     <string name="swanapp_loading">Đang đệm...</string>
     <string name="swanapp_local_debug_running">Đang thực hiện gỡ lỗi trên thiết bị thật...</string>
@@ -2985,8 +2974,6 @@
     <string name="swanapp_tip_title">Nhật ký khởi động bất thường</string>
     <string name="swanapp_video_brightness">Điều chỉnh độ sáng</string>
     <string name="swanapp_video_click_retry">Nhấn để thử lại</string>
-    <string name="swanapp_video_duration">%1$s:%2$s</string>
-    <string name="swanapp_video_duration_hour">%1$s:%2$s:%3$s</string>
     <string name="swanapp_video_error_no_wifi">Không có Wifi, tiếp tục phát bằng mạng di động</string>
     <string name="swanapp_video_network_continue">Tiếp tục phát</string>
     <string name="swanapp_video_network_error">Mạng không ổn định, vui lòng thử lại sau</string>

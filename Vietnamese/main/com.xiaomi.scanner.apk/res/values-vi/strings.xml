@@ -7,7 +7,6 @@
     <string name="Fullmask_mode">Đeo khẩu trang</string>
     <string name="WeChatqr_code_auto_processing">Đang mở WeChat</string>
     <string name="Xiaomi_account_pending_approval">Đang xem xét ứng dụng</string>
-    <string name="abc_action_bar_home_description_format">%1$s, %2$s</string>
     <string name="abc_action_bar_home_description">Về trang chính</string>
     <string name="abc_action_bar_up_description">Vuốt lên</string>
     <string name="abc_action_menu_overflow_description">Thêm tùy chọn</string>
@@ -752,7 +751,6 @@
     <string name="picture_audio_empty">Bạn có thể sử dụng ghi âm hệ thống để ghi lại âm thanh</string>
     <string name="picture_audio_error">Âm thanh bị lỗi</string>
     <string name="picture_audio">Đã từ chối quyền ghi</string>
-    <string name="picture_camera_roll_num">%1$s (%2$d)</string>
     <string name="picture_camera_roll">Thư viện ảnh</string>
     <string name="picture_camera">Quyền truy cập vào máy ảnh hệ thống bị từ chối</string>
     <string name="picture_cancel">Hủy</string>
@@ -792,7 +790,6 @@
     <string name="picture_play_audio">Phát</string>
     <string name="picture_please_select">Vui lòng chọn</string>
     <string name="picture_please">Vui lòng đợi...</string>
-    <string name="picture_preview_image_num">%1$d/%2$d</string>
     <string name="picture_preview_num">Xem trước (%1$d)</string>
     <string name="picture_preview">Xem trước</string>
     <string name="picture_prompt_content">Bạn có muốn lưu lại ảnh?</string>
@@ -960,7 +957,6 @@
     <string name="study_vendor_info">Được cung cấp bởi Master Learner</string>
     <string name="submitting">Đang gửi</string>
     <string name="suggested_submission_success">Gửi phản hồi thành công</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday_shortest">CN</string>
     <string name="sunday_short">CN</string>
     <string name="sunday">Chủ Nhật</string>

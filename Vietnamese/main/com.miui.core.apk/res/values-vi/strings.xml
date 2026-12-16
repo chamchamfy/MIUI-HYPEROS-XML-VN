@@ -215,7 +215,6 @@
     <string name="card_description_annual_peoples">Gương mặt, câu chuyện, địa điểm</string>
     <string name="card_description_annual_pets">Những chiếc đuôi, bàn chân và râu</string>
     <string name="card_description_annual_travel">Những gì bạn thấy trên đường đi</string>
-    <string name="card_description_from_to">%1$s - %2$s</string>
     <string name="card_title_activities">Sự kiện</string>
     <string name="card_title_annual_babys">Cục cưng ở %1$s</string>
     <string name="card_title_annual_events">Các buổi tiệc của tôi ở %1$s</string>
@@ -232,7 +231,6 @@
     <string name="card_title_pastyear_party">Các bữa tiệc năm ngoái</string>
     <string name="card_title_pastyear_sports">Các bài tập năm ngoái</string>
     <string name="card_title_recent_memory">Kỷ niệm gần đây</string>
-    <string name="card_title_somewhere">%1$s</string>
     <string name="card_title_sports">Bài tập</string>
     <string name="card_title_three_month_baby">Thời gian trôi nhanh</string>
     <string name="cast_devices_unavailable_desc">Đảm bảo thiết bị này và máy chiếu được kết nối vào cùng một mạng Wi-Fi</string>
@@ -246,7 +244,6 @@
     <string name="change_to_visible">Khôi phục người này?</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_ignored_content">Xem các mục đã bỏ qua</string>
     <string name="check_phone_error_title">Đồng bộ tắt</string>
     <string name="check_phone_io_error">Không thể kết nối mạng</string>
@@ -582,8 +579,6 @@
     <string name="desc_gallery_widget_editor_text_position_list">Bố cục</string>
     <string name="deselect_all">Bỏ chọn</string>
     <string name="deselect_all_description">Bỏ chọn tất cả</string>
-    <string name="detail_hms">%</string>
-    <string name="detail_ms">%1$02</string>
     <string name="detail_title">Thông tin chi tiết</string>
     <string name="device_storage_space_low_dialog_des">Lưu trữ ảnh và video gốc trên đám mây đồng thời giữ lại các bản sao nhỏ chất lượng cao trên thiết bị này để giải phóng %s dung lượng.</string>
     <string name="device_storage_space_low_dialog_title">Không đủ dung lượng lưu trữ</string>
@@ -623,7 +618,6 @@
     <string name="download_type_thumbnail_subtitle">Ảnh chất lượng cao trông gần như giống hệt ảnh gốc nhưng chiếm ít dung lượng lưu trữ hơn</string>
     <string name="download_type_thumbnail_title">Chất lượng cao</string>
     <string name="download_type_title">Chất lượng tải xuống</string>
-    <string name="downloading_desc">%1$d/%2</string>
     <string name="downloading_dialog_message">Bạn có thể chọn chất lượng của ảnh được tải xuống hoặc tắt tính năng tự động tải xuống trong phần Cài đặt.</string>
     <string name="downloading_title">Đang tải ảnh xuống từ Xiaomi Cloud</string>
     <string name="downloading_title_file">Đang tải mục xuống từ Xiaomi Cloud…</string>
@@ -797,7 +791,6 @@
     <string name="face_name_edit">Chỉnh sửa</string>
     <string name="face_name_input">Nhập tên</string>
     <string name="face_recommend">Đề xuất</string>
-    <string name="face_recommend_group_number">%1$d/%2$d</string>
     <string name="fail_hint">Không thể hoàn tất thao tác</string>
     <string name="fail_reason_migrate">Đang xử lý các mục… Vui lòng đợi một hoặc hai phút rồi thử lại.</string>
     <string name="fail_to_pick_email">Địa chỉ email không hợp lệ</string>
@@ -829,7 +822,6 @@
     <string name="feedback_my_reports">Phản hồi</string>
     <string name="feedback_problem">Báo cáo sự cố</string>
     <string name="feedback_suggest">Gửi đề xuất</string>
-    <string name="fileSizeSuffix">%1$s%2$s</string>
     <string name="file_synced_talkback">Đã đồng bộ hóa với đám mây</string>
     <string name="file_unsynced_talkback">Chưa đồng bộ hóa với đám mây</string>
     <string name="finish_create_baby_album_toast">Đã tạo một Bộ sưu tập cho \"%s\" trong Xiaomi Cloud</string>
@@ -890,7 +882,6 @@
     <string name="fmt_weekday_time">W T</string>
     <string name="fmt_weekday_time_timezone">W T z</string>
     <string name="fmt_weekday_timezone">W z</string>
-    <string name="frame_current_position_talkback">%1$s %2$s %3$s</string>
     <string name="free_view_desc">Chế độ xem 3D</string>
     <string name="friday">Thứ Sáu</string>
     <string name="friday_short">T6</string>
@@ -954,7 +945,6 @@
     <string name="grant_permission_go_and_set">Đặt</string>
     <string name="grant_permission_go_and_set_2">Cài đặt</string>
     <string name="grant_permission_go_and_set_3">Cài đặt</string>
-    <string name="grant_permission_item">\"%s\"</string>
     <string name="grant_permission_manage_storage">Cần có quyền</string>
     <string name="grant_permission_manage_storage_unlock">Mở khóa thiết bị của bạn và cho phép ứng dụng này truy cập tất cả các tệp để có thể xem các mục.</string>
     <string name="grant_permission_shortcut">Cho phép ứng dụng này tạo lối tắt trên Màn hình chính trước.</string>
@@ -1302,7 +1292,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -1310,7 +1299,6 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1324,7 +1312,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng thời gian</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1476,7 +1463,6 @@
     <string name="particulate_matter_not_exceeded">Bình thường</string>
     <string name="particulate_matter_serious_exceeded">Quá cao</string>
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
-    <string name="percent_sign">%</string>
     <string name="perm_payment_dspt">Cho phép ứng dụng thanh toán qua Dịch vụ Mi Pay</string>
     <string name="perm_payment_lab">Thanh toán Mi</string>
     <string name="permdesc_sendSmsNoConfirmation">Ứng dụng có thể gửi tin nhắn SMS mà không cần sự cho phép của bạn. Nhà cung cấp có thể tính phí các tin nhắn này.</string>
@@ -1605,10 +1591,8 @@
     <string name="radar_cloud_image_title">Bản đồ radar</string>
     <string name="radar_cloud_update_time">Trước %1$s</string>
     <string name="realtime_aqi_title">Chỉ số chất lượng không khí</string>
-    <string name="realtime_temperature_transfer">%1$s°/%2$s°</string>
     <string name="recent_album_empty_title">Gần đây chưa thêm ảnh mới</string>
     <string name="recently_deleted">Đã xóa gần đây</string>
-    <string name="recipient_editor_count_format">%d</string>
     <string name="recommanded_face_abandon_tip">Đã xóa khỏi đề xuất</string>
     <string name="recommanded_face_added_tip">Đã thêm vào "%s"</string>
     <string name="recommend_category_title">Lựa chọn của thư viện</string>
@@ -2213,7 +2197,6 @@
     <string name="search_guide_join_text1">%1$s và %2$s</string>
     <string name="search_guideword_hint">Thử tìm kiếm \"%s\"</string>
     <string name="search_hint">Nhấn để tìm kiếm</string>
-    <string name="search_history_content">\"%s\"</string>
     <string name="search_image_result_title">Kết quả tìm kiếm</string>
     <string name="search_input_description">Tìm kiếm</string>
     <string name="search_login_now">Đăng nhập</string>
@@ -2343,7 +2326,6 @@
     <string name="share_album_action_mode_title">Kiểm soát quyền truy cập</string>
     <string name="share_album_add_share_photos">Thêm ảnh được chia sẻ</string>
     <string name="share_album_auto_add_people">Chọn</string>
-    <string name="share_album_baby_age">%1$s</string>
     <string name="share_album_cancel_share">Dừng chia sẻ</string>
     <string name="share_album_change_background">Thay đổi ảnh nền</string>
     <string name="share_album_create_failed">Không thể tạo Bộ sưu tập được chia sẻ</string>
@@ -2456,7 +2438,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$</string>
     <string name="size_tera_byte">TB</string>
     <string name="slideshow_interval_dialog_title">Nhập khoảng thời gian</string>
     <string name="slideshow_interval_invalid">Khoảng thời gian phải từ %1$d đến %2$d giây</string>
@@ -2601,7 +2582,6 @@
     <string name="suggestion_for_yangsha">Tốc độ gió có thể ảnh hưởng đến việc lái xe</string>
     <string name="suggestion_for_yin">Dự kiến tầm nhìn kém</string>
     <string name="suggestion_for_zhongxue">Giữ ấm và lái xe cẩn thận</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">Chủ Nhật</string>
     <string name="sunday_shortest">CN</string>
@@ -2665,8 +2645,6 @@
     <string name="talkback_video_with_time">Video, %s</string>
     <string name="talkback_video_with_time_and_location">Video, %1$s, %2$s</string>
     <string name="tap_to_update_system_app">Nhấn để cập nhật các ứng dụng hệ thống</string>
-    <string name="temperature_unit_C">%1$s℃</string>
-    <string name="temperature_unit_F">%1$s℉</string>
     <string name="terabyteShort">TB</string>
     <string name="text_recognition">Nhận dạng văn bản</string>
     <string name="text_segment">Cắt ảnh</string>
@@ -2837,7 +2815,6 @@
     <string name="update_check_title">Phiên bản hiện tại: %s</string>
     <string name="update_ignore">Bỏ qua phiên bản này</string>
     <string name="update_latest_version">Phiên bản hiện tại đã là mới nhất</string>
-    <string name="update_log_format" formatted="false">%s %s</string>
     <string name="update_network_error">Kiểm tra cài đặt mạng của bạn và thử lại</string>
     <string name="update_new_version">Có bản cập nhật mới</string>
     <string name="update_notification_info">Đang cập nhật dữ liệu trong nền…</string>
@@ -2943,7 +2920,6 @@
     <string name="widget_talkback_custom">Thư viện. Hình ảnh đã chọn.</string>
     <string name="widget_talkback_recommend">Thư viện. Kỷ niệm.</string>
     <string name="wind_direction_no_data">Gió</string>
-    <string name="wind_power">%d</string>
     <string name="wind_unit">%1$skm/h</string>
     <string name="xiaomi_account_not_exists_toast">"Tài khoản Xiaomi không tồn tại"</string>
     <string name="xiaomi_market_sdk_update_dialog_cancel">Để sau</string>

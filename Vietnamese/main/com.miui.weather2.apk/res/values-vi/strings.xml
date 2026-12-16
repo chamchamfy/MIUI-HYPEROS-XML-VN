@@ -257,7 +257,6 @@
     <string name="daily_forcast_no_wind_miles">&lt;19.3mph</string>
     <string name="daily_forcast_weather_transfer">%1$s chuyển %2$s</string>
     <string name="daily_forcast_whirl_wind">Gió lốc</string>
-    <string name="daily_forcast_wind_connect">%2$s %1$s</string>
     <string name="daily_forecast_add_city_add">Theo dõi</string>
     <string name="daily_forecast_add_city_message">Theo dõi thời tiết trên %1$s để xem chi tiết dự báo.</string>
     <string name="daily_forecast_add_city_title">Theo dõi thời tiết trên %1$s</string>
@@ -320,10 +319,8 @@
     <string name="exo_download_failed">Không tải xuống được</string>
     <string name="exo_download_notification_channel_name">Tài nguyên đã tải xuống</string>
     <string name="exo_download_removing">Đang xóa các mục đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mb/s</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_selection_auto">Tự động</string>
     <string name="exo_track_selection_none">Không</string>
     <string name="exo_track_selection_title_audio">Âm thanh</string>
@@ -720,7 +717,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="solar_term_autumn_begins">Lập Thu</string>
     <string name="solar_term_autumn_equinox">Thu Phân</string>
@@ -773,14 +769,11 @@
     <string name="suggestion_for_yangsha">Tốc độ gió có thể ảnh hưởng lái xe</string>
     <string name="suggestion_for_yin">Dự kiến tầm nhìn kém</string>
     <string name="suggestion_for_zhongxue">Giữ ấm và lái xe cẩn thận</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
     <string name="sunrise">Bình minh</string>
     <string name="sunset">Hoàng hôn</string>
-    <string name="temperature_unit_C">%1$s℃</string>
-    <string name="temperature_unit_F">%1$s℉</string>
     <string name="thanku_for_feedback">Cảm ơn phản hồi của bạn, bạn có thể mở lại video thời tiết trong trang cài đặt</string>
     <string name="the_anniversary_of_lifting_martial_law">Kỷ niệm Ngày Thiết quân Luật</string>
     <string name="the_anti_aggression_day">Ngày phản chiến</string>

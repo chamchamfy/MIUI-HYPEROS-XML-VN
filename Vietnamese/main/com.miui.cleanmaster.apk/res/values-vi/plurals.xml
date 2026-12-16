@@ -226,9 +226,6 @@
     <plurals name="wechat_empty_files">
         <item quantity="other">(%1$d tập tin trống)</item>
     </plurals>
-    <plurals name="wechat_video_time_p1">
-        <item quantity="other">%1$s:</item>
-    </plurals>
     <plurals name="whatsapp_delete_files">
         <item quantity="other">Xóa %1$d mục?</item>
     </plurals>

@@ -53,7 +53,6 @@
     <string name="app_cancel">Hủy</string>
     <string name="app_cta_desc">Chào mừng bạn đã sử dụng Cài đặt Xiaomi. Để cung cấp dịch vụ, chúng tôi cần thu thập thông tin liên quan đến việc sử dụng điện thoại của bạn, bao gồm số lần mở khóa màn hình, tên các ứng dụng và thời gian sử dụng để thống kê việc sử dụng màn hình, số lần bật màn hình, thời gian thiết lập chế độ tập trung để thống kê việc sử dụng chế độ tập trung, thời gian nhìn vào màn hình, thời gian nằm và nhìn, thời gian nhìn gần, và thời gian nhìn trong điều kiện ánh sáng yếu để thống kê việc sử dụng mắt của bạn. Dữ liệu này chỉ được sử dụng cục bộ. </string>
     <string name="app_cta_desc_pad">Chào mừng bạn đã sử dụng Cài đặt Xiaomi. Để cung cấp dịch vụ, chúng tôi cần thu thập thông tin liên quan đến việc sử dụng máy tính bảng của bạn, bao gồm số lần mở khóa màn hình, tên các ứng dụng và thời gian sử dụng để thống kê việc sử dụng màn hình, số lần bật màn hình, thời gian thiết lập chế độ tập trung để thống kê việc sử dụng chế độ tập trung, thời gian nhìn vào màn hình, thời gian nằm và nhìn, thời gian nhìn gần, và thời gian nhìn trong điều kiện ánh sáng yếu để thống kê việc sử dụng mắt của bạn. Dữ liệu này chỉ được sử dụng cục bộ. </string>
-    <string name="app_detail">%1$s | %2$s</string>
     <string name="app_download_limit_summary">Đặt giới hạn khi tải ứng dụng</string>
     <string name="app_download_limit_title">Hạn chế tải ứng dụng</string>
     <string name="app_friday">Thứ 6</string>
@@ -117,8 +116,6 @@
     <string name="btn_pausable">Tạm dừng</string>
     <string name="btn_paused">Đang tạm dừng</string>
     <string name="btn_pending">Đang chờ</string>
-    <string name="btn_price">¥%1$s</string>
-    <string name="btn_progress">%1$d%%</string>
     <string name="btn_resume">Tiếp tục</string>
     <string name="btn_retry">Thử lại</string>
     <string name="btn_update">Nâng cấp</string>
@@ -167,7 +164,6 @@
     <string name="change_application_restrictions_text">Bạn có muốn thay đổi giới hạn thời gian màn hình cho ứng dụng không?</string>
     <string name="character_counter_content_description">Đã nhập %1$d ký tự trong %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự: %1$d trong %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="child_content_guard_summary">Giữ môi trường nội dung an toàn</string>
     <string name="child_eye_protection_tip">Gửi nhắc nhở khi trẻ em gặp nguy cơ mỏi mắt</string>
     <string name="child_eye_protection_tip_new">Để giảm mỏi mắt, hệ thống sẽ nhắc bạn khi phát hiện thói quen sử dụng màn hình không lành mạnh</string>
@@ -318,8 +314,6 @@
     <string name="current_week_eyes_usage">Thời gian xem màn hình trong tuần này</string>
     <string name="current_week_screen_time_usage">Thời gian màn hình trong tuần này</string>
     <string name="current_week_unhealthy_habits_statistics">Thời gian xem màn hình không lành mạnh trong tuần này</string>
-    <string name="danger_des">%1$s %2$s</string>
-    <string name="danger_inter">%1$s | %2$s</string>
     <string name="danger_intercept">Chặn nguy hiểm</string>
     <string name="danger_intercept_des">Xem cuộc gọi và tin nhắn đã chặn</string>
     <string name="danger_intercept_summary">Xem cuộc gọi và tin nhắn spam đã chặn</string>
@@ -516,7 +510,6 @@
     <string name="format_more_than_last_interval_visual_health">Sử dụng màn hình không lành mạnh là %2$s nhiều hơn so với %1$s</string>
     <string name="format_no_data_last_interval">Không có dữ liệu vào %s</string>
     <string name="format_no_data_last_interval_visual_health">Không có dữ liệu vào %s</string>
-    <string name="format_range_usage">%s</string>
     <string name="format_screen_time_usage">%s thời gian màn hình</string>
     <string name="format_unhealthy_habits_statistics">Sử dụng màn hình không lành mạnh vào %s</string>
     <string name="friday">Thứ Sáu</string>
@@ -578,7 +571,6 @@
     <string name="home_menu_delete_guard_object">Xóa trẻ</string>
     <string name="home_menu_modify_mode_password">Đổi mật khẩu chế độ</string>
     <string name="home_menu_privacy_policy">Chính sách quyền riêng tư</string>
-    <string name="hour_minute">%1$s %2$s</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
     <string name="ignore_remind">Bỏ qua</string>
     <string name="in_fence_detail">Vị trí hiện tại: %s</string>
@@ -984,12 +976,10 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1001,7 +991,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1482,7 +1471,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="size_unit_byte">%1$sB</string>
     <string name="size_unit_kilobyte">%1$sKB</string>
@@ -1553,7 +1541,6 @@
     <string name="stay_time">Ở lại trong %s</string>
     <string name="steady_on_screen_setting">Đặt thời gian phiên</string>
     <string name="strong_alert">Cảnh báo mạnh</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -1744,7 +1731,6 @@
     <string name="usage_new_home_week_unlock_equals_text">Tương đương tuần trước (số lần mở khóa)</string>
     <string name="usage_new_home_which_week">%d tuần</string>
     <string name="usage_no_restrict">Không đặt giới hạn thời gian cho thời gian sử dụng</string>
-    <string name="usage_remain_hour_miunte">%1$s %2$s</string>
     <string name="usage_runtime_per_des_summary">Được sử dụng để lưu trữ dữ liệu thống kê sử dụng màn hình của bạn</string>
     <string name="usage_state_app_usage_limit">Giới hạn sử dụng ứng dụng</string>
     <string name="usage_state_app_usage_tip_title">Tổng thời gian sử dụng trong khoảng %1$d:00-%2$d:00</string>

@@ -246,7 +246,6 @@
     <string name="auto_manage_title">Quản lý quyền tự động</string>
     <string name="auto_permission_manager_summary">Quản lý quyền truy cập dữ liệu vào lịch, nhật ký cuộc gọi và hơn thế nữa</string>
     <string name="auto_permission_usage_summary">Xem các ứng dụng đã sử dụng quyền gần đây</string>
-    <string name="auto_permission_usage_timeline_summary">%1$s • %2$s</string>
     <string name="auto_revocable_permissions_many">Các quyền sẽ bị xóa: %1$s.</string>
     <string name="auto_revocable_permissions_none">Hiện không có quyền nào có thể thu hồi tự động được cấp</string>
     <string name="auto_revocable_permissions_one">Quyền %1$s sẽ bị xóa.</string>
@@ -336,7 +335,6 @@
     <string name="cdm_profile_revoke_warning">Nếu bạn từ chối quyền này, một số tính năng của thiết bị được quản lý bởi ứng dụng này có thể không hoạt động như mong muốn.</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -602,8 +600,6 @@
     <string name="help_uri_default_apps" />
     <string name="help_uri_special_app_access" />
     <string name="help_url_action_disabled_by_restricted_settings" />
-    <string name="history_preference_subtext_2">%1$s • %2$s</string>
-    <string name="history_preference_subtext_3">%1$s • %2$s • %3$s</string>
     <string name="home_missing_work_profile_support">Không hỗ trợ hồ sơ công việc</string>
     <string name="hours">{count, plural, =1 {# giờ} other {# giờ} }</string>
     <string name="icon_content_description">Biểu tượng hộp thoại</string>
@@ -668,7 +664,6 @@
     <string name="location_settings">Cài đặt vị trí</string>
     <string name="location_settings_subtitle">Xem các ứng dụng và dịch vụ có quyền truy cập vị trí</string>
     <string name="location_warning">%1$s là nhà cung cấp dịch vụ vị trí cho thiết bị này. Quyền truy cập vị trí có thể được chỉnh sửa trong cài đặt vị trí.</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_loading_indicator_content_description">Đang tải</string>
     <string name="manage_permission">Quản lý quyền</string>
     <string name="manage_permission_summary">Kiểm soát quyền truy cập của ứng dụng vào %1$s của bạn</string>
@@ -823,7 +818,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -831,10 +825,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -845,7 +837,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -919,7 +910,6 @@
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
     <string name="perm_educate_post_notification">Thông báo có thể kèm âm thanh và rung khi chúng xuất hiện trong thanh thông báo và trên biểu tượng màn hình chính. Bạn có thể thay đổi tùy chọn thông báo trong Cài đặt.</string>
     <string name="perm_toggle_description">Cho các ứng dụng và dịch vụ</string>
-    <string name="perm_usage_adv_info_summary_2_items">%1$s, %2$s</string>
     <string name="perm_usage_adv_info_summary_more_items">%1$s, %2$s, và %3$s nữa</string>
     <string name="perm_usage_adv_info_title">Xem các quyền khác</string>
     <string name="permdesc_accept_handover">Cho phép %1$s tiếp tục các cuộc gọi được khởi tạo bởi các ứng dụng khác?</string>
@@ -1303,7 +1293,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">Thông báo</string>
     <string name="snackbar_accessibility_pane_title">Cảnh báo</string>
     <string name="snackbar_pane_title">Cảnh báo</string>
@@ -1347,7 +1336,6 @@
     <string name="storage_footer_hyperlink_text">Xem thêm các ứng dụng có thể truy cập tất cả tệp</string>
     <string name="storage_supergroup_warning_allow">Ứng dụng này được thiết kế cho phiên bản Android cũ hơn. Nếu bạn cho phép quyền này, thì sẽ được phép truy cập vào toàn bộ bộ nhớ (bao gồm ảnh, video, nhạc, âm thanh và các tệp khác).</string>
     <string name="storage_supergroup_warning_deny">Ứng dụng này được thiết kế cho phiên bản Android cũ hơn. Nếu bạn từ chối quyền này, thì sẽ bị từ chối truy cập vào toàn bộ bộ nhớ (bao gồm ảnh, video, nhạc, âm thanh và các tệp khác).</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_placeholder"> </string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>

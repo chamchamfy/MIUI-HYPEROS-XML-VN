@@ -178,7 +178,6 @@
     <string name="cancel_message">Ngắt các thao tác truyền chưa hoàn tất và ngắt kết nối ngay bây giờ?</string>
     <string name="cancel_stop">Tiếp tục gửi</string>
     <string name="cannot_transfer_dir_to_low_version">Yêu cầu người kia cập nhật ShareMe (Mi Drop)</string>
-    <string name="category_count">(%1$d)</string>
     <string name="category_files">Tệp</string>
     <string name="category_installed_app">Ứng dụng</string>
     <string name="category_music">Nhạc</string>
@@ -186,7 +185,6 @@
     <string name="category_video">Video</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_for_updates">Kiểm tra bản cập nhật</string>
     <string name="checking_for_updates">Đang kiểm tra bản cập nhật…</string>
     <string name="chip_text">Văn bản chip</string>
@@ -237,10 +235,8 @@
     <string name="columbus_exo_controls_stop_description">Dừng</string>
     <string name="columbus_exo_controls_time_placeholder">00:00:00</string>
     <string name="columbus_exo_controls_vr_description">Chế độ VR</string>
-    <string name="columbus_exo_item_list">%1$s, %2$s</string>
     <string name="columbus_exo_track_bitrate">%1$.2f Mbps</string>
     <string name="columbus_exo_track_mono">Mono</string>
-    <string name="columbus_exo_track_resolution">%1$d × %2$d</string>
     <string name="columbus_exo_track_role_alternate">Thay thế</string>
     <string name="columbus_exo_track_role_closed_captions">Phụ đề</string>
     <string name="columbus_exo_track_role_commentary">Bình luận</string>
@@ -304,7 +300,6 @@
     <string name="connection_id_confirm_sender">ID kết nối</string>
     <string name="contract_permission_settings">Cho phép ShareMe truy cập danh bạ của bạn để có thể chuyển chúng.</string>
     <string name="coolboot_title">Mời</string>
-    <string name="count_more">+%s</string>
     <string name="custom_skin">Giao diện tùy chỉnh</string>
     <string name="default_lang">Ngôn ngữ hệ thống</string>
     <string name="delete">Xóa</string>
@@ -345,14 +340,12 @@
     <string name="dialog_title_permission_required">Cần có quyền</string>
     <string name="dialog_title_score">Đánh giá ShareMe</string>
     <string name="dialog_whatsapp_btn_title">Mở WhatsApp</string>
-    <string name="dir_extra_count">(%1$d+)</string>
     <string name="disconnect_dialog_receiver_content">Mất kết nối. Đợi người gửi kết nối lại.</string>
     <string name="disconnect_dialog_sender_title">%1$s đã ngắt kết nối.</string>
     <string name="discover_new_version">Có bản cập nhật mới</string>
     <string name="do_import">Nhập</string>
     <string name="done">Hoàn tất</string>
     <string name="download">Tiếp tục</string>
-    <string name="download_title">%1$d/%2$d</string>
     <string name="downloading">Đang tải...</string>
     <string name="empty" />
     <string name="enable_ap_message">Android 7.1 trở lên cấm tự động bật điểm phát sóng Wi-Fi. Vui lòng bật thủ công.</string>
@@ -395,14 +388,11 @@
     <string name="fialed_reason_content_two">"Không thể tìm thấy thiết bị của người khác"</string>
     <string name="file_archive">Lưu trữ</string>
     <string name="file_contact">Danh bạ</string>
-    <string name="file_count">%1$d</string>
     <string name="file_document">Tài liệu</string>
     <string name="file_ebook">Sách điện tử</string>
     <string name="file_pick_app_file">Gói cài đặt</string>
-    <string name="file_pick_count">(%d)</string>
     <string name="file_pick_hot_app">Ứng dụng phổ biến</string>
     <string name="file_pick_my_app">Đã cài đặt ứng dụng</string>
-    <string name="file_pick_percent" formatted="false">(%d/%d)</string>
     <string name="file_pick_recommended_for_you">Gợi ý</string>
     <string name="file_pick_system_app">Ứng dụng hệ thống</string>
     <string name="file_pick_tab_photos">Ảnh</string>
@@ -524,7 +514,6 @@
     <string name="material_timepicker_pm">Chiều</string>
     <string name="material_timepicker_select_time">Chọn thời gian</string>
     <string name="material_timepicker_text_input_mode_description">Chuyển sang chế độ nhập văn bản để nhập thời gian.</string>
-    <string name="max_send_file">%d+</string>
     <string name="media_play">Phát</string>
     <string name="mime_type_audio">Âm thanh</string>
     <string name="mime_type_choose">Chọn loại tệp</string>
@@ -538,12 +527,10 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột các ngày: %1$s</string>
@@ -555,7 +542,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng thời gian</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -791,7 +777,6 @@
     <string name="search_menu_title">Tìm kiếm</string>
     <string name="select_lang">Chọn ngôn ngữ</string>
     <string name="select_volume">Tùy chọn bộ nhớ</string>
-    <string name="selected_count">%1$d</string>
     <string name="send">Gửi</string>
     <string name="send_aty_clear_dialog_message">Xóa các tệp này?</string>
     <string name="send_aty_clear_dialog_negative_btn">Hủy</string>
@@ -934,7 +919,6 @@
     <string name="toast_transferring_dont_exit">Đang truyền tệp. Vui lòng ở lại trang này.</string>
     <string name="tran_sender_button_text">Chia sẻ thêm tệp</string>
     <string name="trans_progress_finish">Hoàn tất</string>
-    <string name="trans_progress_percent">%1$s</string>
     <string name="transfer_abort_desc">Đã ngắt kết nối</string>
     <string name="transfer_abort_desc_by_user">Thiết bị kia đã ngắt kết nối.</string>
     <string name="transfer_abort_waiting_connect">Kết nối bị gián đoạn. Đang đợi thiết bị kia kết nối lại.</string>

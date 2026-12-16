@@ -159,7 +159,6 @@
     <string name="download_info_start_deleted_tasks">Xóa các tệp đã tải xuống</string>
     <string name="download_no_application">Không có ứng dụng nào hỗ trợ định dạng này</string>
     <string name="download_no_application_title">Không thể mở tệp</string>
-    <string name="download_percent">%d%%</string>
     <string name="download_queued">Đang chờ xử lý</string>
     <string name="download_remaining">Còn lại %s</string>
     <string name="download_running">Đang thực hiện</string>
@@ -192,7 +191,6 @@
     <string name="eras_bc">TCN</string>
     <string name="evening">Chiều</string>
     <string name="expand_button_title">Mở rộng</string>
-    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="fmt_chinese_date">e Tháng N</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -455,7 +453,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">Mặt trời</string>
     <string name="sunday_shortest">Chủ nhật</string>

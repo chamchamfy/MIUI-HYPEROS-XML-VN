@@ -318,7 +318,6 @@
     <string name="antivirus_antidefraud_risk_type_label">Gian lận tài chính và rủi ro bảo mật</string>
     <string name="antivirus_browser_check">Kiểm tra trang web trong Trình duyệt Mi</string>
     <string name="antivirus_browser_check_summary">Tự động kiểm tra trang web trong trình duyệt Mi và nhận cảnh báo về các nguy hiểm có thể xảy ra</string>
-    <string name="antivirus_choose_engine">%s</string>
     <string name="antivirus_choose_engine_dialog_title">Chọn định nghĩa</string>
     <string name="antivirus_choose_engine_settings">Cài đặt định nghĩa virus</string>
     <string name="antivirus_choose_engine_title">Định nghĩa</string>
@@ -419,7 +418,6 @@
     <string name="app_behavior_dashboard_total_usage_title">Xem tất cả bản ghi</string>
     <string name="app_behavior_dashboard_usage">Sử dụng quyền</string>
     <string name="app_behavior_dashboard_usage_list_title">Xem theo quyền</string>
-    <string name="app_behavior_dashboard_usage_unit">%1$s / %2$s</string>
     <string name="app_behavior_delete_pic">%1s vừa xóa vài mục khỏi thư viện</string>
     <string name="app_behavior_delete_pic_single">Ứng dụng này vừa xóa vài mục khỏi Thư viện</string>
     <string name="app_behavior_denied">Hạn chế</string>
@@ -688,7 +686,6 @@
     <string name="app_manager_permission_power_saving_title">Tiết kiệm pin</string>
     <string name="app_manager_permission_startself_title">Tự động khởi động</string>
     <string name="app_manager_permission_summary_reject">Hạn chế tất cả</string>
-    <string name="app_manager_power_consume">%.1f%%</string>
     <string name="app_manager_powerkeeper_miui_auto">Tiết kiệm pin</string>
     <string name="app_manager_powerkeeper_no_bg">Hạn chế hoạt động nền</string>
     <string name="app_manager_powerkeeper_no_restrict">Không có hạn chế</string>
@@ -1017,8 +1014,6 @@
     <string name="auto_task_edit_default_task_name">Sửa tên tác vụ</string>
     <string name="auto_task_edit_my_custom_task">Nhập tên tác vụ</string>
     <string name="auto_task_edit_operation_summary">Ví dụ: "Bật chế độ máy bay"</string>
-    <string name="auto_task_edit_step1_new">%d.</string>
-    <string name="auto_task_edit_step2_new">%d.</string>
     <string name="auto_task_edit_task_name">Tên</string>
     <string name="auto_task_exit_finish">Tác vụ đã hoàn thành tự động</string>
     <string name="auto_task_font_setting_weight_toast">"Không thể điều chỉnh trọng số cho phông chữ này"</string>
@@ -1435,7 +1430,6 @@
     <string name="byteShort">B</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_address">Danh sách chặn khu vực</string>
     <string name="call_all_number_block">Chặn tất cả cuộc gọi</string>
     <string name="call_and_contact">Cuộc gọi và Danh bạ</string>
@@ -1566,7 +1560,6 @@
     <string name="chainstart_desc_for_exemption">Ứng dụng chưa được xem xét \"%1$s\" đang mở \"%2$s\". Hãy cẩn thận khi thực hiện thanh toán.</string>
     <string name="character_counter_content_description">Đã nhập %1$d ký tự trên tổng %2$d</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d trên tổng %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_by_pass_notify_element_info">Chi tiết thông báo</string>
     <string name="charge_by_pass_notify_element_stop">Nút thoát lần này</string>
     <string name="charge_by_pass_notify_info">Đang áp dụng sạc thông minh</string>
@@ -1989,7 +1982,6 @@
     <string name="delete_input">Xóa</string>
     <string name="deleted_apps">Ứng dụng đã xóa</string>
     <string name="demo_number">241</string>
-    <string name="desc_share_uid_sec" formatted="false">%1s. %2s</string>
     <string name="descx_quick_scan_cancel">Quét bị hủy</string>
     <string name="descx_quick_scan_preparation">Chờ một chút…</string>
     <string name="detail_app_button">Thông tin ứng dụng</string>
@@ -2503,11 +2495,9 @@
     <string name="exo_download_paused_for_network">Đang chờ mạng để tải xuống</string>
     <string name="exo_download_paused_for_wifi">Đang chờ Wi‑Fi để tải xuống</string>
     <string name="exo_download_removing">Đang xóa tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_player_time_seperate">/</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Đơn kênh</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -2559,7 +2549,6 @@
     <string name="fast_open_list_open_title">Danh sách ứng dụng cho phép lấy nhanh %s</string>
     <string name="fast_open_noti_summary">%s đã gửi cho bạn một phong bao đỏ</string>
     <string name="fast_open_summary">Khi bạn nhận được thông báo phong bao đỏ mới, hoạt động hiện tại của bạn sẽ bị gián đoạn và trang ứng dụng có phong bao đỏ sẽ được mở thay thế</string>
-    <string name="fbo_search_path" formatted="false">%s/%s/%s</string>
     <string name="fcm_fallback_notification_channel_label">Khác</string>
     <string name="file_confirm_start_activity">"%s không được phép truy cập vào Thư viện và các ứng dụng mạng xã hội của bạn. Ứng dụng này muốn truy cập các tệp được lưu trên thiết bị để chia sẻ mục. Cho phép?"</string>
     <string name="finger_or_face_unlock">Mở khóa bằng dấu vân tay hoặc dữ liệu khuôn mặt</string>
@@ -3015,7 +3004,6 @@
     <string name="gamebox_simcard">Chuyển thẻ SIM</string>
     <string name="gamebox_space">Trò chơi</string>
     <string name="gamebox_time">Hẹn giờ</string>
-    <string name="gamebox_time_elapsed_time_talkback">%1$s %2$s</string>
     <string name="gamebox_time_ready_to_start_talkback">Chưa bắt đầu</string>
     <string name="gamebox_type_close">Không hiển thị</string>
     <string name="gamebox_type_float">Phím tắt cố định</string>
@@ -3465,7 +3453,6 @@
     <string name="gb_smart_shake_description">Độ nhạy với các cử chỉ nhỏ</string>
     <string name="gb_smotion_super_core_level_bar_desc">Độ nhạy</string>
     <string name="gb_sound_audition">Thử</string>
-    <string name="gb_storage_game_dialog_button_timer">%s</string>
     <string name="gb_storage_game_dialog_message">"Bạn có thể lưu trữ trò chơi trong Game Turbo tự động. Chúng sẽ không xuất hiện trên màn hình Home nếu bạn bật tính năng này. Bật ngay?"</string>
     <string name="gb_storage_game_uninstall">Gỡ cài đặt trò chơi</string>
     <string name="gb_storage_summary">"Không hiển thị các trò chơi đã được thêm vào gamebox trên màn hình Home"</string>
@@ -3877,11 +3864,9 @@
     <string name="ime_security_warning">%1$s có thể ghi lại mọi thứ bạn gõ, bao gồm mật khẩu và thông tin nhạy cảm khác. Bạn vẫn muốn sử dụng nó?</string>
     <string name="in_delete">Đang xóa…</string>
     <string name="in_recover">Đang khôi phục…</string>
-    <string name="infinite_daily_package_usage_summary" formatted="false">%1s (%2s)</string>
     <string name="infinite_remind_warning_text_tips">Cảnh báo khi đạt giới hạn hàng tháng</string>
     <string name="info_and_call">Cuộc gọi và tin nhắn</string>
     <string name="info_antispam_close">Danh sách chặn đã tắt</string>
-    <string name="info_antispam_current_mode">%s</string>
     <string name="info_antispam_phone">Chặn cuộc gọi</string>
     <string name="info_antispam_phone_sms">Chặn cuộc gọi và SMS</string>
     <string name="info_antispam_sms">Chặn SMS</string>
@@ -3964,7 +3949,6 @@
     <string name="keyboard_key">\"</string>
     <string name="keyboard_key_back">Quay lại</string>
     <string name="keyboard_key_space">Khoảng trắng</string>
-    <string name="keyguard_charging_info_drained_time_format">%1$s %2$s</string>
     <string name="keywords_antispam">Danh sách chặn;Chặn;Danh sách đen;Danh sách chặn thông minh;Lừa đảo;Kinh doanh;Môi giới;Danh sách chặn cuộc gọi;Danh sách chặn tin nhắn;Danh sách chặn SMS;danh sách đen;danh sách chặn;lừa đảo;chặn liên hệ</string>
     <string name="keywords_antivirus">Virus;Nguy cơ;Diệt virus;Quét;Kiểm tra bảo mật thanh toán;bảo mật thanh toán;an toàn thanh toán,bảo vệ thanh toán;đã bảo vệ thanh toán;khu an toàn;khu thanh toán an toàn</string>
     <string name="keywords_app_permissions">Quyền;Vị trí;Truy cập liên hệ;Quyền ứng dụng</string>
@@ -3990,7 +3974,6 @@
     <string name="launch_instant_app">Mở</string>
     <string name="layoutDirection">Định hướng phải sang trái</string>
     <string name="learn_risk_app_permission_settings">Mở quyền chặn</string>
-    <string name="left_precent">60%</string>
     <string name="legal_workday">Ngày làm việc hợp pháp</string>
     <string name="legal_workday_invalidate">Thứ Hai - Thứ Sáu (thông tin ngày lễ đã hết hạn)</string>
     <string name="legal_workday_invalidate_message">Nhấn để cập nhật thông tin ngày lễ công cộng.</string>
@@ -4051,7 +4034,6 @@
     <string name="lockscreen_glogin_password_hint">Mật khẩu</string>
     <string name="lockscreen_glogin_submit_button">Đăng nhập</string>
     <string name="loding">Đang tải dữ liệu</string>
-    <string name="log_count">(%d)</string>
     <string name="long_click_dialog_summary">Giữ kết quả trong danh sách để thêm vào ngoại lệ</string>
     <string name="long_click_dialog_title">Chú ý</string>
     <string name="long_time_charge_notify_click_close">Đóng</string>
@@ -4208,7 +4190,6 @@
     <string name="mark_sell_block_large">Nhà tiếp thị</string>
     <string name="mark_sell_time_setting">Chặn các số đã được báo cáo là nhà tiếp thị một số lần nhất định</string>
     <string name="mark_time_setting_dialog_title">Báo cáo số</string>
-    <string name="mark_time_text">%d</string>
     <string name="marked_by_user">"Bạn đã đánh dấu nó là "</string>
     <string name="material_clock_display_divider">:</string>
     <string name="material_clock_toggle_content_description">Chọn AM hoặc PM</string>
@@ -4225,7 +4206,6 @@
     <string name="material_timepicker_pm">Chiều</string>
     <string name="material_timepicker_select_time">Chọn thời gian</string>
     <string name="material_timepicker_text_input_mode_description">Chuyển sang chế độ nhập văn bản cho trường thời gian.</string>
-    <string name="medical_info_blood_type_text">%s</string>
     <string name="medical_info_category_title_medical">Thông tin y tế</string>
     <string name="medical_info_category_title_persion">Thông tin cơ bản</string>
     <string name="medical_info_sp_title_height">Chiều cao</string>
@@ -4286,7 +4266,6 @@
     <string name="menu_item_install_debug_package">Cài đặt gói gỡ lỗi</string>
     <string name="menu_item_notification_antispam_text_avail">Danh sách chặn</string>
     <string name="menu_item_notification_antispam_text_normal">Danh sách chặn</string>
-    <string name="menu_item_notification_garbage_text">%s</string>
     <string name="menu_item_notification_optimize_text">%d%% chiếm dụng</string>
     <string name="menu_item_notification_optimize_text_new">%s đã chiếm</string>
     <string name="menu_item_notification_power_text">Tối ưu hóa pin</string>
@@ -4364,7 +4343,6 @@
     <string name="menu_text_license_manager">Quyền</string>
     <string name="menu_text_networkassistants">Sử dụng dữ liệu</string>
     <string name="menu_text_networkassistants_danger">%s đã vượt</string>
-    <string name="menu_text_networkassistants_data">%1$s%2$s</string>
     <string name="menu_text_networkassistants_remain">%s còn lại</string>
     <string name="menu_text_networkassistants_unit_b">B</string>
     <string name="menu_text_networkassistants_unit_gb">GB</string>
@@ -4373,8 +4351,6 @@
     <string name="menu_text_optimize_manage">Tăng tốc độ</string>
     <string name="menu_text_optimize_manage_1">Tăng tốc độ</string>
     <string name="menu_text_power_manager">Pin</string>
-    <string name="menu_text_power_percent">%s</string>
-    <string name="menu_text_power_percent_title">%s</string>
     <string name="menu_text_power_percent_title_default">Pin</string>
     <string name="menu_wh_remove">Xóa khỏi danh sách ngoại lệ</string>
     <string name="menu_white">Thêm vào danh sách ngoại lệ</string>
@@ -4528,12 +4504,10 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -4545,7 +4519,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -4790,10 +4763,6 @@
     <string name="ok">Đồng ý</string>
     <string name="ok_button">Đồng ý</string>
     <string name="old_sdk_deny_warning">Ứng dụng không tương thích với yêu cầu quyền mới nhất của Android. Các quyền bị từ chối có thể ảnh hưởng đến cách ứng dụng hoạt động.</string>
-    <string name="om_app_background_restrict_1_new">%d</string>
-    <string name="om_app_background_restrict_2_new">%d</string>
-    <string name="om_app_background_restrict_3_new">%d</string>
-    <string name="om_app_background_restrict_4_new">%d</string>
     <string name="om_btn_text_quick_fix">Tối ưu</string>
     <string name="om_cpu_overload_activity_title">Ứng dụng sử dụng CPU cao</string>
     <string name="om_cpu_overload_app_fixed">Tất cả vấn đề đã được sửa</string>
@@ -4826,16 +4795,11 @@
     <string name="om_media_scan_timeout_proc_detail">Máy chủ phương tiện đang làm việc trong nền. Bạn có thể giới hạn hoạt động này.</string>
     <string name="om_media_scan_timeout_proc_name">Máy chủ phương tiện</string>
     <string name="om_memory_clean_cleaning_text">Đang tăng tốc…</string>
-    <string name="om_memory_clean_memory_info_text">%1$s / %2$s</string>
     <string name="om_not_finish_speedboost">Cần tăng tốc</string>
     <string name="om_notify_cpu_load_too_high_summary">Hạn chế hoạt động nền để tăng tốc</string>
     <string name="om_notify_cpu_load_too_high_title">Sử dụng CPU của %s quá cao</string>
     <string name="om_notify_need_clean_memory_summary">Xóa bộ nhớ đệm để tăng tốc</string>
     <string name="om_notify_need_clean_memory_title">Kích thước bộ nhớ đệm đã đạt %s</string>
-    <string name="om_occupy_memory_percent_1_new">%d</string>
-    <string name="om_occupy_memory_percent_2_new">%d</string>
-    <string name="om_occupy_memory_percent_3_new">%d</string>
-    <string name="om_occupy_memory_percent_4_new">%d</string>
     <string name="om_optimzing_big_button_text">Tăng tốc</string>
     <string name="om_other_processes">Nhiệm vụ khác</string>
     <string name="om_other_processes_cpu_usage_summary">Sử dụng CPU trung bình thấp hơn %s%%</string>
@@ -4862,7 +4826,6 @@
     <string name="once_settings_location_title">Chia sẻ mà không có thông tin vị trí</string>
     <string name="once_settings_subtitle">Bạn muốn chia sẻ các mục đã chọn như thế nào?</string>
     <string name="once_settings_title">Bảo vệ riêng tư</string>
-    <string name="one_address_choose_hint">%s1</string>
     <string name="open_activity_err">Ứng dụng không được tìm thấy</string>
     <string name="open_alarm_right_now">Mở ngay</string>
     <string name="open_app">Mở</string>
@@ -5345,7 +5308,6 @@
     <string name="peep_protection_v2_category_capability">Tính năng</string>
     <string name="peep_protection_v2_category_capability_v2">Phát hiện ánh nhìn</string>
     <string name="peep_protection_v2_category_finance">Tài chính</string>
-    <string name="peep_protection_v2_category_group_title_v2">%1$s (%2$d)</string>
     <string name="peep_protection_v2_category_other">Khác</string>
     <string name="peep_protection_v2_category_recommend">Kiến nghị</string>
     <string name="peep_protection_v2_category_scene">Bối cảnh</string>
@@ -5482,7 +5444,6 @@
     <string name="peep_protection_v2_strategy_action_separator_leave">; khi rời đi</string>
     <string name="peep_protection_v2_strategy_arrive_condition">Khi đến %1$s</string>
     <string name="peep_protection_v2_strategy_auto_desc">Khi đến %1$s, tự động %2$s</string>
-    <string name="peep_protection_v2_strategy_auto_title">%1$s: %2$s</string>
     <string name="peep_protection_v2_strategy_delete">Xóa</string>
     <string name="peep_protection_v2_strategy_delete_confirm_msg">Xóa vĩnh viễn quy tắc này?</string>
     <string name="peep_protection_v2_strategy_delete_confirm_title">Xóa quy tắc này?</string>
@@ -5502,10 +5463,6 @@
     <string name="peep_protection_v2_tile_label">Riêng tư toàn màn hình</string>
     <string name="peep_protection_v2_title">Hiển thị Riêng tư Xiaomi</string>
     <string name="per_month_pkg_traffic_settings">Đặt giới hạn dữ liệu.</string>
-    <string name="percent_formatted_text">%s%%</string>
-    <string name="percent_symbol">%</string>
-    <string name="percent_text_formatted">%s%%</string>
-    <string name="percentage">%d%%</string>
     <string name="perfermance_optimization_summary">Tránh quá nhiệt và các vấn đề liên quan đến phần cứng.</string>
     <string name="perfermance_optimization_title">Tối ưu hiệu suất.</string>
     <string name="performance_frame_enhance_super_display_tips">"Tốc độ khung hình nâng cao và độ phân giải siêu cao không thể hoạt động cùng lúc. Bật một trong hai sẽ tắt cái còn lại."</string>
@@ -5868,7 +5825,6 @@
     <string name="power_center_battery_chargefull_time">Đến khi sạc đầy</string>
     <string name="power_center_battery_detail">Chi tiết</string>
     <string name="power_center_battery_duration">Thời gian còn lại</string>
-    <string name="power_center_battery_duration_format">%1$s %2$s</string>
     <string name="power_center_battery_duration_new">Thời gian sử dụng còn lại</string>
     <string name="power_center_battery_duration_screen_on">Thời gian màn hình còn lại</string>
     <string name="power_center_battery_full">Đã sạc đầy pin</string>
@@ -5878,7 +5834,6 @@
     <string name="power_center_battery_last">%s còn lại</string>
     <string name="power_center_battery_level">%s đã sạc</string>
     <string name="power_center_battery_level_general">Bình thường</string>
-    <string name="power_center_battery_problem_and_suggest">%1$s. %2$s.</string>
     <string name="power_center_battery_software">Phần mềm %s</string>
     <string name="power_center_battery_status">Sử dụng pin</string>
     <string name="power_center_battery_temperature">Nhiệt độ</string>
@@ -5900,7 +5855,6 @@
     <string name="power_center_dialog_msg_top">Khi chế độ Tiết kiệm pin được bật, các tối ưu sau sẽ được thực hiện:</string>
     <string name="power_center_hints_scan_danger_result">Bạn có thể khắc phục vấn đề pin ngay bây giờ</string>
     <string name="power_center_list_item_auto_brightness">Điều chỉnh độ sáng màn hình tự động</string>
-    <string name="power_center_list_item_battery_health_model_temperature">%d ℃</string>
     <string name="power_center_list_item_battery_health_model_voltage">%s V</string>
     <string name="power_center_list_item_battery_health_model_volume">%s mAh</string>
     <string name="power_center_list_item_battery_status_capacity">mAh</string>
@@ -5919,7 +5873,6 @@
     <string name="power_center_low_battery_summary_default">Chuyển đổi chế độ sử dụng khi pin yếu</string>
     <string name="power_center_low_battery_summary_dynamic">Khi pin %1$d%% chuyển sang %2$s</string>
     <string name="power_center_low_battery_title">Tiết kiệm pin</string>
-    <string name="power_center_main_percent_formatted">%s%%</string>
     <string name="power_center_night_charge_noti_subtitle">Pin sẽ được sạc đầy vào %s</string>
     <string name="power_center_night_charge_noti_title">Tải tối ưu đang bật</string>
     <string name="power_center_night_charge_protection">Tải tối ưu</string>
@@ -6187,11 +6140,6 @@
     <string name="power_save_low_battery_option_recovery_title">Nếu pin hồi phục, chuyển sang</string>
     <string name="power_save_low_battery_option_summary">Khi mức pin trên giá trị mức pin thấp, thiết bị sẽ chuyển sang chế độ được dùng trước đó</string>
     <string name="power_save_low_battery_option_title">Nếu pin yếu, chuyển sang</string>
-    <string name="power_save_low_battery_percentage_fifty">50%</string>
-    <string name="power_save_low_battery_percentage_forty">40%</string>
-    <string name="power_save_low_battery_percentage_ten">10%</string>
-    <string name="power_save_low_battery_percentage_thirty">30%</string>
-    <string name="power_save_low_battery_percentage_twenty">20%</string>
     <string name="power_save_low_battery_seekbar_title">Chuyển đổi chế độ pin khi mức pin còn lại thấp hơn %1$d%%</string>
     <string name="power_save_low_battery_title">Tiết kiệm pin</string>
     <string name="power_save_mode">Tiết kiệm pin</string>
@@ -6466,7 +6414,6 @@
     <string name="pref_normal_traffic_limit">Khi hết gói dữ liệu</string>
     <string name="pref_open_adjust_traffic">Cập nhật mức sử dụng dữ liệu hàng ngày bằng số liệu thống kê từ nhà mạng của bạn</string>
     <string name="pref_operator_not_set">Chưa thiết lập nhà mạng</string>
-    <string name="pref_operator_setting">%1$s%2$s</string>
     <string name="pref_over_traffic_limit">Khi bạn vượt quá gói dữ liệu</string>
     <string name="pref_package_traffic_settings">Gói dữ liệu</string>
     <string name="pref_physical_sim_self_detection_cat_title">Kiểm tra mạng</string>
@@ -6564,7 +6511,6 @@
     <string name="prem_optimization_has_no_data_msg">Mọi thứ đều ổn</string>
     <string name="prem_optimization_notify_action_nomore">Bỏ qua trong %d ngày</string>
     <string name="prem_optimization_notify_action_page">Tối ưu hóa</string>
-    <string name="prem_optimization_size_summary">%1$s (%2$s</string>
     <string name="prem_optimization_size_title">Chọn quyền cần điều chỉnh</string>
     <string name="prem_optimization_title">Gợi ý quyền</string>
     <string name="prem_optimization_total_summary">Điều chỉnh quyền để bảo vệ quyền riêng tư của bạn tốt hơn</string>
@@ -6647,7 +6593,6 @@
     <string name="privacy_empty_record">Hôm nay không ghi âm</string>
     <string name="privacy_empty_storage">Hôm nay không truy cập bộ nhớ</string>
     <string name="privacy_extra_provision_positive_btn">Đồng ý</string>
-    <string name="privacy_extra_provision_require_permission">· %1$s (%2$s)</string>
     <string name="privacy_extra_provision_title">Dịch vụ mở rộng</string>
     <string name="privacy_flares_behavior_recent">Hành vi của ứng dụng</string>
     <string name="privacy_flares_capsule_current">%1s | Bây giờ</string>
@@ -7045,7 +6990,6 @@
     <string name="reverse_charge_island_title">Sạc ngược</string>
     <string name="revoke_not_allow_net_summary">Cho phép Bảo mật kết nối internet để có thể rút lại sự đồng ý với Chính sách quyền riêng tư.</string>
     <string name="revoke_not_allow_net_title">Chú ý</string>
-    <string name="right_precent">100%</string>
     <string name="risk_app_dialog_confirm">Đã hiểu</string>
     <string name="risk_app_dialog_message">Hệ thống đã chặn ứng dụng này truy cập các quyền nhạy cảm vì ứng dụng đến từ nguồn không xác định.</string>
     <string name="risk_app_dialog_more_info">Cách mở chặn quyền</string>
@@ -7118,7 +7062,6 @@
     <string name="scan_status_not_complete">Chưa hoàn thành</string>
     <string name="scan_status_risk">Có rủi ro</string>
     <string name="scan_status_safe">An toàn</string>
-    <string name="scanning_bar_number_new">%s</string>
     <string name="screen_share_protection_negative_button">Không chia sẻ</string>
     <string name="screen_share_protection_summary">Ứng dụng bạn đang sử dụng chứa thông tin cá nhân có thể hiển thị với người khác nếu bạn chia sẻ màn hình. Vẫn chia sẻ?</string>
     <string name="screen_share_protection_title">Chú ý</string>
@@ -7362,15 +7305,12 @@
     <string name="sim_state_exception_summary">Trạng thái SIM cho biết có thể có vấn đề với thẻ SIM của bạn.</string>
     <string name="sip_phone">Điện thoại SIP</string>
     <string name="size_byte">B</string>
-    <string name="size_compat1">%1$d:%2$d</string>
-    <string name="size_compat2">%1$d:%2$d</string>
     <string name="size_embedded">Cửa sổ song song</string>
     <string name="size_full">Toàn màn hình</string>
     <string name="size_giga_byte">GB</string>
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s %2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skin_change_close_toast">Thay đổi sẽ được áp dụng trong lần khởi động Bảo mật tiếp theo</string>
     <string name="skip_ad">Bỏ qua</string>
@@ -7938,7 +7878,6 @@
     <string name="summary_cloud_space_almost_full">Nhận dung lượng lưu trữ</string>
     <string name="summary_cloud_space_full">Có thêm không gian lưu trữ và quyền truy cập vào nhiều tính năng hơn</string>
     <string name="summary_cmcc_app_check">"Không thể xác minh một số ứng dụng"</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_condition_charge_to_target">Khi pin được sạc đến mức đã đặt</string>
     <string name="summary_condition_charge_to_target_percent">Khi pin được sạc đến %d%%</string>
     <string name="summary_condition_close_absorbed_mode">Sau khi tắt chế độ Tập trung</string>
@@ -8273,7 +8212,6 @@
     <string name="text_alarm_close">"Bật đồng hồ báo thức lì xì\nKịp thời nhắc nhở tất cả các loại lì xì\nKhông bao giờ bỏ lỡ phong bao lì xì nào"</string>
     <string name="text_all_control_summary">Khi phát hiện thấy phong bao lì xì, màn hình sẽ sáng lên để nhắc nhở</string>
     <string name="text_button">Đã hiểu</string>
-    <string name="text_cycle_day">%s</string>
     <string name="text_done">Được</string>
     <string name="text_error">Phiên bản ứng dụng quá thấp hoặc ứng dụng chưa được cài đặt</string>
     <string name="text_lucky_alarm_before">Hoạt động lì xì sắp bắt đầu</string>
@@ -8629,7 +8567,6 @@
     <string name="txv_dnd_type_title">Chế độ Không làm phiền</string>
     <string name="txv_lucky_money_group_text">Chỉ thông báo nhóm</string>
     <string name="type_face_condition_summary">Điều chỉnh kích thước văn bản và độ đậm phông chữ</string>
-    <string name="ufs_size_suffix">%1$s+%2$s</string>
     <string name="unable_connect_internet">Không có kết nối internet</string>
     <string name="uni_auth_security_delay_tips">Yêu cầu trì hoãn bảo mật</string>
     <string name="uniauth_close_bt_text">Tắt</string>
@@ -8881,7 +8818,6 @@
     <string name="virus_ignore_dialog_title">Bỏ qua rủi ro</string>
     <string name="virus_info_title">Mô tả</string>
     <string name="virus_news_title">Thông tin liên quan</string>
-    <string name="virus_scan_process_pre">%</string>
     <string name="virus_type_title">Loại</string>
     <string name="virus_update_tips_title">Cảnh báo</string>
     <string name="virus_wait_network_dialog_message">"Điện thoại của bạn hiện không kết nối với Wi-Fi. Sử dụng kết nối dữ liệu di động?"</string>
@@ -9134,7 +9070,6 @@
     <string name="widget_health_size">86</string>
     <string name="widget_power_size">90</string>
     <string name="widget_power_size_message">Thời gian sử dụng còn lại 34 giờ 2 phút</string>
-    <string name="widget_power_size_unit">%</string>
     <string name="widget_ramjat_message">Có thể giải phóng bộ nhớ</string>
     <string name="widget_ramjat_size">732</string>
     <string name="widget_safe_size_1">23.6</string>

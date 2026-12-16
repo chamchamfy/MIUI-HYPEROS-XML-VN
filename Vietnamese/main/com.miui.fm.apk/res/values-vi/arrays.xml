@@ -139,12 +139,6 @@
         <item>Đa dạng</item>
         <item>Thời tiết</item>
     </string-array>
-    <string-array name="sleep_duration_values">
-        <item>15 phút</item>
-        <item>30 phút</item>
-        <item>45 phút</item>
-        <item>1 giờ</item>
-    </string-array>
     <string-array name="cfg_rf">
         <item>Đặt RSSI Delta FM</item>
         <item>Đặt ngưỡng tín hiệu</item>

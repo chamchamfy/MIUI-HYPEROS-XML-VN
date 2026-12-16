@@ -61,7 +61,6 @@
     <string name="cancel">Hủy</string>
     <string name="character_counter_content_description">Đã nhập %1$d trên %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn %1$d trên %2$d ký tự</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -172,7 +171,6 @@
     <string name="enroll_hint_err_summary">Hãy thử nói lời chào của bạn một cách tự nhiên trong môi trường yên tĩnh</string>
     <string name="enroll_hint_summary">Sau khi ghi âm, Mi AI sẽ chỉ phản hồi giọng nói của bạn</string>
     <string name="enroll_hint_summary_super">Sau khi ghi âm, Xiaomi Hyper XiaoAi sẽ chỉ phản hồi giọng nói của bạn</string>
-    <string name="enroll_hint_wakeup_words">%1$s</string>
     <string name="enroll_prompt">"Hãy ghi âm một mình ở nơi yên tĩnh.\nGiữ điện thoại cách mặt bạn nửa cánh tay,\nsau đó nói \"%1$s\" một cách tự nhiên."</string>
     <string name="enroll_prompt_title">Giúp Mi AI nhận diện giọng nói của bạn</string>
     <string name="enroll_record_prepare">Đang chuẩn bị, vui lòng đợi…</string>
@@ -395,11 +393,9 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Có hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -411,7 +407,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài giới hạn: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn khoảng</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -535,7 +530,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

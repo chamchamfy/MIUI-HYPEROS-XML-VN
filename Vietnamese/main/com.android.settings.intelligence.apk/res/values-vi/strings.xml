@@ -48,7 +48,6 @@
     <string name="search_menu_title">Tìm kiếm</string>
     <string name="search_no_results">Không có kết quả</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_placeholder"> </string>
     <string name="v7_preference_off">TẮT</string>
     <string name="v7_preference_on">BẬT</string>

@@ -43,7 +43,6 @@
     <string name="browser_setting">Mở dưới dạng</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="calendar_date_picker_panel_label_month">Tháng</string>
     <string name="calendar_date_picker_panel_label_year">Năm</string>
     <string name="call_number">Gọi</string>
@@ -642,7 +641,6 @@
     <string name="solar_term_winter_begins">Lập Đông</string>
     <string name="solar_term_winter_solstice">Đông Chí</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

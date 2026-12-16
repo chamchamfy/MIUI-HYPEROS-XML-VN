@@ -4,7 +4,6 @@
     <string name="role_dialer_request_description">Ứng dụng này sẽ được phép gửi Thông báo cũng như cấp quyền truy cập vào Máy ảnh, Danh bạ, Micrô, Điện thoại và tin nhắn SMS của bạn</string>
     <string name="role_sms_request_description">Ứng dụng này sẽ được phép gửi Thông báo cũng như được cấp quyền truy cập vào Máy ảnh, Danh bạ, Tệp, Micrô, Điện thoại và tin nhắn SMS của bạn</string>
     <string name="safety_center_dismissed_issues_card_title">Cảnh báo bị loại bỏ</string>
-    <string name="safety_center_entry_content_description">%1$s. %2$s</string>
     <string name="safety_center_entry_group_collapse_action">Thu gọn danh sách và ẩn chế độ cài đặt</string>
     <string name="safety_center_entry_group_content_description">Danh sách. %1$s. %2$s</string>
     <string name="safety_center_entry_group_expand_action">Mở rộng và hiện danh sách</string>

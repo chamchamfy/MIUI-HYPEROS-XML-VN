@@ -298,7 +298,6 @@
     <string name="document_preview_cancel_text">Dừng tải</string>
     <string name="document_preview_download_failed">"Không thể tải. Hãy thử lại."</string>
     <string name="download_done">Đã tải xuống hoàn tất</string>
-    <string name="download_done_info_for_sys_content_with_fail">%1$s. %2$s.</string>
     <string name="download_done_info_for_sys_title">Đã tải xuống thành công. Chạm để xem.</string>
     <string name="download_fail">"Không thể tải xuống"</string>
     <string name="download_failed">"Không thể tải xuống"</string>
@@ -375,7 +374,6 @@
     <string name="file_info_modified">"Đã sửa đổi lần cuối: "</string>
     <string name="file_info_size">"Kích thước: "</string>
     <string name="file_is_downloaded">Mục đã được tải xuống</string>
-    <string name="file_list_item_desc">%1$s | %2$s</string>
     <string name="file_loading">Chờ 1 lát…</string>
     <string name="file_name_empty">Bạn phải nhập tên.</string>
     <string name="file_name_invalid">"Tên tập tin không thể chứa các ký tự sau: /\\:*?&lt;&gt;"</string>
@@ -394,8 +392,6 @@
     <string name="file_sort_modify_time">Sắp xếp theo ngày sửa đổi</string>
     <string name="file_sort_name">Sắp xếp theo tên</string>
     <string name="file_sort_size">Sắp xếp theo kích thước</string>
-    <string name="file_status_text">%1$s | %2$s</string>
-    <string name="file_status_text_no_size">%1$s</string>
     <string name="file_too_large">Tập tin quá lớn để tải lên.</string>
     <string name="file_upload_dialog_cancel">Hủy</string>
     <string name="file_upload_dialog_title">Thêm</string>
@@ -488,7 +484,6 @@
     <string name="image_preview_cover_failed">"Không thể tải. Hãy thử lại."</string>
     <string name="image_preview_download_failed">"Không thể mở hình ảnh gốc"</string>
     <string name="image_preview_open_large_image">Mở hình ảnh gốc (%s)</string>
-    <string name="image_preview_percent">%s%%</string>
     <string name="inconsistent_pwd">Mật khẩu không khớp</string>
     <string name="inner_storage_path">Bộ nhớ trong</string>
     <string name="input_email_address_notice">Chúng tôi sẻ sử dụng email này để xác minh tài khoản của bạn</string>
@@ -985,7 +980,6 @@
     <string name="storage_unit_kb">%s KB</string>
     <string name="storage_unit_mb">%s MB</string>
     <string name="storage_usb">Thiết bị USB</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -1064,9 +1058,6 @@
     <string name="trans_mobile_network_message">Sử dụng dữ liệu di động để chuyển các tập tin có thể làm tăng phí sử dụng dữ liệu. Bạn có muốn thực hiện nữa không?</string>
     <string name="trans_task">Chuyển mạng</string>
     <string name="transfer_done">Xong</string>
-    <string name="transfer_done_file_count">%1$s (%2$s)</string>
-    <string name="transfer_file_count">%1$s (%2$s)</string>
-    <string name="transfer_progress_text">%1$s / %2$s</string>
     <string name="transing">Đang gửi</string>
     <string name="transport_end_button">Chỉnh sửa</string>
     <string name="transport_title">Chuyển đổi</string>
@@ -1088,7 +1079,6 @@
     <string name="update_phone_notice">Thay đổi cài đặt bảo mật</string>
     <string name="update_progress_dialog_content">Đang tải xuống…</string>
     <string name="upload_done">Đã tải lên hoàn tất</string>
-    <string name="upload_done_info_for_sys_content_with_fail">%1$s. %2$s.</string>
     <string name="upload_done_info_for_sys_title">Đã tải lên thành công. Chạm để xem.</string>
     <string name="upload_error_log">Tải lên nhật ký</string>
     <string name="upload_fail">"Không thể tải lên"</string>

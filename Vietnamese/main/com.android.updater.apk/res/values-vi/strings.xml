@@ -126,7 +126,6 @@
     <string name="button_text_update">Tải xuống bản cập nhật</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng tới</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -363,10 +362,8 @@
     <string name="exo_download_failed">Tải xuống thất bại</string>
     <string name="exo_download_notification_channel_name">Tải xuống</string>
     <string name="exo_download_removing">Đang xóa tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Âm thanh đơn kênh</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_selection_auto">Tự động</string>
     <string name="exo_track_selection_none">Không có</string>
     <string name="exo_track_selection_title_audio">Âm thanh</string>
@@ -898,7 +895,6 @@
     <string name="submit_fail">Không thể gửi</string>
     <string name="submit_progress">Đang gửi…</string>
     <string name="submit_success">Gửi thành công, cảm ơn bạn</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

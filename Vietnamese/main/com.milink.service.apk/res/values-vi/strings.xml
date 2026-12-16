@@ -209,7 +209,6 @@
     <string name="cast_device_chooser_searching_for_devices">Đang tìm thiết bị</string>
     <string name="cast_device_chooser_title">Truyền đến</string>
     <string name="cast_disconnect">Ngắt kết nối</string>
-    <string name="cast_dynamic_group_name_format">%1$s + %2$d</string>
     <string name="cast_expanded_controller_ad_image_description">Hình ảnh sẽ được hiển thị khi bộ thu truyền đang phát quảng cáo</string>
     <string name="cast_expanded_controller_ad_in_progress">Đang trong tiến trình quảng cáo…</string>
     <string name="cast_expanded_controller_background_image">Ảnh bìa album</string>
@@ -252,7 +251,6 @@
     <string name="casting_tips">Đang truyền…</string>
     <string name="character_counter_content_description">Đã nhập %1$d trên %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -1199,7 +1197,6 @@
     <string name="local_device_camera">Thiết bị này</string>
     <string name="local_hotspot_opening">Tắt điểm phát sóng của thiết bị này và thử lại</string>
     <string name="location_rational">Quyền truy cập vị trí giúp ghi lại địa điểm chụp ảnh và quay video</string>
-    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="material_clock_display_divider">:</string>
     <string name="material_clock_toggle_content_description">Chọn AM hoặc PM</string>
     <string name="material_hour_24h_suffix">%1$s giờ</string>
@@ -1382,7 +1379,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Chọn ngày bắt đầu: %1$s – Chọn ngày kết thúc: %2$s</string>
@@ -1390,10 +1386,8 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -1404,7 +1398,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1923,7 +1916,6 @@
     <string name="status_bar_success">Kết nối thành công</string>
     <string name="stop_associate">Hủy kết nối</string>
     <string name="stop_associate_success">Hủy kết nối thành công</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -2041,7 +2033,6 @@
     <string name="upgrade_accessibility_fold_devicelist">"Đã thu gọn danh sách cập nhật của %1$s."</string>
     <string name="upgrade_accessibility_unfold_devicelist">"Đã mở rộng danh sách cập nhật của %1$s."</string>
     <string name="upgrade_accessibility_upgrading">Đang cập nhật…</string>
-    <string name="upgrade_app_name_version">%1$s | %2$s</string>
     <string name="upgrade_cancel">Hủy</string>
     <string name="upgrade_cancel_all">Hủy cập nhật</string>
     <string name="upgrade_check_upgrade">Cập nhật</string>

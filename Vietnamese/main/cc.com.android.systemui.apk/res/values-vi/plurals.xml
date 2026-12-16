@@ -292,12 +292,12 @@
         <item quantity="one">1 ứng dụng gần đây</item>
     </plurals>
     <plurals name="tiny_accessibility_battery_level">
-        <item quantity="one">Cấp độ pin hiện tại là %s%</item>
-        <item quantity="other">Cấp độ pin hiện tại là %s%</item>
+        <item quantity="one">Mức pin hiện tại là %s%%</item>
+        <item quantity="other">Mức pin hiện tại là %s%%</item>
     </plurals>
     <plurals name="tiny_accessibility_battery_level_charging">
-        <item quantity="one">Đang sạc. Cấp độ pin hiện tại là %d%.</item>
-        <item quantity="other">Đang sạc. Cấp độ pin hiện tại là %d%.</item>
+        <item quantity="one">Đang sạc. Mức pin hiện tại là %d%%.</item>
+        <item quantity="other">Đang sạc. Mức pin hiện tại là %d%%.</item>
     </plurals>
     <plurals name="user_limit_reached_message">
         <item quantity="other">Bạn có thể thêm tới %d người dùng.</item>

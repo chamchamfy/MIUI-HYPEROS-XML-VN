@@ -39,7 +39,6 @@
     <string name="applications">Ứng dụng</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="category_others">Khác</string>
     <string name="category_setting">Cài đặt</string>
     <string name="chinese_day_1">Mùng 1</string>
@@ -422,7 +421,6 @@
     <string name="status_bar_toggle_vibrate">Rung</string>
     <string name="status_bar_toggle_wifi">Wi-Fi</string>
     <string name="status_bar_toggle_wifi_ap">Điểm phát sóng</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

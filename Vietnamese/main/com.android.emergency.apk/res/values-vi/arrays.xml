@@ -17,18 +17,6 @@
         <item>Tối đa 3 tiến trình</item>
         <item>Tối đa 4 tiến trình</item>
     </string-array>
-    <string-array name="blood_type_values">
-        <item>0+</item>
-        <item>O-</item>
-        <item>A+</item>
-        <item>A-</item>
-        <item>B+</item>
-        <item>B-</item>
-        <item>AB+</item>
-        <item>AB-</item>
-        <item>Nam/Nữ</item>
-        <item></item>
-    </string-array>
     <string-array name="bluetooth_a2dp_codec_bits_per_sample_summaries">
         <item>Sử dụng lựa chọn hệ thống (Mặc định)</item>
         <item>16 bit/mẫu</item>

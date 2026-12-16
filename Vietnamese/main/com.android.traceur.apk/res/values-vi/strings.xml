@@ -232,7 +232,6 @@
     <string name="cell_data_off_content_description">Tắt</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="charge_length_format">%1$s trước</string>
     <string name="choose_profile">Chọn hồ sơ</string>
     <string name="clear">Xóa</string>
@@ -494,7 +493,6 @@
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Đi tới năm hiện tại %1$d</string>
     <string name="mtrl_picker_navigate_to_year_description">Đi tới năm %1$d</string>
@@ -687,7 +685,6 @@
     <string name="sud_more_button_label">Thêm</string>
     <string name="sud_more_info">Thêm thông tin</string>
     <string name="sud_next_button_label">Tiếp theo</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="system_trace_sensitive_data">Các tệp Theo dõi Hệ thống có thể chứa dữ liệu nhạy cảm của hệ thống và ứng dụng (như việc sử dụng ứng dụng). Chỉ chia sẻ các bản theo dõi hệ thống với những người và ứng dụng mà bạn tin tưởng.</string>
     <string name="system_traces_storage_title">Theo dõi hệ thống</string>
     <string name="system_tracing">Theo dõi Hệ thống</string>

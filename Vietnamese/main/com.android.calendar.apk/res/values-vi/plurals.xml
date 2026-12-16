@@ -200,10 +200,6 @@
     <plurals name="miuix_indexer_selected">
         <item quantity="other">%1$d đã chọn</item>
     </plurals>
-    <plurals name="month_more_events">
-        <item quantity="one">+%d</item>
-        <item quantity="other">+%d</item>
-    </plurals>
     <plurals name="mtrl_badge_content_description">
         <item quantity="other">%d thông báo mới</item>
     </plurals>

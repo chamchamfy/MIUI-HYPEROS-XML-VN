@@ -139,20 +139,20 @@
     <string name="blob_id_text">ID dữ liệu chia sẻ: %d</string>
     <string name="bluetooth_a2dp_profile_summary_connected">Đã kết nối tới âm thanh phương tiện</string>
     <string name="bluetooth_a2dp_profile_summary_use_for">Sử dụng cho âm thanh phương tiện</string>
-    <string name="bluetooth_active_battery_level">Đang hoạt động, %1$s battery</string>
-    <string name="bluetooth_active_battery_level_untethered">Đang hoạt động, L: %1$s battery, R: %2$s battery</string>
+    <string name="bluetooth_active_battery_level">Đang hoạt động, pin %1$s</string>
+    <string name="bluetooth_active_battery_level_untethered">Đang hoạt động, Trái: pin %1$s, Phải: pin %2$s</string>
     <string name="bluetooth_active_no_battery_level">Đang hoạt động</string>
     <string name="bluetooth_battery_level">%1$s pin</string>
     <string name="bluetooth_battery_level_untethered">Trái: %1$s pin, Phải: %2$s pin</string>
     <string name="bluetooth_connected">Đã ghép nối</string>
-    <string name="bluetooth_connected_active">Đã kết nối%1$s</string>
-    <string name="bluetooth_connected_battery_level">Đã kết nối, battery %1$s%2$s</string>
-    <string name="bluetooth_connected_no_a2dp">Đã kết nối (no media)%1$s</string>
-    <string name="bluetooth_connected_no_a2dp_battery_level">Đã kết nối (no media), battery %1$s%2$s</string>
-    <string name="bluetooth_connected_no_headset">Đã kết nối (no phone)%1$s</string>
-    <string name="bluetooth_connected_no_headset_battery_level">Đã kết nối (no phone), battery %1$s%2$s</string>
-    <string name="bluetooth_connected_no_headset_no_a2dp">Đã kết nối (no phone or media)%1$s</string>
-    <string name="bluetooth_connected_no_headset_no_a2dp_battery_level">Đã kết nối (no phone or media), battery %1$s%2$s</string>
+    <string name="bluetooth_connected_active">Đã kết nối %1$s</string>
+    <string name="bluetooth_connected_battery_level">Đã kết nối, pin %1$s%2$s</string>
+    <string name="bluetooth_connected_no_a2dp">Đã kết nối (không có âm thanh đa phương tiện) %1$s</string>
+    <string name="bluetooth_connected_no_a2dp_battery_level">Đã kết nối (không có âm thanh đa phương tiện), pin %1$s%2$s</string>
+    <string name="bluetooth_connected_no_headset">Đã kết nối (không có âm thanh cuộc gọi) %1$s</string>
+    <string name="bluetooth_connected_no_headset_battery_level">Đã kết nối (không có âm thanh cuộc gọi), pin %1$s%2$s</string>
+    <string name="bluetooth_connected_no_headset_no_a2dp">Đã kết nối (không có âm thanh cuộc gọi hoặc đa phương tiện) %1$s</string>
+    <string name="bluetooth_connected_no_headset_no_a2dp_battery_level">Đã kết nối (không có âm thanh cuộc gọi hoặc đa phương tiện), pin %1$s%2$s</string>
     <string name="bluetooth_connected_no_map">Đã kết nối (không truy cập tin nhắn) %1$s</string>
     <string name="bluetooth_connecting">Đang ghép nối…</string>
     <string name="bluetooth_device_context_unpair">Hủy ghép nối</string>
@@ -193,9 +193,9 @@
     <string name="bluetooth_pairing_pin_error_message">"Không thể ghép nối với %1$s vì PIN hoặc mật khẩu không đúng."</string>
     <string name="bluetooth_pairing_rejected_error_message">"Ghép nối bị %1$s từ chối."</string>
     <string name="bluetooth_pairing_will_share_phonebook">Cho phép truy cập liên hệ và lịch sử cuộc gọi khi ghép nối thành công.</string>
-    <string name="bluetooth_pan_nap_profile_summary_connected">Đang chia sẻ kết nối internet cục bộ với thiết bị</string>
-    <string name="bluetooth_pan_profile_summary_use_for">Sử dụng để truy cập internet</string>
-    <string name="bluetooth_pan_user_profile_summary_connected">Đã kết nối với thiết bị để truy cập internet</string>
+    <string name="bluetooth_pan_nap_profile_summary_connected">Đang chia sẻ kết nối Mạng cục bộ với thiết bị</string>
+    <string name="bluetooth_pan_profile_summary_use_for">Sử dụng để truy cập Mạng</string>
+    <string name="bluetooth_pan_user_profile_summary_connected">Đã kết nối với thiết bị để truy cập mạng</string>
     <string name="bluetooth_preference_connected_devices">Thiết bị đã ghép nối</string>
     <string name="bluetooth_preference_found_devices">Thiết bị khả dụng</string>
     <string name="bluetooth_preference_scan_title">Tìm kiếm thiết bị</string>
@@ -209,8 +209,8 @@
     <string name="bluetooth_profile_le_audio">Âm thanh LE</string>
     <string name="bluetooth_profile_map">Tin nhắn văn bản</string>
     <string name="bluetooth_profile_opp">Chuyển tệp</string>
-    <string name="bluetooth_profile_pan">Truy cập Internet</string>
-    <string name="bluetooth_profile_pan_nap">Chia sẻ kết nối Internet</string>
+    <string name="bluetooth_profile_pan">Truy cập Mạng</string>
+    <string name="bluetooth_profile_pan_nap">Chia sẻ kết nối Mạng</string>
     <string name="bluetooth_profile_pbap">Chia sẻ danh bạ</string>
     <string name="bluetooth_profile_pbap_summary">Sử dụng để chia sẻ danh bạ</string>
     <string name="bluetooth_profile_sap">Truy cập SIM</string>
@@ -467,7 +467,7 @@
     <string name="easy_tether_auto_connect_close">Tắt</string>
     <string name="easy_tether_auto_connect_open">Bật</string>
     <string name="easy_tether_auto_connect_summary">"Bạn có thể bật điểm phát sóng và cho phép các thiết bị gần đó dùng tài khoản của bạn tự động kết nối khi chúng không thể truy cập mạng bằng các cách khác."</string>
-    <string name="easy_tether_auto_connect_summary_v2">Tự động bật dữ liệu di động hoặc điểm phát sóng và kết nối khi các thiết bị gần đó có cùng tài khoản cần truy cập internet.</string>
+    <string name="easy_tether_auto_connect_summary_v2">Tự động bật dữ liệu di động hoặc điểm phát sóng và kết nối khi các thiết bị gần đó có cùng tài khoản cần truy cập Mạng.</string>
     <string name="easy_tether_auto_connect_toast">"Đã kết nối với điểm phát sóng của %1$s. Đặt giới hạn dữ liệu trong Cài đặt &gt; Điểm phát sóng cá nhân của thiết bị đó."</string>
     <string name="easy_tether_cancel">Không</string>
     <string name="easy_tether_click_button_description">Nhấn nút bên phải để kết nối</string>
@@ -1053,7 +1053,7 @@
     <string name="offline_call_settings_title">Giao tiếp ngoại tuyến Xiaomi</string>
     <string name="offline_call_shortcut_display">Thêm lối tắt màn hình chính</string>
     <string name="offline_call_show_location_title">Chia sẻ vị trí của tôi với những người gần đây</string>
-    <string name="offline_chat_summary">"Nói chuyện với các liên hệ gần đó qua Bluetooth khi không có kết nối internet. Tính năng này không hỗ trợ việc sử dụng tai nghe Bluetooth trong khi gọi."</string>
+    <string name="offline_chat_summary">"Nói chuyện với các liên hệ gần đó qua Bluetooth khi không có kết nối Mạng. Tính năng này không hỗ trợ việc sử dụng tai nghe Bluetooth trong khi gọi."</string>
     <string name="offline_chat_summary_global">Giao tiếp với các điện thoại Xiaomi gần đó khi ngoại tuyến nếu cả hai thiết bị đều bật Bluetooth (Thiết bị hiện tại: %1$s)</string>
     <string name="offline_chat_title">Giao tiếp ngoại tuyến Xiaomi</string>
     <string name="offline_chat_title_global">Giao tiếp ngoại tuyến Xiaomi (Chế độ demo)</string>
@@ -1260,7 +1260,6 @@
     <string name="stylus_firmware_update_summary">Đang cập nhật firmware bút cảm ứng…</string>
     <string name="stylus_firmware_update_title">Firmware bút cảm ứng</string>
     <string name="stylus_ota_check_update">Cập nhật</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_empty" />
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
@@ -1388,8 +1387,8 @@
     <string name="user_add_user_type_title">Thêm</string>
     <string name="user_agreement_cancel">Hủy</string>
     <string name="user_agreement_confirm">Đồng ý</string>
-    <string name="user_agreement_content">Xiaomi Offline Communication là dịch vụ gọi thoại dựa trên Bluetooth (sau đây gọi là "dịch vụ này") do Xiaomi Inc. (sau đây gọi là "Xiaomi", "chúng tôi", "của chúng tôi" hoặc "chúng tôi") cung cấp. Chúng tôi nghiêm túc bảo vệ quyền riêng tư và thông tin cá nhân của bạn. Chúng tôi sẽ cung cấp các biện pháp bảo mật tương ứng cho thông tin cá nhân của bạn theo yêu cầu pháp luật và tiêu chuẩn ngành.&lt;br&gt;&lt;b&gt;Khi bạn bật tính năng này, chúng tôi sẽ truy cập danh bạ, số điện thoại, trạng thái đăng nhập Tài khoản Xiaomi, địa chỉ MAC Bluetooth, trạng thái cuộc gọi và trạng thái thẻ SIM của bạn để cho phép bạn giao tiếp với các liên hệ đã chọn khi không có kết nối internet.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Khi bạn bật "Hiển thị vị trí" và "Tự động bật khi có động đất", chúng tôi sẽ thu thập vị trí chính xác của bạn để hiển thị cho các liên hệ đã chọn.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Thông tin này sẽ chỉ được xử lý trên thiết bị của bạn và sẽ không được tải lên đám mây.&lt;/b&gt; &lt;br&gt;Những quyền sau đây là bắt buộc khi bạn sử dụng Xiaomi Offline Communication: &lt;br&gt;&amp;bull; Quyền Bluetooth: để thực hiện cuộc gọi tới các thiết bị gần&lt;br&gt;&amp;bull; Truy cập danh bạ: để khám phá và gọi các liên hệ gần&lt;br&gt;&amp;bull; Quyền kết nối internet: để kết nối mạng và truy cập nội dung bản đồ&lt;br&gt;&amp;bull; Truy cập vị trí: để hiển thị vị trí chính xác cho các liên hệ đã chọn&lt;br&gt;&amp;bull; Quyền điện thoại: để truy cập trạng thái cuộc gọi (Xiaomi Offline Communication không thể sử dụng khi có cuộc gọi đang diễn ra)&lt;br&gt;Nếu bạn không đồng ý với các quyền trên, bạn sẽ không thể sử dụng dịch vụ này.&lt;br&gt;Một số tính năng được cung cấp bởi các nhà cung cấp dịch vụ bên thứ ba. Vì vậy, chúng tôi cần cung cấp một số thông tin cá nhân của bạn cho các bên thứ ba này. &lt;a href=https://privacy.mi.com/Bluetoothcall-Share/&gt;Nhấn vào đây để xem&lt;/a&gt; các trường hợp chúng tôi chia sẻ thông tin cá nhân của bạn với các công ty liên kết, đối tác và bên thứ ba.&lt;br&gt;Chúng tôi sẽ chỉ xử lý thông tin cá nhân của bạn trong thời gian thu thập như mô tả trong tuyên bố bảo mật này hoặc theo yêu cầu của pháp luật hiện hành.&lt;br&gt;Dịch vụ (Xiaomi Offline Communication) và các hoạt động liên quan được Xiaomi quản lý. Chúng tôi đã thành lập một bộ phận chuyên trách bảo vệ thông tin cá nhân. Nếu bạn có bất kỳ câu hỏi hoặc nhận xét nào về tuyên bố bảo mật này, hoặc về việc chúng tôi thu thập, sử dụng hoặc tiết lộ thông tin cá nhân của bạn, bạn có thể liên hệ với chúng tôi tại &lt;a href=https://privacy.mi.com/support&gt;https://privacy.mi.com/support&lt;/a&gt;. Chúng tôi thường phản hồi trong vòng mười lăm ngày làm việc.&lt;br&gt;Nhấn "Đồng ý" để xác nhận rằng bạn đã đọc và đồng ý với tuyên bố bảo mật này.</string>
-    <string name="user_agreement_content_global">Xiaomi Offline Communication là dịch vụ gọi thoại dựa trên Bluetooth (sau đây gọi là "dịch vụ này") do Xiaomi Inc. (sau đây gọi là "Xiaomi", "chúng tôi", "của chúng tôi" hoặc "chúng tôi") cung cấp. Chúng tôi nghiêm túc bảo vệ quyền riêng tư và thông tin cá nhân của bạn. Chúng tôi sẽ cung cấp các biện pháp bảo mật tương ứng cho thông tin cá nhân của bạn theo yêu cầu pháp luật và tiêu chuẩn ngành.&lt;br&gt;&lt;b&gt;Khi bạn bật tính năng này, chúng tôi sẽ truy cập danh bạ, số điện thoại, trạng thái đăng nhập Tài khoản Xiaomi, địa chỉ MAC Bluetooth, trạng thái cuộc gọi và trạng thái thẻ SIM của bạn để cho phép bạn giao tiếp với các liên hệ đã chọn khi không có kết nối internet.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Thông tin này sẽ chỉ được xử lý trên thiết bị của bạn và sẽ không được tải lên đám mây.&lt;/b&gt; &lt;br&gt;Những quyền sau đây là bắt buộc khi bạn sử dụng Xiaomi Offline Communication: &lt;br&gt;• Quyền Bluetooth: để thực hiện cuộc gọi tới các thiết bị gần&lt;br&gt;• Truy cập danh bạ: để khám phá và gọi các liên hệ gần&lt;br&gt;• Quyền điện thoại: để truy cập trạng thái cuộc gọi (Xiaomi Offline Communication không thể sử dụng khi có cuộc gọi đang diễn ra)&lt;br&gt;Nếu bạn không đồng ý với các quyền trên, bạn sẽ không thể sử dụng dịch vụ này.&lt;br&gt;Chúng tôi sẽ chỉ xử lý thông tin cá nhân của bạn trong thời gian thu thập như mô tả trong tuyên bố bảo mật này hoặc theo yêu cầu của pháp luật hiện hành.&lt;br&gt;Dịch vụ (Xiaomi Offline Communication) và các hoạt động liên quan được Xiaomi quản lý. Chúng tôi đã thành lập một bộ phận chuyên trách bảo vệ thông tin cá nhân. Nếu bạn có bất kỳ câu hỏi hoặc nhận xét nào về tuyên bố bảo mật này, hoặc về việc chúng tôi thu thập, sử dụng hoặc tiết lộ thông tin cá nhân của bạn, bạn có thể liên hệ với chúng tôi tại &lt;a href=https://privacy.mi.com/support&gt;https://privacy.mi.com/support&lt;/a&gt;. Chúng tôi thường phản hồi trong vòng mười lăm ngày làm việc.&lt;br&gt;Nhấn "Đồng ý" để xác nhận rằng bạn đã đọc và đồng ý với tuyên bố bảo mật này.</string>
+    <string name="user_agreement_content">Xiaomi Offline Communication là dịch vụ gọi thoại dựa trên Bluetooth (sau đây gọi là "dịch vụ này") do Xiaomi Inc. (sau đây gọi là "Xiaomi", "chúng tôi", "của chúng tôi" hoặc "chúng tôi") cung cấp. Chúng tôi nghiêm túc bảo vệ quyền riêng tư và thông tin cá nhân của bạn. Chúng tôi sẽ cung cấp các biện pháp bảo mật tương ứng cho thông tin cá nhân của bạn theo yêu cầu pháp luật và tiêu chuẩn ngành.&lt;br&gt;&lt;b&gt;Khi bạn bật tính năng này, chúng tôi sẽ truy cập danh bạ, số điện thoại, trạng thái đăng nhập Tài khoản Xiaomi, địa chỉ MAC Bluetooth, trạng thái cuộc gọi và trạng thái thẻ SIM của bạn để cho phép bạn giao tiếp với các liên hệ đã chọn khi không có kết nối Mạng.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Khi bạn bật "Hiển thị vị trí" và "Tự động bật khi có động đất", chúng tôi sẽ thu thập vị trí chính xác của bạn để hiển thị cho các liên hệ đã chọn.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Thông tin này sẽ chỉ được xử lý trên thiết bị của bạn và sẽ không được tải lên đám mây.&lt;/b&gt; &lt;br&gt;Những quyền sau đây là bắt buộc khi bạn sử dụng Xiaomi Offline Communication: &lt;br&gt;&amp;bull; Quyền Bluetooth: để thực hiện cuộc gọi tới các thiết bị gần&lt;br&gt;&amp;bull; Truy cập danh bạ: để khám phá và gọi các liên hệ gần&lt;br&gt;&amp;bull; Quyền kết nối Mạng: để kết nối mạng và truy cập nội dung bản đồ&lt;br&gt;&amp;bull; Truy cập vị trí: để hiển thị vị trí chính xác cho các liên hệ đã chọn&lt;br&gt;&amp;bull; Quyền điện thoại: để truy cập trạng thái cuộc gọi (Xiaomi Offline Communication không thể sử dụng khi có cuộc gọi đang diễn ra)&lt;br&gt;Nếu bạn không đồng ý với các quyền trên, bạn sẽ không thể sử dụng dịch vụ này.&lt;br&gt;Một số tính năng được cung cấp bởi các nhà cung cấp dịch vụ bên thứ ba. Vì vậy, chúng tôi cần cung cấp một số thông tin cá nhân của bạn cho các bên thứ ba này. &lt;a href=https://privacy.mi.com/Bluetoothcall-Share/&gt;Nhấn vào đây để xem&lt;/a&gt; các trường hợp chúng tôi chia sẻ thông tin cá nhân của bạn với các công ty liên kết, đối tác và bên thứ ba.&lt;br&gt;Chúng tôi sẽ chỉ xử lý thông tin cá nhân của bạn trong thời gian thu thập như mô tả trong tuyên bố bảo mật này hoặc theo yêu cầu của pháp luật hiện hành.&lt;br&gt;Dịch vụ (Xiaomi Offline Communication) và các hoạt động liên quan được Xiaomi quản lý. Chúng tôi đã thành lập một bộ phận chuyên trách bảo vệ thông tin cá nhân. Nếu bạn có bất kỳ câu hỏi hoặc nhận xét nào về tuyên bố bảo mật này, hoặc về việc chúng tôi thu thập, sử dụng hoặc tiết lộ thông tin cá nhân của bạn, bạn có thể liên hệ với chúng tôi tại &lt;a href=https://privacy.mi.com/support&gt;https://privacy.mi.com/support&lt;/a&gt;. Chúng tôi thường phản hồi trong vòng mười lăm ngày làm việc.&lt;br&gt;Nhấn "Đồng ý" để xác nhận rằng bạn đã đọc và đồng ý với tuyên bố bảo mật này.</string>
+    <string name="user_agreement_content_global">Xiaomi Offline Communication là dịch vụ gọi thoại dựa trên Bluetooth (sau đây gọi là "dịch vụ này") do Xiaomi Inc. (sau đây gọi là "Xiaomi", "chúng tôi", "của chúng tôi" hoặc "chúng tôi") cung cấp. Chúng tôi nghiêm túc bảo vệ quyền riêng tư và thông tin cá nhân của bạn. Chúng tôi sẽ cung cấp các biện pháp bảo mật tương ứng cho thông tin cá nhân của bạn theo yêu cầu pháp luật và tiêu chuẩn ngành.&lt;br&gt;&lt;b&gt;Khi bạn bật tính năng này, chúng tôi sẽ truy cập danh bạ, số điện thoại, trạng thái đăng nhập Tài khoản Xiaomi, địa chỉ MAC Bluetooth, trạng thái cuộc gọi và trạng thái thẻ SIM của bạn để cho phép bạn giao tiếp với các liên hệ đã chọn khi không có kết nối Mạng.&lt;/b&gt; &lt;br&gt;&lt;b&gt;Thông tin này sẽ chỉ được xử lý trên thiết bị của bạn và sẽ không được tải lên đám mây.&lt;/b&gt; &lt;br&gt;Những quyền sau đây là bắt buộc khi bạn sử dụng Xiaomi Offline Communication: &lt;br&gt;• Quyền Bluetooth: để thực hiện cuộc gọi tới các thiết bị gần&lt;br&gt;• Truy cập danh bạ: để khám phá và gọi các liên hệ gần&lt;br&gt;• Quyền điện thoại: để truy cập trạng thái cuộc gọi (Xiaomi Offline Communication không thể sử dụng khi có cuộc gọi đang diễn ra)&lt;br&gt;Nếu bạn không đồng ý với các quyền trên, bạn sẽ không thể sử dụng dịch vụ này.&lt;br&gt;Chúng tôi sẽ chỉ xử lý thông tin cá nhân của bạn trong thời gian thu thập như mô tả trong tuyên bố bảo mật này hoặc theo yêu cầu của pháp luật hiện hành.&lt;br&gt;Dịch vụ (Xiaomi Offline Communication) và các hoạt động liên quan được Xiaomi quản lý. Chúng tôi đã thành lập một bộ phận chuyên trách bảo vệ thông tin cá nhân. Nếu bạn có bất kỳ câu hỏi hoặc nhận xét nào về tuyên bố bảo mật này, hoặc về việc chúng tôi thu thập, sử dụng hoặc tiết lộ thông tin cá nhân của bạn, bạn có thể liên hệ với chúng tôi tại &lt;a href=https://privacy.mi.com/support&gt;https://privacy.mi.com/support&lt;/a&gt;. Chúng tôi thường phản hồi trong vòng mười lăm ngày làm việc.&lt;br&gt;Nhấn "Đồng ý" để xác nhận rằng bạn đã đọc và đồng ý với tuyên bố bảo mật này.</string>
     <string name="user_agreement_title">Tuyên bố bảo mật Xiaomi Offline Communication</string>
     <string name="user_guest">Khách</string>
     <string name="user_image_choose_photo">Album</string>
@@ -1452,7 +1451,7 @@
     <string name="wifi_connected_low_quality">Chất lượng kém</string>
     <string name="wifi_connected_mac_randomization">Đã kết nối MAC ngẫu nhiên</string>
     <string name="wifi_connected_mac_randomization_summary">MAC ngẫu nhiên khi kết nối tới mạng Wi-Fi</string>
-    <string name="wifi_connected_no_internet">Đã kết nối, không có Internet</string>
+    <string name="wifi_connected_no_Mạng">Đã kết nối, không có Mạng</string>
     <string name="wifi_coverage_extend">Bật tính năng mở rộng phạm vi phủ sóng WLAN</string>
     <string name="wifi_coverage_extend_summary">Bật phạm vi phủ sóng WLAN bằng Điểm truy cập di động</string>
     <string name="wifi_disabled_by_recommendation_provider">Không được kết nối do mạng chất lượng kém</string>
@@ -1471,8 +1470,8 @@
     <string name="wifi_hotspot_switch_on_text">Bật</string>
     <string name="wifi_limited_connection">Đã hạn chế kết nối</string>
     <string name="wifi_metered_label">Đã đo</string>
-    <string name="wifi_no_internet">"Không thể kết nối mạng"</string>
-    <string name="wifi_no_internet_no_reconnect">Sẽ không tự động kết nối</string>
+    <string name="wifi_no_Mạng">"Không thể kết nối mạng"</string>
+    <string name="wifi_no_Mạng_no_reconnect">Sẽ không tự động kết nối</string>
     <string name="wifi_not_in_range">Không nằm trong phạm vi</string>
     <string name="wifi_passpoint_expired">Đã hết hạn</string>
     <string name="wifi_remembered">Đã lưu</string>
@@ -1488,7 +1487,7 @@
     <string name="wifi_ssid_is_empty">SSID không được để trống</string>
     <string name="wifi_ssid_length_is_max">SSID không được dài quá 32 ký tự</string>
     <string name="wifi_status_mac_randomized">Địa chỉ MAC được tạo ngẫu nhiên</string>
-    <string name="wifi_status_no_internet">Không có mạng</string>
+    <string name="wifi_status_no_Mạng">Không có mạng</string>
     <string name="wifi_status_sign_in_required">Yêu cầu đăng nhập</string>
     <string name="wifi_unmetered_label">Chưa đo</string>
     <string name="wifi_unsaved_network_linking">Cầu SSID ‑ Tự động kết nối</string>
@@ -1531,7 +1530,7 @@
     <string name="wifitrackerlib_wifi_disconnected">Đã ngắt kết nối</string>
     <string name="wifitrackerlib_wifi_limited_connection">Đã hạn chế kết nối</string>
     <string name="wifitrackerlib_wifi_metered_label">Đã đo</string>
-    <string name="wifitrackerlib_wifi_no_internet">Không phát hiện thấy truy cập Internet nào, mạng sẽ không được tự động kết nối lại.</string>
+    <string name="wifitrackerlib_wifi_no_Mạng">Không phát hiện thấy truy cập Mạng nào, mạng sẽ không được tự động kết nối lại.</string>
     <string name="wifitrackerlib_wifi_passpoint_expired">Đã hết hạn</string>
     <string name="wifitrackerlib_wifi_remembered">Đã lưu</string>
     <string name="wifitrackerlib_wifi_security_eap_suiteb">WPA3-Doanh nghiệp 192-bit</string>

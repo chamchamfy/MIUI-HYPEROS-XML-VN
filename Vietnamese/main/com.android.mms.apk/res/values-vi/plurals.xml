@@ -135,10 +135,6 @@
         <item quantity="one">"%s tin nhắn | "</item>
         <item quantity="other">"%s tin nhắn | "</item>
     </plurals>
-    <plurals name="notification_multiple_num">
-        <item quantity="one">%s</item>
-        <item quantity="other">%s</item>
-    </plurals>
     <plurals name="notification_multiple_satellite">
         <item quantity="one">%s tin nhắn qua vệ tinh</item>
         <item quantity="other">%s tin nhắn qua vệ tinh</item>

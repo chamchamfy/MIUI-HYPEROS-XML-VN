@@ -70,7 +70,6 @@
     <string name="bottomsheet_drag_handle_content_description">Thanh kéo</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -84,7 +83,6 @@
     <string name="category_recent">Gần đây</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trong số %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -462,7 +460,6 @@
     <string name="memory_fill_clear_dialog_message">"Thao tác này sẽ xóa vĩnh viễn tất cả các số điện thoại, số định danh, số thẻ, địa chỉ email, địa chỉ và các thông tin khác đã được ghi nhớ. Thao tác này không thể hoàn tác."</string>
     <string name="memory_fill_clear_dialog_title">Xóa tất cả bộ nhớ?</string>
     <string name="memory_fill_cleared_toast">Đã xóa tất cả bộ nhớ</string>
-    <string name="memory_fill_manage_count">%1$d</string>
     <string name="memory_fill_manage_subtitle">Lưu bộ nhớ cho các người khác nhau</string>
     <string name="memory_fill_manage_title">Quản lý bộ nhớ</string>
     <string name="memory_format_error_address">Địa chỉ không hợp lệ. Vui lòng sửa và thử lại.</string>
@@ -588,7 +585,6 @@
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Điều hướng đến năm hiện tại %1$d</string>
     <string name="mtrl_picker_navigate_to_year_description">Điều hướng đến năm %1$d</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -889,7 +885,6 @@
     <string name="smart_reply_replace_error_toast">"Không thể thay thế. Hãy thử lại."</string>
     <string name="smart_reply_safety_blocked_message">"Không thể diễn đạt nội dung này. Hãy thử nội dung khác."</string>
     <string name="smart_reply_undo_error_toast">"Không thể hoàn tác. Hãy thử lại."</string>
-    <string name="smart_time_formatter" formatted="false">%02d:%02d</string>
     <string name="smart_year_formatter" formatted="false">Ngày %d tháng %d năm %04d</string>
     <string name="solar_chinese_holiday_1001">Quốc khánh</string>
     <string name="solar_chinese_holiday_101">Tết Dương lịch</string>
@@ -941,9 +936,7 @@
     <string name="state_off">Tắt</string>
     <string name="state_on">Bật</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="subtype_generic">%s</string>
     <string name="subtype_voice">Nhập liệu giọng nói Xiaomi Hyper XiaoAi</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

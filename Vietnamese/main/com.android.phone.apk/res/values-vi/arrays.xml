@@ -17,11 +17,6 @@
         <item>Tối đa 3 quá trình</item>
         <item>Tối đa 4 quá trình</item>
     </string-array>
-    <string-array name="battery_labels">
-        <item>0%</item>
-        <item>50%</item>
-        <item>100%</item>
-    </string-array>
     <string-array name="bluetooth_a2dp_codec_bits_per_sample_summaries">
         <item>Sử dụng lựa chọn hệ thống (Mặc định)</item>
         <item>16 bit/mẫu</item>
@@ -135,17 +130,6 @@
         <item>Đã bật lọc tiêu đề</item>
         <item>Bật lọc phương tiện Pkts</item>
         <item>Đã bật</item>
-    </string-array>
-    <string-array name="call_barring_incoming_display_values">
-        <item>Tắt</item>
-        <item>Chuyển vùng</item>
-        <item>Tất cả</item>
-    </string-array>
-    <string-array name="call_barring_outgoing_display_values">
-        <item>Tắt</item>
-        <item>Chặn cuộc gọi chuyển vùng</item>
-        <item>Chặn cuộc gọi quốc tế</item>
-        <item>Chặn cuộc gọi đi</item>
     </string-array>
     <string-array name="cdma_system_select_choices">
         <item>Chỉ mạng nhà</item>

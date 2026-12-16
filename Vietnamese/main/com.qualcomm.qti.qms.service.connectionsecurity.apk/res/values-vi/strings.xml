@@ -53,7 +53,6 @@
 	<string name="mtrl_picker_a11y_next_month">Chuyển tới tháng tiếp theo</string>
 	<string name="mtrl_picker_a11y_prev_month">Tới tháng trước</string>
 	<string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại là: %1$s</string>
-	<string name="mtrl_picker_date_header_selected">%1$s</string>
 	<string name="mtrl_picker_date_header_title">Vui lòng chọn một ngày</string>
 	<string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
 	<string name="mtrl_picker_day_of_week_column_header">Cột đại diện cho các ngày trong tuần: %1$s</string>
@@ -65,7 +64,6 @@
 	<string name="mtrl_picker_out_of_range">Không nằm trong phạm vi cho phép: %1$s</string>
 	<string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
 	<string name="mtrl_picker_range_header_only_start_selected">%1$s – ngày kết thúc</string>
-	<string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
 	<string name="mtrl_picker_range_header_title">Vui lòng chọn một phạm vi</string>
 	<string name="mtrl_picker_range_header_unselected">Ngày bắt đầu - ngày kết thúc</string>
 	<string name="mtrl_picker_save">Lưu</string>

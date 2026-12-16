@@ -1253,7 +1253,6 @@
     <string name="f23">Thời lượng: Không giới hạn</string>
     <string name="f24">Kính ngắm mở rộng đã tắt</string>
     <string name="f25">Kính ngắm mở rộng đã bật</string>
-    <string name="f26">%1$s %2$s</string>
     <string name="f27">Dấu chìm thiết bị đã tắt</string>
     <string name="f28">Dấu chìm thiết bị đã bật</string>
     <string name="f29">Nhãn thời gian đã tắt</string>
@@ -1685,9 +1684,7 @@
     <string name="ffy">Cuộc chiến với nhân bản.</string>
     <string name="ffz">Chụp ảnh tương tác.</string>
     <string name="fg0">Hãy khai phá theo ý tưởng của bạn.</string>
-    <string name="fg1">%d</string>
     <string name="fg2">Ảnh phân thân</string>
-    <string name="fg3">%d</string>
     <string name="fg4">Mẫu</string>
     <string name="fg5">Video phân thân</string>
     <string name="fg6">Phân thân chỉ hoạt động ở chế độ nằm ngang</string>
@@ -2079,10 +2076,8 @@
     <string name="fpr">Đang chờ có Wi-Fi để tải xuống</string>
     <string name="fps960_toast">Quay chuyển động chậm sẽ bắt đầu khi bộ hẹn giờ đạt đến chấm trắng</string>
     <string name="fps">Đang xóa các mục đã tải xuống</string>
-    <string name="fpt">%1$s, %2$s</string>
     <string name="fpu">%1$.2f Mb/s</string>
     <string name="fpv">Đơn âm</string>
-    <string name="fpw">%1$d × %2$d</string>
     <string name="fpx">Thay thế</string>
     <string name="fpy">Phụ đề</string>
     <string name="fpz">Bình luận</string>
@@ -2660,10 +2655,8 @@
     <string name="g75">không có</string>
     <string name="g76">Hủy</string>
     <string name="g77">OK</string>
-    <string name="g78">%1$s</string>
     <string name="g79">Chọn ngày</string>
     <string name="g7_">Ngày đã chọn</string>
-    <string name="g7a">%1$s</string>
     <string name="g7b">Ngày kết thúc %1$s</string>
     <string name="g7c">Định dạng không hợp lệ.</string>
     <string name="g7d">Ví dụ: %1$s</string>
@@ -2674,7 +2667,6 @@
     <string name="g7i">Nằm ngoài phạm vi: %1$s</string>
     <string name="g7j">Ngày bắt đầu – %1$s</string>
     <string name="g7k">%1$s – Ngày kết thúc</string>
-    <string name="g7l">%1$s – %2$s</string>
     <string name="g7m">Chọn dải ô</string>
     <string name="g7n">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="g7o">Lưu</string>
@@ -3125,8 +3117,6 @@
     <string name="gor">Vị trí</string>
     <string name="gos">Vị trí đường viền</string>
     <string name="got">Kích thước nội dung</string>
-    <string name="gou">%d</string>
-    <string name="gov">%d</string>
     <string name="gow">Trong suốt</string>
     <string name="gox">Xóa dấu chìm tùy chỉnh %d</string>
     <string name="goy">Ảnh dấu chìm tùy chỉnh %d</string>
@@ -3326,7 +3316,6 @@
     <string name="gv0">Độ sâu trường ảnh: %1$sm - %2$s</string>
     <string name="gv1">Kính ngắm mở rộng đã tắt</string>
     <string name="gv2">Kính ngắm mở rộng đã bật</string>
-    <string name="gv3">%1$s, %2$s</string>
     <string name="gv4">Hướng camera vào văn bản tiếng Trung hoặc tiếng Anh để nhận biết</string>
     <string name="gv5">Chủ nhật</string>
     <string name="gv6">Cn</string>
@@ -3590,7 +3579,6 @@
     <string name="h2s">Bạn có thể nhập tập tin DOC, DOCX và TXT. Hình ảnh, bảng và siêu liên kết sẽ không được hiển thị. Tập tin không được lớn hơn %1$d MB.</string>
     <string name="h2t">OK</string>
     <string name="h2u">Nhập văn bản</string>
-    <string name="h2v">%1$d/%2$d</string>
     <string name="h2w">Văn bản bạn nhập quá dài</string>
     <string name="h2x">Mở rộng</string>
     <string name="h2y">Xem trước phát</string>

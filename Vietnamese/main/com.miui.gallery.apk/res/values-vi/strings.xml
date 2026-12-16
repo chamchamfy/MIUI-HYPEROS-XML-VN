@@ -138,7 +138,6 @@
     <string name="ai_create_image_fail_by_illegal_photo">"Có vẻ như ảnh bạn tải lên vi phạm tiêu chuẩn cộng đồng của chúng tôi.\nHãy thử tạo ảnh AI với các ảnh khác."</string>
     <string name="ai_create_image_fail_by_net">"Không thể tạo ảnh AI. Máy chủ của chúng tôi đang quá tải. Hãy thử lại."</string>
     <string name="ai_create_image_photo_tip">Ảnh sẽ được xóa khỏi máy chủ của chúng tôi sau khi tạo Ảnh AI</string>
-    <string name="ai_create_image_queue_time">%1$s | %2$s</string>
     <string name="ai_create_image_tip">Ảnh sẽ được xóa khỏi máy chủ của chúng tôi sau khi tạo Ảnh AI</string>
     <string name="ai_create_remain_time" formatted="false">Thời gian chờ: %1s %2s</string>
     <string name="ai_creating_image_tip">"Bạn sẽ nhận được thông báo khi ảnh của bạn đã sẵn sàng"</string>
@@ -606,7 +605,6 @@
     <string name="byteShort">B</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="camera_needs_auto_backup_tip">Album máy ảnh phải được đồng bộ</string>
     <string name="camera_path">/DCIM/Camera</string>
     <string name="can_authorize_owner_albums_share_to_tv">Thử chia sẻ các mục</string>
@@ -631,7 +629,6 @@
     <string name="card_description_annual_peoples">Khuôn mặt, câu chuyện, địa điểm</string>
     <string name="card_description_annual_pets">Đuôi, móng vuốt và ria mép</string>
     <string name="card_description_annual_travel">Những điều bạn nhìn thấy trên đường</string>
-    <string name="card_description_from_to">%1$s - %2$s</string>
     <string name="card_license_add_succeed">Đã thêm thành công</string>
     <string name="card_license_add_to_commonly_used">Ghim</string>
     <string name="card_license_album">Thẻ và tài liệu của tôi</string>
@@ -699,7 +696,6 @@
     <string name="card_title_recent_memory">Ký ức gần đây</string>
     <string name="card_title_recent_place">%1$s hiện tại</string>
     <string name="card_title_someone">Tình bạn</string>
-    <string name="card_title_somewhere">%1$s</string>
     <string name="card_title_sports">Tập luyện</string>
     <string name="card_title_three_month_baby">Thời gian trôi nhanh</string>
     <string name="cast_devices_unavailable_desc">Đảm bảo cả thiết bị này và máy chiếu đều được kết nối vào cùng một mạng Wi-Fi</string>
@@ -724,7 +720,6 @@
     <string name="channel_low_name">Tin nhắn mới</string>
     <string name="channel_min_name">Thông báo ứng dụng</string>
     <string name="character_counter_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d / %2$d</string>
     <string name="check_ignored_content">Xem các mục đã bỏ qua</string>
     <string name="checked">Đã chọn</string>
     <string name="checked_something">Đã chọn %s</string>
@@ -1461,12 +1456,9 @@
     <string name="desc_gallery_widget_editor_font_type_list">Phông chữ</string>
     <string name="desc_gallery_widget_editor_selected_photo_list">Ảnh đã chọn</string>
     <string name="desc_gallery_widget_editor_text_position_list">Bố cục</string>
-    <string name="detail_hms">%1$d:%2$02d:%3$02d</string>
-    <string name="detail_ms">%1$02d:%2$02d</string>
     <string name="detail_title">Thông tin chi tiết</string>
     <string name="device_list_all">Tất cả thiết bị</string>
     <string name="device_list_more">Thêm</string>
-    <string name="device_name_with_ellipsize">%1$s…</string>
     <string name="device_offline">Thiết bị khác đang ngoại tuyến. Hãy thử lại.</string>
     <string name="device_status_failed">"Không thể gửi"</string>
     <string name="device_status_sending">Đang gửi…</string>
@@ -1532,7 +1524,6 @@
     <string name="download_with_metered_network_title">Bạn đã kết nối với mạng trả phí</string>
     <string name="download_without_wifi_msg">Sử dụng kết nối dữ liệu di động để tải xuống tập tin sẽ làm tăng sử dụng dữ liệu. Nếu bạn sử dụng quá giới hạn dữ liệu mà bạn đăng ký, nhà cung cấp dịch vụ sẽ tính phí bổ sung.</string>
     <string name="download_without_wifi_title">Cảnh báo sử dụng dữ liệu</string>
-    <string name="downloading_desc">%1$d/%2$d</string>
     <string name="downloading_dialog_message">Bạn có thể chọn chất lượng của ảnh đã tải xuống hoặc tắt tải xuống tự động trong Cài đặt.</string>
     <string name="downloading_title">Đang tải xuống ảnh từ Xiaomi Cloud</string>
     <string name="downloading_title_file">Đang tải xuống mục từ Xiaomi Cloud…</string>
@@ -1730,7 +1721,6 @@
     <string name="face_name_edit">Chỉnh sửa</string>
     <string name="face_name_input">Nhập tên</string>
     <string name="face_recommend">Gợi ý</string>
-    <string name="face_recommend_group_number">%1$d/%2$d</string>
     <string name="facebook_application_id" />
     <string name="fail_hint">"Không thể hoàn tất thao tác"</string>
     <string name="fail_reason_migrate">Đang xử lý mục… Vui lòng đợi một hoặc hai phút rồi thử lại.</string>
@@ -1770,7 +1760,6 @@
     <string name="feedback_my_reports">Phản hồi</string>
     <string name="feedback_problem">Báo cáo sự cố</string>
     <string name="feedback_suggest">Gửi đề xuất</string>
-    <string name="fileSizeSuffix">%1$s%2$s</string>
     <string name="file_cannot_print">"Không thể in mục này."</string>
     <string name="file_cannot_screen_throw">"Không thể phát trực tiếp mục này."</string>
     <string name="file_sending">Đang chuyển tệp…</string>
@@ -2055,7 +2044,6 @@
     <string name="foods_travel_title_two">Món ăn %1$s</string>
     <string name="frame_color_selector_talkback_hide">Ẩn chọn màu</string>
     <string name="frame_color_selector_talkback_show">Hiển thị chọn màu</string>
-    <string name="frame_current_position_talkback">%1$s %2$s %3$s</string>
     <string name="frame_not_support_image_ratio">Tỉ lệ này không được hỗ trợ</string>
     <string name="free_view_desc">Xem 3D</string>
     <string name="friday">Thứ Sáu</string>
@@ -2159,7 +2147,6 @@
     <string name="galleryplus_talkback_sound_track_item_ai_music">Nhạc nền tự động</string>
     <string name="galleryplus_talkback_sound_track_item_local_music">Nhạc nền cục bộ</string>
     <string name="galleryplus_talkback_sound_track_item_no_music">Không có nhạc nền</string>
-    <string name="galleryplus_talkback_subtitle_time">%1$s, %2$s - %3$s</string>
     <string name="galleryplus_talkback_unfocused_speed">Chưa chọn, tốc độ %sX.</string>
     <string name="galleryplus_v_agree">Đồng ý</string>
     <string name="galleryplus_v_cancel">Hủy</string>
@@ -2234,7 +2221,6 @@
     <string name="grant_permission_go_and_set">Đặt</string>
     <string name="grant_permission_go_and_set_2">Cài đặt</string>
     <string name="grant_permission_go_and_set_3">Cài đặt</string>
-    <string name="grant_permission_item">"%s"</string>
     <string name="grant_permission_manage_storage">Cần quyền truy cập</string>
     <string name="grant_permission_manage_storage_unlock">Mở khóa thiết bị và cho phép ứng dụng này truy cập tất cả các tệp để có thể xem các mục.</string>
     <string name="grant_permission_shortcut">Trước tiên, hãy cho phép ứng dụng này tạo các lối tắt trên màn hình chính.</string>
@@ -2919,7 +2905,6 @@
     <string name="movie_video_short">%d giây</string>
     <string name="msg_toast_recommend_widget_show_title_off">"Tên tiện ích sẽ không được hiển thị"</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
-    <string name="multi_file_name">%1$s, %2$s</string>
     <string name="multi_view_tip_button_text">Đã hiểu</string>
     <string name="multi_view_tip_sub_title">Mở rộng hai ngón tay ra hoặc di chuyển chúng lại gần nhau để điều chỉnh kích thước của các mục hiển thị.</string>
     <string name="multi_view_tip_title">Phóng to và thu nhỏ</string>
@@ -2927,7 +2912,6 @@
     <string name="must_pick_file">Chọn một ảnh</string>
     <string name="my_family">Trang chủ của tôi</string>
     <string name="name_split">, </string>
-    <string name="name_with_ellipsize">%1$s…%2$s</string>
     <string name="national_day">Quốc khánh</string>
     <string name="nearby_share">Chia sẻ gần đó</string>
     <string name="need_to_turn_on_network">"Thiết bị không được kết nối với internet"</string>
@@ -3322,7 +3306,6 @@
     <string name="people_page_photo">Ảnh thu nhỏ của một người</string>
     <string name="people_page_unname">Không có tên</string>
     <string name="people_photo">Ảnh có người này</string>
-    <string name="percent_sign">%</string>
     <string name="permissin_contract_desc">Để đặt tên người trong ảnh</string>
     <string name="permission_account_desc">Để đăng nhập và quản lý tài khoản hệ thống</string>
     <string name="permission_account_name">Truy cập tài khoản</string>
@@ -3367,7 +3350,6 @@
     <string name="photo_editor_crop_auto">Tự động</string>
     <string name="photo_editor_crop_auto_tips">Tự động cắt</string>
     <string name="photo_editor_crop_reset">Đặt lại</string>
-    <string name="photo_editor_crop_rotation_format">%d°</string>
     <string name="photo_editor_crop_size_free">Tùy chỉnh</string>
     <string name="photo_editor_crop_size_fullscreen">Toàn màn hình</string>
     <string name="photo_editor_crop_size_origin">Gốc</string>
@@ -3701,14 +3683,11 @@
     <string name="qr_invite_time_hint">Mã QR này có hiệu lực trong %d ngày</string>
     <string name="qr_invite_title">Lời mời bằng mã QR</string>
     <string name="quarterly_pets_title">Bạn đồng hành mềm mại</string>
-    <string name="quotation">"%s"</string>
-    <string name="ratio">%1$d%%</string>
     <string name="realme">Realme</string>
     <string name="realme_phone">Realme</string>
     <string name="rear_screen_cta_authorization_agree_button">Cấp quyền</string>
     <string name="recent_album_empty_title">"Chưa thêm ảnh mới gần đây"</string>
     <string name="recently_deleted">Đã xóa gần đây</string>
-    <string name="recipient_editor_count_format">%d</string>
     <string name="recommanded_face_abandon_tip">Đã xóa khỏi gợi ý</string>
     <string name="recommanded_face_added_tip">Đã thêm vào "%s"</string>
     <string name="recommend_category_title">"Lựa chọn của Thư viện"</string>
@@ -4409,7 +4388,6 @@
     <string name="search_guide_join_text1">%1$s và %2$s</string>
     <string name="search_guideword_hint">Thử tìm kiếm "%s"</string>
     <string name="search_hint">Chạm để tìm kiếm​</string>
-    <string name="search_history_content">"%s"</string>
     <string name="search_image_result_title">Kết quả tìm kiếm</string>
     <string name="search_login_now">Đăng nhập</string>
     <string name="search_login_sub_title">Đăng nhập để tìm thêm ảnh</string>
@@ -4549,7 +4527,6 @@
     <string name="share_album_action_mode_title">Kiểm soát quyền truy cập</string>
     <string name="share_album_add_share_photos">Thêm ảnh đã chia sẻ</string>
     <string name="share_album_auto_add_people">Chọn</string>
-    <string name="share_album_baby_age">%1$s</string>
     <string name="share_album_cancel_share">Dừng chia sẻ</string>
     <string name="share_album_change_background">Thay đổi ảnh nền</string>
     <string name="share_album_create_failed">Không thể tạo album chia sẻ</string>
@@ -4661,7 +4638,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="sky_dynamic">Động</string>
     <string name="sky_night">CH</string>
@@ -4889,7 +4865,6 @@
     <string name="sub_discard_negative_btn">Hủy bỏ</string>
     <string name="sub_discard_positive_btn">Lưu</string>
     <string name="success_create_quick_icon_on_desk">Đã tạo thành công</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
@@ -5183,9 +5158,7 @@
     <string name="tran_notification_preparing_title">Sắp chuyển ảnh và video của bạn</string>
     <string name="tran_notification_storage_msg">Nâng cấp gói lưu trữ để tiếp tục quá trình chuyển</string>
     <string name="tran_notification_storage_title">Không đủ dung lượng lưu trữ đám mây</string>
-    <string name="tran_notification_succeeded_msg">%1$d/%2$d | 100%%</string>
     <string name="tran_notification_succeeded_title">Đã chuyển ảnh và video thành công</string>
-    <string name="tran_notification_update_msg">%1$d/%2$d | %3$d%%</string>
     <string name="tran_notification_update_title">Đang chuyển ảnh và video của bạn…</string>
     <string name="transfer_banner_btn_check_and_migrate">Chuyển các mục</string>
     <string name="transfer_banner_btn_check_and_migrate_1">Chuyển các mục</string>
@@ -5290,7 +5263,6 @@
     <string name="update_check_title">Phiên bản hiện tại: %s</string>
     <string name="update_ignore">Bỏ qua phiên bản này</string>
     <string name="update_latest_version">Phiên bản hiện tại đã là mới nhất</string>
-    <string name="update_log_format" formatted="false">%s %s</string>
     <string name="update_network_error">Kiểm tra cài đặt mạng và thử lại</string>
     <string name="update_new_version">Có bản cập nhật khả dụng</string>
     <string name="update_title">Phiên bản %s hiện đã khả dụng</string>
@@ -5463,7 +5435,6 @@
     <string name="video_quality_8k">8K</string>
     <string name="video_quality_title_sub">Độ phân giải hiện tại: %1$s (≈%2$s)</string>
     <string name="video_seek_finish_talkback">Hiện tại ở: %1$s %2$s %3$s%4$s</string>
-    <string name="video_seek_position_talkback">%1$s %2$s %3$s%4$s</string>
     <string name="video_tags_enter">Hiển thị đánh dấu</string>
     <string name="video_with_time">Video được quay vào %s</string>
     <string name="video_with_time_and_location">Video được quay vào %1$s. Vị trí: %2$s.</string>

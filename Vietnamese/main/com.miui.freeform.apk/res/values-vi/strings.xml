@@ -515,7 +515,6 @@
     <string name="pref_key_g_bubble_settings_preview">pref_key_group_bubble_settings_preview</string>
     <string name="split_operation_guide_title">Cách sử dụng Chia đôi màn hình</string>
     <string name="status_bar_notification_info_overflow">999+</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="three_fingers_slide_horizontally_into_splitscreen_fold">Vuốt ngang trên màn hình bên trong bằng ba ngón tay để mở Chia đôi màn hình</string>
     <string name="three_fingers_slide_horizontally_into_splitscreen_pad">Vuốt ngang bằng ba ngón tay để mở Chia đôi màn hình</string>
     <string name="time_picker_label_minute">M</string>

@@ -253,7 +253,6 @@
     <string name="download_list_title_browser">Tải xuống</string>
     <string name="download_no_application">Không có ứng dụng hỗ trợ định dạng này</string>
     <string name="download_no_application_title">Không thể mở tập tin</string>
-    <string name="download_num_size">%1$s | %2$s</string>
     <string name="download_pending">Tải xuống đang chờ</string>
     <string name="download_remain_time">Còn lại</string>
     <string name="download_running">Đang tải xuống…</string>
@@ -295,7 +294,6 @@
     <string name="extract_file">Đang giải nén tệp…</string>
     <string name="feature_page_message">Không sử dụng được phiên bản ứng dụng này. Gỡ cài đặt và tải phiên bản mới từ GetApps.</string>
     <string name="feature_page_uninstall">Gỡ cài đặt</string>
-    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="file_exist_hint">Tệp này đã tồn tại</string>
     <string name="file_picker">Chọn vị trí</string>
     <string name="file_size">Kích thước</string>
@@ -577,7 +575,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="sniff_shortcut_cloudconfig_btn">Hiểu rồi</string>
     <string name="sniff_shortcut_create">Phím tắt đã được tạo</string>
@@ -640,7 +637,6 @@
     <string name="storage_sd_card">Thẻ SD</string>
     <string name="storage_usb">Bộ nhớ USB</string>
     <string name="subfile_list">Tệp</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

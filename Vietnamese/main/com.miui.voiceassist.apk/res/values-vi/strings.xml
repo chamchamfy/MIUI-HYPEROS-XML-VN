@@ -493,7 +493,6 @@
     <string name="attchement_feedback_like">Thích</string>
     <string name="attchement_feedback_like_response">Vui quá, tôi sẽ tiếp tục cố gắng!</string>
     <string name="attchement_feedback_prompt">Bạn có hài lòng với câu trả lời này không?</string>
-    <string name="audio_duration_min_sec">%1$02d:%2$02d</string>
     <string name="audio_local">Chọn âm thanh cục bộ</string>
     <string name="audio_occupied_error">"Micrô đang bận, không thể nghe thấy bạn."</string>
     <string name="audio_record">Ghi âm</string>
@@ -681,7 +680,6 @@
     <string name="cet_6_take_exam">Kỳ thi tiếng Anh cấp 6 đại học</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Giới hạn ký tự đã vượt quá %1$d trong %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chat_copy">Đã sao chép vào clipboard</string>
     <string name="chat_pop_copy">Sao chép</string>
     <string name="chat_record_delete_content_confirm">Bạn có chắc muốn xóa %1$d bản ghi hội thoại đã chọn?</string>
@@ -897,8 +895,6 @@
     <string name="daily_forecast_detail_date">tháng/ngày</string>
     <string name="daily_forecast_detail_hour_am">%1$s SA</string>
     <string name="daily_forecast_detail_hour_pm">%1$s CH</string>
-    <string name="daily_forecast_temperature_template">%1$s</string>
-    <string name="daily_forecast_temperature_transfer_template">%1$s / %2$s</string>
     <string name="daily_recommend">Gợi ý hàng ngày</string>
     <string name="data_hint">Dữ liệu chỉ mang tính tham khảo</string>
     <string name="data_parse_error">Lỗi phân tích dữ liệu.</string>
@@ -1041,7 +1037,6 @@
     <string name="document_over_limit">Tài liệu được chọn vượt quá %1$dM, vui lòng chọn lại</string>
     <string name="document_pin_failed">Ghim tài liệu thất bại, vui lòng thử lại</string>
     <string name="document_pin_success">Đã ghim tài liệu thành công</string>
-    <string name="document_size_date_format">%1$s | %2$s</string>
     <string name="document_unpin_failed">Bỏ ghim tài liệu thất bại, vui lòng thử lại</string>
     <string name="document_unpin_success">Đã bỏ ghim tài liệu thành công</string>
     <string name="dowmload_install_fail_tip">Tải xuống và cài đặt thất bại, vui lòng thử lại</string>
@@ -1187,7 +1182,6 @@
     <string name="extend_more">Mở rộng thêm</string>
     <string name="extend_morrow_time">Ngày hôm sau %1d:00</string>
     <string name="extend_start_time">Thời gian bắt đầu</string>
-    <string name="extend_time">%d:00</string>
     <string name="extension_loading_cancel_text">Đã hủy thao tác đang thực hiện.</string>
     <string name="extension_loading_default_time_out_text">Yêu cầu đã hết thời gian, vui lòng thử lại sau.</string>
     <string name="extension_loading_query_after_timeout_text">Xin lỗi, yêu cầu truy vấn đã hết thời gian.</string>
@@ -1355,7 +1349,6 @@
     <string name="gb_play_mode_start_miui_hint">Vui lòng tìm kiếm "Tăng tốc trò chơi" trong cài đặt điện thoại và bật tính năng này</string>
     <string name="gb_play_mode_start_title">Bật chế độ trò chơi</string>
     <string name="gb_play_model_kown">Tôi đã hiểu</string>
-    <string name="general_abstract_string">%1$s: %2$s</string>
     <string name="generate_all_field_str">Tạo tất cả các trường</string>
     <string name="generate_only_required_str">Tạo các trường bắt buộc</string>
     <string name="generating_search_enhance_summy">Đang thu thập thông tin trên toàn mạng...</string>
@@ -2039,13 +2032,11 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -2057,7 +2048,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -2090,7 +2080,6 @@
     <string name="multi_modal_doc_process_no_support_gallery_click">Hiện chưa hỗ trợ tải lên hình ảnh trong kỹ năng này</string>
     <string name="multi_modal_doc_retry">Thử lại</string>
     <string name="multi_modal_doc_summary">Đã phân tích xong, đang tìm hiểu…</string>
-    <string name="multi_modal_doc_upload_desc" formatted="false">%s | %s</string>
     <string name="multi_modal_doc_uploading">Đang tải tài liệu lên…</string>
     <string name="multi_modal_doc_uploading_toast">Đang tải tài liệu lên, vui lòng đặt câu hỏi sau</string>
     <string name="multi_modal_doc_uploading_touch_other_toast">Đang tải tài liệu lên, chưa hỗ trợ nhập liệu hỗn hợp</string>
@@ -2635,7 +2624,6 @@
     <string name="query_doc_hint_multimodal">Nhập câu hỏi hoặc gửi tài liệu</string>
     <string name="query_earphone_battery">Kiểm tra xem tai nghe còn bao nhiêu pin</string>
     <string name="query_edit_btn_content_description">Chỉnh sửa lại-nút</string>
-    <string name="query_edit_string">%1$s</string>
     <string name="query_guide_refresh_btn_text">Đổi cái khác</string>
     <string name="query_hint_multimodal">Nhập câu hỏi hoặc gửi hình ảnh</string>
     <string name="query_hint_multimodal_doc">Tóm tắt bài viết này</string>
@@ -2699,7 +2687,6 @@
     <string name="read_screen_background_music_dialog_close">Xong</string>
     <string name="read_screen_background_music_select">Chọn nhạc nền</string>
     <string name="read_screen_background_music_volume_adjust">Âm lượng</string>
-    <string name="read_screen_background_music_volume_percent">0%</string>
     <string name="read_screen_brisk">Sôi động</string>
     <string name="read_screen_content_click_retry_tip">"Không thể tải văn bản. Nhấn \"Phát\" để thử lại."</string>
     <string name="read_screen_content_click_retry_toast">"Không thể tải nội dung. Nhấn \"Thử lại\"."</string>
@@ -2839,7 +2826,6 @@
     <string name="reported_text">Đã phản hồi</string>
     <string name="request_exception">Ngoại lệ dữ liệu yêu cầu.</string>
     <string name="restrict_driving_and_text">và</string>
-    <string name="restrict_driving_format">%1$s  |  %2$s</string>
     <string name="result_guide_new_topic_alert">Hãy bắt đầu một chủ đề mới nhé</string>
     <string name="result_guide_new_topic_title">Chủ đề mới</string>
     <string name="result_guide_start_new_topic_title">Bắt đầu chủ đề mới</string>
@@ -3159,8 +3145,6 @@
     <string name="simulate_click_not_support_when_out_screen">Thao tác này không được hỗ trợ ở chế độ màn hình ngoài</string>
     <string name="skill_agreement_positive_text">Đã hiểu</string>
     <string name="skill_clear_record_hint">Đã xóa lịch sử trò chuyện, bạn có thể tiếp tục đặt câu hỏi về tài liệu này bất cứ lúc nào</string>
-    <string name="skill_display_name">"%1$s"</string>
-    <string name="skill_display_name_guide">%1$s</string>
     <string name="skill_not_support_input">Kỹ năng này hiện không hỗ trợ nhập liệu không phải văn bản</string>
     <string name="skill_not_support_input_image">Kỹ năng tài liệu hiện không hỗ trợ nhập liệu hình ảnh</string>
     <string name="skip">Bỏ qua</string>
@@ -3289,7 +3273,6 @@
     <string name="sub_title">Bài viết</string>
     <string name="success_note_text">Đã ghi âm xong</string>
     <string name="suffix">Phiên bản rút gọn</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_description">Tóm tắt</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
@@ -4053,16 +4036,12 @@
     <string name="wakeup_keyboard_input_title">Bàn phím</string>
     <string name="wakeup_page_title_default_text">Thử các kỹ năng AI này</string>
     <string name="wakeup_settings">Phương thức đánh thức</string>
-    <string name="weather_alert_msg">%1$s: %2$s</string>
     <string name="weather_aqi_fifteen_dates_time_format">Ngày d tháng M</string>
     <string name="weather_current_temperature_desc">Nhiệt độ hiện tại: %1$s</string>
     <string name="weather_current_weather_aqi_desc">Không khí %1$s</string>
-    <string name="weather_daily_forcast_wind_connect">%2$s %1$s</string>
     <string name="weather_data_source_time_format">yyyy-MM-dd\'T\'HH:mm:ssz</string>
     <string name="weather_hour_minute_time_format">HH:mm</string>
     <string name="weather_hourly_forcast_now">Bây giờ</string>
-    <string name="weather_hourly_forecast_bottom_aqi_chinese">%1$s %2$s</string>
-    <string name="weather_hourly_forecast_bottom_aqi_else">%1$s</string>
     <string name="weather_hourly_forecast_date">Ngày d tháng M</string>
     <string name="weather_hourly_forecast_title_24_hours_desc">Dự báo 24 giờ</string>
     <string name="weather_hourly_forecast_title_hourly_desc">Dự báo theo giờ</string>
@@ -4070,7 +4049,6 @@
     <string name="weather_no_wind">0</string>
     <string name="weather_slash">/</string>
     <string name="weather_temperature_unit">°</string>
-    <string name="weather_temperature_unit_C">%1$s℃</string>
     <string name="weather_today_prefix">Hôm nay:</string>
     <string name="weather_today_weather_aqi_desc">%1$s, không khí %2$s</string>
     <string name="weather_today_weather_change_desc">%1$s chuyển sang %2$s</string>
@@ -4099,7 +4077,6 @@
     <string name="what_can_say_ai">Tôi có thể trò chuyện với Mi AI không?</string>
     <string name="what_device_can_connect">Tôi có thể kết nối với những thiết bị nào?</string>
     <string name="whole_achievement_group_card_title">Thành tích hiện tại của World Cup</string>
-    <string name="widget_22_course_time" formatted="false">%s-%s</string>
     <string name="widget_course_else">Còn %d bài học</string>
     <string name="widget_course_head_present_week_holiday">Đang nghỉ</string>
     <string name="widget_course_in_progress">Đang diễn ra</string>
@@ -4509,7 +4486,6 @@
     <string name="xmbluetooth_ota_update">Nâng cấp firmware</string>
     <string name="xmbluetooth_ota_update_device">%1$s firmware nâng cấp</string>
     <string name="xmbluetooth_pair_success_need_upgrade">Ghép nối thành công, thiết bị cần nâng cấp</string>
-    <string name="xmbluetooth_percent">%1$d%%</string>
     <string name="xmbluetooth_please_wait">Vui lòng chờ…</string>
     <string name="xmbluetooth_power_save">Chế độ tiết kiệm năng lượng</string>
     <string name="xmbluetooth_power_save_details">Khi tắt, Bluetooth sẽ vẫn giữ kết nối, thiết bị sẽ không vào chế độ chờ/tắt tự động</string>

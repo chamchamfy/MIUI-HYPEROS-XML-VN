@@ -228,9 +228,6 @@
     <plurals name="pa_express_widget_list_panel_subtitle_total">
         <item quantity="other">%d chuyển phát nhanh</item>
     </plurals>
-    <plurals name="pa_picker_app_list_widget_count">
-        <item quantity="other">%1$d</item>
-    </plurals>
     <plurals name="pa_picker_detail_suit_price_suffix">
         <item quantity="other">%s đồng xu gạo</item>
     </plurals>

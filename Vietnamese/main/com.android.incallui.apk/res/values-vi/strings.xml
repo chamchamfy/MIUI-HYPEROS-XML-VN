@@ -629,7 +629,6 @@
     <string name="relay_call_unable_to_work">"Không thể sử dụng tính năng này cho các cuộc gọi chuyển tiếp"</string>
     <string name="relay_call">Chuyển tiếp</string>
     <string name="relay_device_local">Thiết bị này</string>
-    <string name="relay_device_route_name">%1$s(%2$s)</string>
     <string name="relay_device_type_iphone">iPhone</string>
     <string name="relay_device_type_pc">Máy tính</string>
     <string name="relay_known">Tôi đã biết</string>

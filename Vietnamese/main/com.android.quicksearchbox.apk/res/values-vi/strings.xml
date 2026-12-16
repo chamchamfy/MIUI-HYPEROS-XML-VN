@@ -106,7 +106,6 @@
     <string name="change_setting_engine">Chọn công cụ tìm kiếm</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -527,7 +526,6 @@
     <string name="history_arrow_up_description">Nhập mục từ lịch sử tìm kiếm hoặc duyệt web</string>
     <string name="history_earlier">Trước đó</string>
     <string name="history_group">dd/MM/yyyy</string>
-    <string name="history_item_sub">%s…</string>
     <string name="history_no_more">Không còn mục nào nữa</string>
     <string name="history_search_none">Không có mục nào ở đây</string>
     <string name="history_searched">Lịch sử tìm kiếm</string>
@@ -708,9 +706,7 @@
     <string name="mtrl_picker_announce_current_selection_none">không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -721,7 +717,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
     <string name="mtrl_picker_start_date_description">Ngày bắt đầu %1$s</string>
@@ -760,7 +755,6 @@
     <string name="open_app_confirm_message">Cho phép trang này mở %s?</string>
     <string name="other">Khác</string>
     <string name="page_search_hint">Đang tìm kiếm…</string>
-    <string name="page_search_result" formatted="false">%d/%d</string>
     <string name="password_toggle_content_description">Hiển thị mật khẩu</string>
     <string name="permission">quyền</string>
     <string name="permission_cancel">Hủy</string>
@@ -859,7 +853,6 @@
     <string name="search_main_preference_activity_title">Quản lý tìm kiếm</string>
     <string name="search_menu_title">Tìm kiếm</string>
     <string name="search_result_skip_text">Bỏ qua</string>
-    <string name="search_result_skip_timer_text">(%d)</string>
     <string name="search_settings">Cài đặt tìm kiếm</string>
     <string name="search_sources">Mục có thể tìm kiếm</string>
     <string name="search_suggestions_description">Từ khóa tìm kiếm được đề xuất</string>
@@ -965,7 +958,6 @@
     <string name="sug_search_album">Ảnh thẻ, Ảnh chụp chung, Ảnh tốt nghiệp, Trẻ em, Làm móng, Chó, Cún con, Chó Golden, Mèo, Mèo con, Cá, Cá nhỏ, Hóa đơn, Hợp đồng, Chứng minh nhân dân, Giấy tờ, Giấy đăng ký xe, Sổ hộ khẩu, Chứng chỉ, Bằng tốt nghiệp, Giấy phép kinh doanh, Giấy phép lái xe, Thẻ học sinh, Thẻ sinh viên, Giấy chứng nhận kết hôn, Hộ chiếu, Giấy chứng nhận quyền sở hữu, Sổ đỏ, Thẻ ngân hàng, Tốt nghiệp, Sinh nhật, Ảnh sinh nhật, Phong cảnh, Mặt trăng, Mây, Tuyết, Biển, Bánh ngọt, Rượu, Trà sữa, Cà phê, Xe, Thuốc, Hoa</string>
     <string name="sug_search_album_guide">Ảnh thẻ, Ảnh chụp chung, Ảnh tốt nghiệp, Trẻ em, Làm móng, Cún con, Chó Golden, Mèo con, Cá nhỏ, Hóa đơn, Hợp đồng, Chứng minh nhân dân, Giấy tờ, Giấy đăng ký xe, Sổ hộ khẩu, Chứng chỉ, Bằng tốt nghiệp, Giấy phép kinh doanh, Giấy phép lái xe, Thẻ học sinh, Thẻ sinh viên, Giấy chứng nhận kết hôn, Hộ chiếu, Giấy chứng nhận quyền sở hữu, Sổ đỏ, Thẻ ngân hàng, Tốt nghiệp, Ảnh tốt nghiệp, Sinh nhật, Ảnh sinh nhật, Phong cảnh, Mặt trăng, Mây, Tuyết, Biển, Bánh ngọt, Rượu, Trà sữa, Cà phê, Ô tô, Dược phẩm, Hoa</string>
     <string name="suggest_open_app_failed">Không thể mở ứng dụng này</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

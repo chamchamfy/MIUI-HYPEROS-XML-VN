@@ -183,10 +183,8 @@
     <string name="exo_download_paused_for_network">Tải xuống đang chờ mạng</string>
     <string name="exo_download_paused_for_wifi">Tải xuống đang chờ WLAN</string>
     <string name="exo_download_removing">Đang xóa tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mbps</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">CC</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -545,7 +543,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">Thông báo</string>
     <string name="snackbar_pane_title">Cảnh báo</string>
     <string name="solar_term_autumn_begins">Lập Thu</string>

@@ -138,7 +138,6 @@
     <string name="byteShort">B</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -203,7 +202,6 @@
     <string name="change_sticker">Chọn biểu tượng khác</string>
     <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trong số %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -602,7 +600,6 @@
     <string name="favorite_ringtone">Nhạc chuông</string>
     <string name="favorite_screen_cap">Ảnh chụp màn hình</string>
     <string name="female">Nữ</string>
-    <string name="fileSizeSuffix">%1$s %2$s</string>
     <string name="file_already_downlaoded">Đã lưu tập tin \"%1$s\"</string>
     <string name="file_cloud_guide_message_content">Với tệp trực tuyến, bạn có thể xem tất cả các loại tệp, bao gồm cả những tệp quá lớn để xem trên thiết bị của bạn. Điều này yêu cầu kết nối internet để tải lên và xử lý tệp trên đám mây. Sau khi xử lý hoàn tất, các tệp đám mây này sẽ được xóa tự động.</string>
     <string name="file_cloud_parsing">Đang xử lý trên đám mây…</string>
@@ -620,7 +617,6 @@
     <string name="file_dowloading">Đang lưu tệp…</string>
     <string name="file_error_cannt_view">"Đã xảy ra lỗi. Không thể xem tệp."</string>
     <string name="file_exception">"Đã xảy ra lỗi tệp. Không thể chuyển đổi."</string>
-    <string name="file_fail_content">%1$s. %2$s.</string>
     <string name="file_info_canread">Có thể đọc:</string>
     <string name="file_info_canwrite">Có thể ghi:</string>
     <string name="file_info_ishidden">Ẩn:</string>
@@ -1132,11 +1128,9 @@
     <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -1148,7 +1142,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi ngày</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1688,7 +1681,6 @@
     <string name="search_result_hint4">\"</string>
     <string name="search_result_hint5">\"</string>
     <string name="search_result_hint6">(%d mục)</string>
-    <string name="search_result_hint7">(%d)</string>
     <string name="search_result_more">Thêm</string>
     <string name="search_statistic_appname">nguồn</string>
     <string name="search_statistic_tag">nhãn</string>
@@ -1772,14 +1764,12 @@
     <string name="shortcut_msg">Thêm lối tắt Màn hình chính cho video phổ biến</string>
     <string name="show_message">Bạn cần phải tải xuống trước khi có thể mở tập tin này.</string>
     <string name="sign_description">Đang đăng nhập…</string>
-    <string name="sign_percent">%</string>
     <string name="signin_error">Không kết nối được với máy chủ. Kiểm tra kết nối mạng của bạn.</string>
     <string name="signin_success">"Bạn đã đăng nhập\n Bạn được tăng %1$s dung lượng miễn phí"</string>
     <string name="size_lv1">Nhỏ hơn %d KB</string>
     <string name="size_lv2" formatted="false">%1d KB - %2d MB</string>
     <string name="size_lv3" formatted="false">%1d MB - %2d MB</string>
     <string name="size_lv4" formatted="false">%1d MB - %2d MB</string>
-    <string name="size_lv5" formatted="false">%1d</string>
     <string name="size_lv6">Lớn hơn %d GB</string>
     <string name="sk">3qy6ngTb0P+etx</string>
     <string name="skip">Bỏ qua</string>
@@ -1868,7 +1858,6 @@
     <string name="storage_usb_description">Lưu trữ USB</string>
     <string name="storage_warning">Không thể sử dụng bộ nhớ ngoài</string>
     <string name="subtitle_report_video">Từ %1$s</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

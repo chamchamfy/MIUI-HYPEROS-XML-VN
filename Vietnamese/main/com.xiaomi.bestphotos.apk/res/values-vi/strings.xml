@@ -11,10 +11,8 @@
     <string name="a11y_pose_reference_image">Ảnh tham khảo tư thế</string>
     <string name="a11y_preview_image">Ảnh xem trước thứ %1$d của %2$s</string>
     <string name="a11y_return">Quay lại trang trước</string>
-    <string name="a11y_scenery_card">%1$s, %2$s, %3$s</string>
     <string name="a11y_scenery_cover_image">Ảnh bìa của %s</string>
     <string name="a11y_select_city">Chọn thành phố, hiện tại: %s</string>
-    <string name="a11y_spot_card">%1$s, %2$s</string>
     <string name="a11y_view_details">Xem chi tiết</string>
     <string name="a11y_walk_guide_step_image">Ảnh tham khảo bước %d</string>
     <string name="abc_action_bar_home_description">Về trang chính</string>
@@ -82,7 +80,6 @@
     <string name="btn_shoot">Chụp ảnh</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -280,7 +277,6 @@
     <string name="label_distance_format">Cách bạn %s</string>
     <string name="label_important_notice">Lưu ý quan trọng</string>
     <string name="label_opening_hours">Giờ mở cửa %s</string>
-    <string name="label_page_index">%1$d / %2$d</string>
     <string name="label_shoot_same">Chụp ảnh</string>
     <string name="label_step_number">Bước %d</string>
     <string name="label_ticket_info">Vé: %s</string>
@@ -920,7 +916,6 @@
     <string name="stub_city_picker">Chọn thành phố</string>
     <string name="stub_recommend_sceneries">Điểm đến được đề xuất</string>
     <string name="stub_recommend_spots">Góc chụp được đề xuất</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

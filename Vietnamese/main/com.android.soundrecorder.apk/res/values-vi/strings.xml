@@ -65,8 +65,6 @@
     <string name="airecorder_text_btn_complete">Hoàn tất</string>
     <string name="airecorder_text_btn_pause">Tạm dừng</string>
     <string name="airecorder_text_btn_resume">Tiếp tục ghi âm</string>
-    <string name="airecorder_timer_format_three_sections" formatted="false">%02d:%02d:%02d</string>
-    <string name="airecorder_timer_format_two_sections" formatted="false">%02d:%02d</string>
     <string name="alert_message_clear_records">Xóa các bản ghi âm đã chọn?</string>
     <string name="alert_message_delete_local_record">Xóa bản ghi âm này?</string>
     <string name="alert_message_delete_record">Xóa ghi âm từ thiết bị cũng đồng thời xóa từ Xiaomi Cloud. Vẫn xóa ngay?</string>
@@ -105,7 +103,6 @@
     <string name="button_start_now">Tải xuống</string>
     <string name="calendar_date_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="calendar_date_picker_a11y_prev_month">Chuyển sang tháng trước</string>
-    <string name="calendar_date_picker_day_of_week_column_header">%1$s</string>
     <string name="call_notification_answer_action">Trả lời</string>
     <string name="call_notification_answer_video_action">Cuộc gọi video</string>
     <string name="call_notification_decline_action">Từ chối</string>
@@ -134,7 +131,6 @@
     <string name="cant_generate_summary_by_network_error1">"Đã xảy ra lỗi mạng. "</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="chinese_day_1">Mùng 1</string>
     <string name="chinese_day_10">Mùng 10</string>
     <string name="chinese_day_11">11</string>
@@ -577,9 +573,7 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
     <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
@@ -590,7 +584,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
     <string name="mtrl_picker_start_date_description">Ngày bắt đầu %1$s</string>
@@ -1101,8 +1094,6 @@
     <string name="recording_quality_standard">Chất lượng tiêu chuẩn</string>
     <string name="recording_status_focus_notification">Đang ghi âm</string>
     <string name="recording_stopped">Đã dừng</string>
-    <string name="recording_timer_format_four_sections" formatted="false">%02d:%02d:%02d.%02d</string>
-    <string name="recording_timer_format_three_sections" formatted="false">%02d:%02d.%02d</string>
     <string name="recovery">Khôi phục</string>
     <string name="recovery_failed_dialog_button">Đã hiểu</string>
     <string name="recovery_failed_dialog_title">Lưu ý</string>
@@ -1198,7 +1189,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_silence">Bỏ qua các đoạn im lặng</string>
     <string name="solar_chinese_holiday_1001">Quốc khánh</string>
@@ -1261,7 +1251,6 @@
     <string name="stop_status_focus_notification">Đã hoàn thành ghi âm</string>
     <string name="storage_permission_dialog_title">Cần quyền lưu trữ</string>
     <string name="summary">Tóm tắt AI</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_content_more">Số lượng ký tự quá nhiều, không khởi tạo tóm tắt</string>
     <string name="summary_content_need_deal">Nhiệm vụ</string>
     <string name="summary_content_result_content">Nội dung chính</string>
@@ -1367,9 +1356,6 @@
     <string name="time_picker_dialog_title">Đặt giờ</string>
     <string name="time_picker_label_hour">H</string>
     <string name="time_picker_label_minute">M</string>
-    <string name="timer_format" formatted="false">%02d:%02d</string>
-    <string name="timer_format_three_sections" formatted="false">%02d:%02d:%02d</string>
-    <string name="timer_format_two_sections" formatted="false">%02d:%02d</string>
     <string name="tip_recognize">Vui lòng đợi…</string>
     <string name="tips_for_asr_in_progress">Đang chuyển văn bản và tóm tắt bằng AI %s</string>
     <string name="tips_for_asr_running">Một phiên chuyển văn bản khác đang được thực hiện…</string>

@@ -66,7 +66,6 @@
     <string name="change_device_launcher">Thay đổi trình khởi chạy thiết bị</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
     <string name="close">Đóng</string>
     <string name="close_list">Đóng danh sách</string>
@@ -180,9 +179,7 @@
     <string name="info_anim_title_2">Tắt công việc khi bạn hoàn tất</string>
     <string name="install_creditor_app_description">Cài đặt ứng dụng %1$s trên thiết bị này</string>
     <string name="item_view_role_description">Tab</string>
-    <string name="join_many_items_first">%1$s, %2$s</string>
     <string name="join_many_items_last">%1$s và %2$s</string>
-    <string name="join_many_items_middle">%1$s, %2$s</string>
     <string name="join_two_items">%1$s và %2$s</string>
     <string name="just_a_sec">Chờ một lát…</string>
     <string name="launcher_app_cant_be_used_by_work_profile">Ứng dụng launcher này không thể được sử dụng bởi hồ sơ công việc của bạn</string>
@@ -227,7 +224,6 @@
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">OK</string>
     <string name="mtrl_picker_date_format">dd MMM,yyyy</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_header_prompt">Chọn một ngày</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Chuyển đến năm hiện tại %1$d</string>

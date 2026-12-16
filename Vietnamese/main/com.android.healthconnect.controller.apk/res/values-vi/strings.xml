@@ -97,7 +97,6 @@
     <string name="auto_delete_title">Tự động xóa</string>
     <string name="automatic_export_off">Tắt</string>
     <string name="automatic_export_on">Bật</string>
-    <string name="automatic_export_status">%1$s • %2$s</string>
     <string name="automatic_export_switch_text">Sử dụng xuất dữ liệu theo lịch</string>
     <string name="back_button">Quay lại</string>
     <string name="back_extension">Gập lưng</string>
@@ -195,7 +194,6 @@
     <string name="browse_health_records_intro">Điều này bao gồm tất cả các hồ sơ sức khỏe được đồng bộ hóa và thêm vào Health Connect. Đây có thể không phải là toàn bộ hồ sơ y tế của bạn và không bao gồm mô tả y tế về hồ sơ sức khỏe của bạn.</string>
     <string name="browse_medical_data">Duyệt qua hồ sơ sức khỏe</string>
     <string name="browse_medical_data_subtitle">Xem hồ sơ sức khỏe của bạn và những ứng dụng nào có quyền truy cập các hồ sơ đó</string>
-    <string name="bulleted_content">• %1$s</string>
     <string name="burpee">Burpee</string>
     <string name="caffeine">Caffeine</string>
     <string name="calcium">Canxi</string>
@@ -211,7 +209,6 @@
     <string name="cervical_mucus_write_content_description">Ghi dịch nhầy cổ tử cung</string>
     <string name="character_counter_content_description">Đã nhập %1$d/%2$d ký tự</string>
     <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
-    <string name="character_counter_pattern">%1$d/%</string>
     <string name="check_for_updates">Kiểm tra bản cập nhật</string>
     <string name="check_for_updates_description">Đảm bảo các ứng dụng đã cài đặt được cập nhật mới nhất</string>
     <string name="chloride">Clorua</string>
@@ -245,15 +242,10 @@
     <string name="current_allow_mode_while_in_use">Hiện tại, %1$s có thể truy cập dữ liệu thể dục và sức khỏe khi đang sử dụng</string>
     <string name="cycle_tracking_category_lowercase">Theo dõi chu kỳ kinh nguyệt</string>
     <string name="cycle_tracking_category_uppercase">Theo dõi chu kỳ</string>
-    <string name="cycling_cadence_series_range">%1$s - %2$s</string>
     <string name="cycling_cadence_series_range_long">Từ %1$s đến %2$s</string>
     <string name="cycling_rpm">{count, plural, =1 {1 vòng/phút} other {# vòng/phút}}</string>
     <string name="cycling_rpm_long">{count, plural, =1 {1 vòng mỗi phút} other {# vòng mỗi phút}}</string>
     <string name="dancing">Khiêu vũ</string>
-    <string name="data_entry_header_date_range_with_source_app">%1$s • %2$</string>
-    <string name="data_entry_header_date_range_without_source_app">%1$s</string>
-    <string name="data_entry_header_with_source_app">%1$s • %2$s</string>
-    <string name="data_entry_header_without_source_app">%1$s</string>
     <string name="data_restore_in_progress_content">Health Connect đang khôi phục dữ liệu và quyền. Quá trình này có thể mất một lúc.</string>
     <string name="data_restore_in_progress_dialog_button">Đã hiểu</string>
     <string name="data_restore_in_progress_dialog_title">Đang khôi phục Health Connect</string>
@@ -269,7 +261,6 @@
     <string name="data_sources_help_link">Cách hoạt động của nguồn và mức độ ưu tiên</string>
     <string name="data_title">Dữ liệu và quyền truy cập</string>
     <string name="data_totals_header">Tổng dữ liệu</string>
-    <string name="date_owner_format">%1$s • %2$s</string>
     <string name="date_picker_day">Ngày</string>
     <string name="date_picker_month">Tháng</string>
     <string name="date_picker_week">Tuần</string>
@@ -316,7 +307,6 @@
     <string name="distance_unit_miles_label">Dặm</string>
     <string name="distance_unit_title">Khoảng cách</string>
     <string name="distance_uppercase_label">Quãng đường</string>
-    <string name="distance_with_variable_rest_goal_formatted">%1$s@%2$s</string>
     <string name="distance_write_content_description">Ghi khoảng cách</string>
     <string name="double_arm_triceps_extension">Đẩy tạ đôi tập cơ tam đầu bằng cả hai tay</string>
     <string name="dumbbell_curl_left_arm">Cuốn tạ đơn tay trái</string>
@@ -388,8 +378,6 @@
     <string name="export_notification_free_up_space_intent_button">Giải phóng dung lượng</string>
     <string name="export_notification_set_up_intent_button">Thiết lập</string>
     <string name="exposed_dropdown_menu_content_description">Hiển thị menu thả xuống</string>
-    <string name="feet_inches_format">%1$s%2$s</string>
-    <string name="feet_inches_format_long">%1$s</string>
     <string name="fencing">Đấu kiếm</string>
     <string name="fitness_and_wellness">Thể dục và sức khỏe</string>
     <string name="fitness_permissions">Thể dục và sức khỏe</string>
@@ -424,7 +412,6 @@
     <string name="heart_rate_long_value">{count, plural, =1 {1 nhịp mỗi phút} other {# nhịp mỗi phút}}</string>
     <string name="heart_rate_lowercase_label">Nhịp tim</string>
     <string name="heart_rate_read_content_description">Đọc nhịp tim</string>
-    <string name="heart_rate_series_range">%1$s - %2$s</string>
     <string name="heart_rate_series_range_long">Từ %1$s đến %2$s</string>
     <string name="heart_rate_uppercase_label">Nhịp tim</string>
     <string name="heart_rate_value">{count, plural, =1 {1 nhịp/phút} other {# nhịp/phút}}</string>
@@ -475,7 +462,6 @@
     <string name="home_subtitle">Quản lý dữ liệu sức khỏe và thể chất trên thiết bị của bạn và kiểm soát ứng dụng nào có quyền truy cập</string>
     <string name="hour_duration">%1$sh</string>
     <string name="hour_duration_accessibility">{count, plural, =1 {1 giờ} other {# giờ}}</string>
-    <string name="hour_minute_duration_accessibility">%1$s %2$s</string>
     <string name="hour_minute_duration_short">%1$s godz %2$sm</string>
     <string name="hula_hoop">Hưởng ứng vòng lắc</string>
     <string name="hydration_lowercase_label">Lượng nước uống</string>
@@ -537,7 +523,6 @@
     <string name="laboratory_results_content_description">Đọc kết quả xét nghiệm</string>
     <string name="laboratory_results_lowercase_label">Kết quả xét nghiệm</string>
     <string name="laboratory_results_uppercase_label">Kết quả xét nghiệm</string>
-    <string name="last_export_file_location">%1$s • %2$s</string>
     <string name="last_export_time">Lần xuất dữ liệu trước: %1$s</string>
     <string name="last_export_time_hours_ago">{count, plural, =1 {Lần xuất dữ liệu trước: 1 giờ trước} other {Lần xuất dữ liệu trước: # giờ trước}}</string>
     <string name="last_export_time_minutes_ago">{count, plural, =1 {Lần xuất dữ liệu trước: 1 phút trước} other {Lần xuất dữ liệu trước: # phút trước}}</string>
@@ -667,7 +652,6 @@
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
     <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
     <string name="mtrl_picker_navigate_to_current_year_description">Chuyển đến năm hiện tại %1$d</string>
     <string name="mtrl_picker_navigate_to_year_description">Chuyển đến năm %1$d</string>
@@ -695,7 +679,6 @@
     <string name="navigation_previous_day">Ngày hôm qua</string>
     <string name="navigation_selected_day">Ngày đã chọn</string>
     <string name="needs_updating_apps_section_title">Cần cập nhật</string>
-    <string name="next_export_file_location">%1$s • %2$s</string>
     <string name="next_export_text">Sắp bắt đầu xuất dữ liệu tiếp theo</string>
     <string name="next_export_time">Lần xuất tiếp theo: %1$s</string>
     <string name="niacin">Niacin</string>
@@ -711,7 +694,6 @@
     <string name="not_selected">Chưa chọn</string>
     <string name="not_set">Chưa được đặt</string>
     <string name="not_used_in_past_24_hours">Không sử dụng trong 24 giờ qua</string>
-    <string name="nutrient_with_value">%1$s: %2$s</string>
     <string name="nutrition_category_lowercase">Dinh dưỡng</string>
     <string name="nutrition_category_uppercase">Dinh dưỡng</string>
     <string name="nutrition_lowercase_label">Dinh dưỡng</string>
@@ -746,7 +728,6 @@
     <string name="paragliding">Dù lượn</string>
     <string name="password_toggle_content_description">Hiện mật khẩu</string>
     <string name="pause">Tạm dừng</string>
-    <string name="performance_goals_range">%1$s - %2$s</string>
     <string name="period_day">Ngày kinh nguyệt thứ %1$d trong tổng số %2$d ngày</string>
     <string name="period_length">{count, plural, =1 {Kỳ kinh (1 ngày)} other {Kỳ kinh (# ngày)}}</string>
     <string name="permgroupdesc_health">Truy cập dữ liệu sức khỏe của bạn</string>
@@ -769,14 +750,10 @@
     <string name="phosphorus">Phốt pho</string>
     <string name="pilates">Pilates</string>
     <string name="plank">Tấm ván</string>
-    <string name="planned_exercise_block_a11y_title">%1$s %2$s</string>
     <string name="planned_exercise_block_repetitions">{count, plural, =1 {1 lần} other {# lần}}</string>
-    <string name="planned_exercise_block_title">%1$s: %2$s</string>
     <string name="planned_exercise_lowercase_label">Kế hoạch tập luyện</string>
     <string name="planned_exercise_read_content_description">Đọc kế hoạch tập luyện</string>
     <string name="planned_exercise_session_notes_title">Ghi chú</string>
-    <string name="planned_exercise_session_title">%1$s • %2$s</string>
-    <string name="planned_exercise_step_title">%</string>
     <string name="planned_exercise_uppercase_label">Kế hoạch tập luyện</string>
     <string name="planned_exercise_write_content_description">Viết kế hoạch tập luyện</string>
     <string name="playstore_app_title">Cửa hàng Play</string>
@@ -813,7 +790,6 @@
     <string name="raw_fhir_field_value">%1$s Trường %2$s Giá trị</string>
     <string name="raw_fhir_open_bracket">%1$sDấu ngoặc vuông mở.</string>
     <string name="raw_fhir_title">Dữ liệu nguồn</string>
-    <string name="raw_fhir_value">%1$s: %2$s.</string>
     <string name="read_data_access_label">Đọc: %s</string>
     <string name="read_permission_category">Cho phép “%1$s” đọc</string>
     <string name="recent_access_empty_state_description">Các ứng dụng gần đây truy cập dữ liệu của bạn sẽ tự động hiển thị ở đây</string>
@@ -829,7 +805,6 @@
     <string name="remove_one_permission_for_all">Xóa quyền truy cập của %s cho tất cả các ứng dụng trên đồng hồ của bạn?</string>
     <string name="removed_additional_permissions_toast">Đã xóa quyền bổ sung đối với ứng dụng này</string>
     <string name="repetitions">{count, plural, =1 {1 hiệp} other {# hiệp}}</string>
-    <string name="repetitions_format">%1$s: %2$s</string>
     <string name="repetitions_long">{count, plural, =1 {1 lần lặp} other {# lần lặp}}</string>
     <string name="request_fitness_permissions_data_access_type_read">Chọn dữ liệu bạn muốn ứng dụng này đọc từ Health Connect</string>
     <string name="request_fitness_permissions_data_access_type_read_write">Chọn dữ liệu bạn muốn ứng dụng này đọc hoặc ghi vào Health Connect</string>
@@ -908,7 +883,6 @@
     <string name="send_feedback">Gửi phản hồi</string>
     <string name="send_feedback_description">"Cho chúng tôi biết bạn muốn ứng dụng sức khỏe và thể chất nào hoạt động cùng Health Connect"</string>
     <string name="separator">", "</string>
-    <string name="session_title">%2$s • %1$s</string>
     <string name="set_auto_delete_button">Đặt tự động xóa</string>
     <string name="set_units_title">Đặt đơn vị</string>
     <string name="settings_and_help_header">Cài đặt và trợ giúp</string>
@@ -946,11 +920,9 @@
     <string name="sleep_lowercase_label">Giấc ngủ</string>
     <string name="sleep_read_content_description">Đọc giấc ngủ</string>
     <string name="sleep_session_default">%1$s đang ngủ</string>
-    <string name="sleep_session_with_one_field">%1$s</string>
     <string name="sleep_stage_awake">Thức</string>
     <string name="sleep_stage_awake_in_bed">Thức trên giường</string>
     <string name="sleep_stage_deep">Ngủ sâu</string>
-    <string name="sleep_stage_default">%1$s %2$s</string>
     <string name="sleep_stage_light">Ngủ nông</string>
     <string name="sleep_stage_out_of_bed">Ra khỏi giường</string>
     <string name="sleep_stage_rem">Ngủ mơ (REM)</string>
@@ -1010,7 +982,6 @@
     <string name="strength_training">Tập luyện sức mạnh</string>
     <string name="stretching">Giãn cơ</string>
     <string name="sugar">Đường</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="surfing">Lướt sóng</string>
     <string name="swimming_backstroke">Bơi ngửa</string>
     <string name="swimming_breaststroke">Bơi ếch</string>
@@ -1063,7 +1034,6 @@
     <string name="things_to_try">Việc nên thử</string>
     <string name="this_month_header">Tháng này</string>
     <string name="this_week_header">Tuần này</string>
-    <string name="time_range">%1$s - %2$s</string>
     <string name="time_range_long">Từ %1$s đến %2$s</string>
     <string name="today_header">Hôm nay</string>
     <string name="total_calories_burned">Tổng: %1$s</string>

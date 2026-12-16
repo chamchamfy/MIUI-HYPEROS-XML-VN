@@ -79,7 +79,6 @@
     <string name="app_detail_other_version">Phiên bản: %1$s</string>
     <string name="app_get_source">Nguồn ứng dụng</string>
     <string name="app_info_permissions">Quyền</string>
-    <string name="app_info_permissions_format">%1$s %2$s</string>
     <string name="app_info_size">Kích thước: %1$s</string>
     <string name="app_info_version">Phiên bản: %1$s</string>
     <string name="app_info_version_replace">Phiên bản: %1$s -&gt; %2$s</string>
@@ -211,7 +210,6 @@
     <string name="cb_back">Nút quay lại</string>
     <string name="character_counter_content_description">Số ký tự đã nhập %1$d trên %2$d</string>
     <string name="character_counter_overflowed_content_description">Vượt quá giới hạn ký tự %1$d trên %2$d</string>
-    <string name="character_counter_pattern">%1$d/%2$d</string>
     <string name="check_virus_app">Phát hiện virus</string>
     <string name="checked_unknow_app">Chưa vượt qua các bài kiểm tra bảo mật</string>
     <string name="child_account_install_parent_auth">Xác minh</string>
@@ -317,7 +315,6 @@
     <string name="cta_dialog_title">Kết nối Internet</string>
     <string name="current_permission_template">Quyền thứ %1$s (Tổng %2$s mục)</string>
     <string name="current_permissions_category">Quyền hiện tại</string>
-    <string name="custom_toast_with_clickable_span">%1$s %2$s</string>
     <string name="date_picker_lunar">Lịch âm</string>
     <string name="date_time_picker_dialog_title">Đặt ngày và giờ</string>
     <string name="default_net_loading">Vui lòng đợi…</string>
@@ -334,7 +331,6 @@
     <string name="dev_com_contact_input">Nhập tên liên hệ</string>
     <string name="dev_com_contact_text">Liên hệ</string>
     <string name="dev_com_content_input">"Hãy cho chúng tôi biết lý do bạn đang nộp đơn khiếu nại"</string>
-    <string name="dev_com_content_length">%1$s/200</string>
     <string name="dev_com_content_text">Lý do khiếu nại</string>
     <string name="dev_com_devname_input">Nhập họ tên đầy đủ</string>
     <string name="dev_com_devname_text">Tên nhà phát triển</string>
@@ -582,7 +578,6 @@
     <string name="increment_install_pause_for_wifi">Đang chờ mạng</string>
     <string name="increment_preparing">Đang chuẩn bị…</string>
     <string name="input_pattern_hint_text">Vẽ hình mẫu mở khóa</string>
-    <string name="input_text_count_limit_talkback">%1$s %2$s</string>
     <string name="install">Cài đặt</string>
     <string name="install_abi_error">"Ứng dụng này sử dụng kiến trúc %1$d-bit và không tương thích với kiến trúc %1$d-bit."</string>
     <string name="install_abi_error_des">Hãy cài đặt phiên bản %1$d-bit của ứng dụng này thay thế.</string>
@@ -968,7 +963,6 @@
     <string name="mtrl_checkbox_state_description_unchecked">Chưa chọn</string>
     <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
     <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
-    <string name="mtrl_exceed_max_badge_number_suffix">%1$d %2$s</string>
     <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng sau</string>
     <string name="mtrl_picker_a11y_prev_month">Chuyển sang tháng trước</string>
     <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu: %1$s – Ngày kết thúc: %2$s</string>
@@ -976,7 +970,6 @@
     <string name="mtrl_picker_announce_current_selection_none">Không có</string>
     <string name="mtrl_picker_cancel">Hủy</string>
     <string name="mtrl_picker_confirm">Đồng ý</string>
-    <string name="mtrl_picker_date_header_selected">%1$s</string>
     <string name="mtrl_picker_date_header_title">Chọn ngày</string>
     <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
     <string name="mtrl_picker_day_of_week_column_header">Cột ngày: %1$s</string>
@@ -990,7 +983,6 @@
     <string name="mtrl_picker_out_of_range">Ngoài phạm vi: %1$s</string>
     <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
     <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
-    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
     <string name="mtrl_picker_range_header_title">Chọn phạm vi</string>
     <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
     <string name="mtrl_picker_save">Lưu</string>
@@ -1329,7 +1321,6 @@
     <string name="permission_name_system_camera">Sử dụng camera hệ thống</string>
     <string name="permission_name_write_calendar">Thêm và chỉnh sửa sự kiện lịch</string>
     <string name="permission_name_write_external_storage">Lưu mục vào bộ nhớ thiết bị</string>
-    <string name="permission_num">%1$s</string>
     <string name="permission_request_title">Yêu cầu quyền</string>
     <string name="permission_review_title_template_install">Chọn cho phép %1$s truy cập phần nào</string>
     <string name="permission_review_title_template_update">%1$s đã được cập nhật. Chọn quyền mà ứng dụng có thể truy cập.</string>
@@ -1494,7 +1485,6 @@
     <string name="security_mode_close_feedback">Cảm ơn bạn đã sử dụng Mi Protect</string>
     <string name="security_mode_close_tips_service_list_title">Mi Protect giúp bạn:</string>
     <string name="security_mode_feedback_commit">Gửi</string>
-    <string name="security_mode_feedback_input_count">%1$s/50</string>
     <string name="security_mode_feedback_multiple_choice">" (Chọn tất cả những mục áp dụng)"</string>
     <string name="security_mode_feedback_reason">Tại sao bạn tắt Mi Protect?</string>
     <string name="security_mode_feedback_reason_input_hint">Hãy cho chúng tôi biết suy nghĩ của bạn</string>
@@ -1620,7 +1610,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">Thông báo</string>
     <string name="solar_term_autumn_begins">Lập Thu</string>
     <string name="solar_term_autumn_equinox">Thu Phân</string>
@@ -1651,7 +1640,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="store_guide_popup_jump_fail">Không thể mở Cửa hàng ứng dụng</string>
     <string name="string_cloned_app_label">%1$s Sao chép</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>

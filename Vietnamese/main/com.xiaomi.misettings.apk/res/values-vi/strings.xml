@@ -274,10 +274,8 @@
     <string name="exo_download_failed">Không tải xuống được</string>
     <string name="exo_download_notification_channel_name">Tài nguyên đã tải xuống</string>
     <string name="exo_download_removing">Đang xóa các mục đã tải xuống</string>
-    <string name="exo_item_list">%1$s, %2$s</string>
     <string name="exo_track_bitrate">%1$.2f Mb/s</string>
     <string name="exo_track_mono">Đơn âm</string>
-    <string name="exo_track_resolution">%1$d × %2$d</string>
     <string name="exo_track_role_alternate">Thay thế</string>
     <string name="exo_track_role_closed_captions">Phụ đề</string>
     <string name="exo_track_role_commentary">Bình luận</string>
@@ -366,7 +364,6 @@
     <string name="footer_max_fps" formatted="false">"\n\t %d. Tốc độ làm mới có thể được điều chỉnh lên đến %s Hz đối với các ứng dụng và game được hỗ trợ."</string>
     <string name="force_rest_time">Thời lượng nghỉ ngơi</string>
     <string name="force_rest">Sử dụng nghỉ ngơi bắt buộc</string>
-    <string name="forced_rest_notify_content">%1$s %2$s</string>
     <string name="format_app_usage_statistics">Sử dụng ứng dụng vào %s</string>
     <string name="format_category_usage_statistics">Sử dụng ứng dụng theo thể loại vào %s</string>
     <string name="format_equal_last_interval_visual_health">Xem màn hình không lành mạnh giống như %s</string>
@@ -944,7 +941,6 @@
     <string name="size_kilo_byte">KB</string>
     <string name="size_mega_byte">MB</string>
     <string name="size_peta_byte">PB</string>
-    <string name="size_suffix">%1$s%2$s</string>
     <string name="size_tera_byte">TB</string>
     <string name="skip_forced_rest">Bỏ qua</string>
     <string name="skywalker_hoolock_gibbon">Vượn hoolock Skywalker</string>
@@ -990,7 +986,6 @@
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="steady_on_screen_notify_new">Nghỉ ngơi</string>
     <string name="suggestion">Phản hồi</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_max_fps_for_intelligent">Điều chỉnh tốc độ làm mới động lên đến %s Hz dựa trên bối cảnh để cân bằng hiệu suất với mức tiêu thụ điện năng</string>
     <string name="sunday_shortest">Cn</string>
     <string name="sunday_short">Cn</string>
@@ -1134,8 +1129,6 @@
     <string name="usage_new_home_week_compare_text2_new">(Ít hơn %s%% so với tuần trước)</string>
     <string name="usage_new_home_week_compare_text2">Ít hơn tuần trước %.2f</string>
     <string name="usage_new_home_week_equals_text">Giống như tuần trước</string>
-    <string name="usage_remain_about_hour_miunte">≈%1$s %2$s</string>
-    <string name="usage_remain_hour_miunte">%1$s %2$s</string>
     <string name="usage_runtime_per_des_summary">Để lưu thống kê Thời gian sử dụng của bạn</string>
     <string name="usage_state_accurate_date">dd MMMM, yyyy</string>
     <string name="usage_state_add_up_time">Tổng thời gian</string>
@@ -1178,7 +1171,6 @@
     <string name="usage_state_num_level">"Cấp độ %d: "</string>
     <string name="usage_state_open_focus_mode">Bật chế độ Tập trung</string>
     <string name="usage_state_over_p">Tốt hơn</string>
-    <string name="usage_state_percent">%s%%</string>
     <string name="usage_state_rest_day">Cuối tuần</string>
     <string name="usage_state_saturday">Th 7</string>
     <string name="usage_state_set_invalid_time_toast">Không thể đặt giới hạn thời gian ngắn hơn 1 phút</string>

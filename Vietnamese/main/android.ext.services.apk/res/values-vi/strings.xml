@@ -41,7 +41,6 @@
 	<string name="mtrl_picker_a11y_prev_month">Tới tháng trước</string>
 	<string name="mtrl_picker_cancel">Hủy bỏ</string>
 	<string name="mtrl_picker_confirm">Chắc chắn</string>
-	<string name="mtrl_picker_day_of_week_column_header">%1$s</string>
 	<string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
 	<string name="mtrl_picker_navigate_to_current_year_description">Chuyển tới năm hiện tại %1$d</string>
 	<string name="mtrl_picker_navigate_to_year_description">Đi tới năm %1$d</string>

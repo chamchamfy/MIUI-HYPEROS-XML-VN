@@ -151,7 +151,6 @@
     <string name="connect">Kết nối</string>
     <string name="connected">Đã kết nối</string>
     <string name="copy">Sao chép</string>
-    <string name="count_and_size_of_file">%1$s %2$s</string>
     <string name="cta_privacy_policy">https://privacy.mi.com/MiShare/en_US</string>
     <string name="cta_user_agreement">https://terms.miui.com/doc/eula/en_US.html</string>
     <string name="date_picker_label_day" />
@@ -163,7 +162,6 @@
     <string name="device_list_all">Tất cả thiết bị</string>
     <string name="device_list_more">Thêm</string>
     <string name="device_name">Tên thiết bị</string>
-    <string name="device_name_with_ellipsize">%1$s…</string>
     <string name="device_offline">Thiết bị khác đang ngoại tuyến. Bắt đầu lại.</string>
     <string name="device_status_failed">Không thể gửi</string>
     <string name="device_status_sending">Đang gửi…</string>
@@ -258,7 +256,6 @@
     <string name="fail_in_send">"Không thể gửi"</string>
     <string name="file_cannot_print">"Không thể in mục này."</string>
     <string name="file_cannot_screen_throw">"Không thể cast mục này."</string>
-    <string name="file_progress">%1$s</string>
     <string name="file_receive_progress">Tiến độ: %1$d%%</string>
     <string name="file_receive_progress_title">Tiến độ</string>
     <string name="file_received_successfully_from_pc">Đã nhận thành công hơn %2$d tệp từ %1$s</string>
@@ -508,8 +505,6 @@
     <string name="morning">Sáng</string>
     <string name="motorola">Motorola</string>
     <string name="motorola_phone">Điện thoại Motorola</string>
-    <string name="multi_file_name">%1$s, %2$s</string>
-    <string name="name_with_ellipsize">%1$s … %2$s</string>
     <string name="nearby_share">Chia sẻ gần</string>
     <string name="nfc_check_the_touch_device">Để kết nối các thiết bị, Wi‑Fi và Bluetooth cần được bật trên thiết bị kia. Kiểm tra xem kết nối cho thiết bị kia có được phép trong Cài đặt &gt; Kết nối &amp; chia sẻ &gt; Thiết bị đã kết nối và thử lại.</string>
     <string name="nfc_check_the_touch_device_china">Để kết nối các thiết bị, WLAN và Bluetooth cần được bật trên thiết bị kia. Kiểm tra xem kết nối cho thiết bị kia có được phép trong Cài đặt &gt; Kết nối &amp; chia sẻ &gt; Thiết bị đã kết nối và thử lại.</string>
@@ -565,11 +560,9 @@
     <string name="progress_notification_downloaded">Tải xuống hoàn tất</string>
     <string name="progress_notification_downloading">Tiến độ: %d%%</string>
     <string name="progress_notification_name">Đang tải plugin</string>
-    <string name="progress_ratio">%1$d%%</string>
     <string name="purpose">"Chào mừng đến với Xiaomi Share! Bạn có thể sử dụng ứng dụng này để chuyển file giữa các thiết bị. Chúng tôi bảo vệ thông tin cá nhân của bạn theo các luật, quy định và chính sách liên quan.\nTrước khi sử dụng Xiaomi Share, bạn phải cấp các quyền sau, cũng như cho phép ứng dụng thu thập thông tin cá nhân cần thiết:"</string>
     <string name="purpose_v12">Chào mừng đến với Xiaomi Share! Bạn có thể sử dụng ứng dụng này để chuyển file giữa các thiết bị.</string>
     <string name="queue_full">Hoàn thành các chuyển tiếp đang diễn ra trước khi thêm mới.</string>
-    <string name="ratio">%1$d%%</string>
     <string name="realme">realme</string>
     <string name="realme_phone">realme</string>
     <string name="receive_complete">Đã nhận thành công</string>
@@ -725,7 +718,6 @@
     <string name="sub_title_turbo_mode">Khi tính năng này được bật, mạng sẽ bị ngắt kết nối trong quá trình chuyển dữ liệu</string>
     <string name="sub_title_withdraw_privacy_policy_consent">Rút lại sự đồng ý với Chính sách Bảo mật cũng sẽ tắt Xiaomi Share</string>
     <string name="success_receive_much_file_from_pc">Đã nhận hơn %2$d tệp từ %1$s. Nhấn để xem.</string>
-    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Chủ Nhật</string>
     <string name="sunday_short">CN</string>
     <string name="sunday_shortest">CN</string>
